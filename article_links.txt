@@ -1,0 +1,1536 @@
+影刀RPA实战全书｜从零基础到企业级落地	https://www.yuque.com/pengzhiqiang999/xiaokenai/eff0og
+影刀体系-微应用创建&部署完整教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/ggpne1ws7krnifmo
+实测验证：AI 批量做短视频真的能爆款！核心短板根本不是工具	https://www.yuque.com/pengzhiqiang999/xiaokenai/txxyx7eh2pgzgxuz
+RPA 必备神器：Autologon 如何打通无人值守自动化最后一公里，一键配置 Windows 开机自动登录	https://www.yuque.com/pengzhiqiang999/xiaokenai/ibv70dqxacnzt2qg
+不会爬虫？用AI做Chrome插件+影刀RPA，轻松批量抓取B站评论做数据分析	https://www.yuque.com/pengzhiqiang999/xiaokenai/dcd49hgqo8g6zgxm
+不会写代码，我用 AI 做出了一个完整的记账 App｜手把手教你 AI 开发	https://www.yuque.com/pengzhiqiang999/xiaokenai/nbyr54ml7pgtqa2a
+AI3小时搞定三年内容：个人内容系统化出书/做课完整工作流	https://www.yuque.com/pengzhiqiang999/xiaokenai/rgsz01rsmvdevoo1
+爬虫避坑新思路：别一碰到JS渲染就上无头浏览器，内嵌预载数据才是最简解	https://www.yuque.com/pengzhiqiang999/xiaokenai/oldkf91lhvl124br
+影刀RPA课程推荐	https://www.yuque.com/pengzhiqiang999/xiaokenai/fa6tw9pea27447a0
+影刀续费的关键：别让“美好预期”变成“分手理由”	https://www.yuque.com/pengzhiqiang999/xiaokenai/nd9ozdv7u03tqcsf
+影刀RPA安全解析：从数据保护到合规，企业级安全保障全揭秘	https://www.yuque.com/pengzhiqiang999/xiaokenai/wtqans1q3ndt6i6y
+影刀RPA如何利用api调用扣子智能体和工作流，源码分享~	https://www.yuque.com/pengzhiqiang999/xiaokenai/na6zn6xix2z8z0pv
+影刀RPA内存不足导致影刀崩溃？试试需要虚拟内存吧！	https://www.yuque.com/pengzhiqiang999/xiaokenai/lhg4d4m40yuil6cf
+影刀RPA|一页ppt多个动画怎么实现的	https://www.yuque.com/pengzhiqiang999/xiaokenai/nnz87gnfemoshots
+影刀RPA|应用拷贝不了，提示解压失败？	https://www.yuque.com/pengzhiqiang999/xiaokenai/xxxv931aioq08uh5
+影刀RPA学习&落地真相：谁能学好？哪些公司买了不浪费钱？	https://www.yuque.com/pengzhiqiang999/xiaokenai/rdwsa83f7xwe7mgg
+在影刀RPA工作的日子，我的成长，我的不足，我的期待，	https://www.yuque.com/pengzhiqiang999/xiaokenai/gvg23ho43i0lzd4u
+技术支持如何提高问题排查能力？有方法吗？	https://www.yuque.com/pengzhiqiang999/xiaokenai/kp3t4k2ktg2zpgfs
+影刀RPA|一个小习惯，让反馈更容易被别人接受。	https://www.yuque.com/pengzhiqiang999/xiaokenai/rloif8nvagitdqaz
+临时支持其它客户，如何同步	https://www.yuque.com/pengzhiqiang999/xiaokenai/wfgy12fm8ubl4mxg
+影刀RPA| 客户端偶发卡死？如何抓Dump文件给开发分析	https://www.yuque.com/pengzhiqiang999/xiaokenai/aema32d2hze2yud3
+影刀RPA如何快速找到答案 转人工技术支持	https://www.yuque.com/pengzhiqiang999/xiaokenai/ns8emqxob4yot2el
+影刀RPA崩溃、无响应、应用卡主、常规日志获取教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/ngf5t06ggg3nce8b
+企业如何用好影刀RPA“结束重复工作 释放创意潜能”我的思考	https://www.yuque.com/pengzhiqiang999/xiaokenai/dfg4gmga38wirez9
+学影刀，到底是干中学还是先刷课程？	https://www.yuque.com/pengzhiqiang999/xiaokenai/tklr764mzw9riq03
+影刀RPA|开发机器人脚本就一定要全自动化吗？	https://www.yuque.com/pengzhiqiang999/xiaokenai/gbs2pggzufu1fyvh
+项目经理才是项目中最重要的一环！	https://www.yuque.com/pengzhiqiang999/xiaokenai/eb7igmvz3ygc4zan
+影刀RPA|RPA负责人要学会汇报	https://www.yuque.com/pengzhiqiang999/xiaokenai/uig0f5humr72gdnd
+技术支持提高企业客户满意度的方法 跟进方法分享！	https://www.yuque.com/pengzhiqiang999/xiaokenai/uenqp6576b8dwquf
+在影刀RPA如何做好一个技术支持（理想版）	https://www.yuque.com/pengzhiqiang999/xiaokenai/nyisv1g624eni6bp
+技术支持如何跟进好自己的企业？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ooroc3vsvh2z02pu
+在技术支持过程中，为啥我们喜欢好学的人！	https://www.yuque.com/pengzhiqiang999/xiaokenai/vima5p9fg66rnd22
+负责人看过来 为啥我建议企业要设置“一个RPA开发岗位”	https://www.yuque.com/pengzhiqiang999/xiaokenai/zz7fn4qqszwnxnel
+如何挖掘更多的RPA场景	https://www.yuque.com/pengzhiqiang999/xiaokenai/mtbsvc668y7re4rm
+RPA项目中启动会的意义是什么？	https://www.yuque.com/pengzhiqiang999/xiaokenai/zpwyye8rrm2l3l4z
+在RPA项目中为啥要做好需求挖掘评估和排期跟进	https://www.yuque.com/pengzhiqiang999/xiaokenai/xxwm7kkav4akskwx
+在RPA项目中为啥要做好“持续培训”	https://www.yuque.com/pengzhiqiang999/xiaokenai/mlnvelbqfly8gb9q
+影刀RPA|培训讲师要做的准备	https://www.yuque.com/pengzhiqiang999/xiaokenai/bufx50u85ke4snnv
+影刀RPA|需求收集sop	https://www.yuque.com/pengzhiqiang999/xiaokenai/pugu1vkd111nowxv
+影刀RPA|培训流程有sop吗？	https://www.yuque.com/pengzhiqiang999/xiaokenai/gpyv8s9upqh26d4k
+影刀RPA|参会学员培训前的准备	https://www.yuque.com/pengzhiqiang999/xiaokenai/fzbosm54bf0u22v4
+纠结要不要学RPA？小白必看实用指南	https://www.yuque.com/pengzhiqiang999/xiaokenai/ifequ9drl9v80qwr
+如何安装与配置影刀RPA（保姆级教程）	https://www.yuque.com/pengzhiqiang999/xiaokenai/elsnvfdfam5f40k2
+应用和指令的基本概念	https://www.yuque.com/pengzhiqiang999/xiaokenai/xd7kacm2vcw79eei
+应用开发界面介绍——各个区域都是干什么的？	https://www.yuque.com/pengzhiqiang999/xiaokenai/glf4gws9cde5zgfv
+专项问题 帮助中心 小技巧	https://www.yuque.com/pengzhiqiang999/xiaokenai/ywkbd2d19whh4pts
+网银自动化的坑,驱动输入	https://www.yuque.com/pengzhiqiang999/xiaokenai/raw603u4ymkmqsaa
+补丁包替换工具	https://www.yuque.com/pengzhiqiang999/xiaokenai/icp6sg1igl5wtpn4
+删除pdf文件中的指定文本	https://www.yuque.com/pengzhiqiang999/xiaokenai/bdbsztuutqgkuchk
+影刀RPA分享|批量向PDF插入图片	https://www.yuque.com/pengzhiqiang999/xiaokenai/fx6f8quzivvo0a3g
+听说你还在苦恼PDF的填写，那你一定没有试过这篇文章	https://www.yuque.com/pengzhiqiang999/xiaokenai/vxky5cvsumd9gzzd
+影刀RPA|填充公式不生效的可能原因	https://www.yuque.com/pengzhiqiang999/xiaokenai/oxrheh2ba1wdafk5
+影刀RPA|什么网页竟然这么	https://www.yuque.com/pengzhiqiang999/xiaokenai/dyfhqlepm92cc833
+影刀 RPA 企业客户支持渠道全指南	https://www.yuque.com/pengzhiqiang999/xiaokenai/gg5340e9egupaidr
+影刀RPA|遇到一个奇怪的报错，原来是指令不支持~	https://www.yuque.com/pengzhiqiang999/xiaokenai/wnkhv6exfnt84972
+影刀RPA|Excel内容粘贴到word文档中对应的表格	https://www.yuque.com/pengzhiqiang999/xiaokenai/oi6xqmvp5w7nlpin
+阿里引擎  AppCode :获取教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/ozc9z35f6rxztqgv
+【excel处理】手搓筛选针对含有超级表和普通表	https://www.yuque.com/pengzhiqiang999/xiaokenai/dyifigdcsagxsq0x
+影刀RPA|触发器运行的的应用程序可以传参数吗	https://www.yuque.com/pengzhiqiang999/xiaokenai/zqf31c5g53yfazzd
+影刀RPA|微信捕获是一个大框？怎么解决	https://www.yuque.com/pengzhiqiang999/xiaokenai/vougb502ukgzvs0l
+影刀RPA分享117期|暂时不支持此格式内容的筛选是什么原因呢？	https://www.yuque.com/pengzhiqiang999/xiaokenai/xamvbulbrdkx0gzm
+影刀RPA|如何实现随机时间运行一个程序，高级任务中的小技巧。	https://www.yuque.com/pengzhiqiang999/xiaokenai/xg0da9gk7o00zlqu
+市场上RPA产品这么多，到底选哪个？	https://www.yuque.com/pengzhiqiang999/xiaokenai/sq3gypfddr6794ng
+影刀RPA|ppt中的图片怎么替换	https://www.yuque.com/pengzhiqiang999/xiaokenai/wi0xpxf3xwwucg95
+【小技巧】给浏览器添加影刀插件提示“不支持当前应用”的解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/aosgm8ot6sx4hgxt
+影刀RPA|工单白屏解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/zcn62i9ui7vk50xo
+影刀RPA|企业微信直播回放视频怎么下载到本地	https://www.yuque.com/pengzhiqiang999/xiaokenai/weiskvgddyl4he0i
+我无意间对面试者进行了贿赂暗示，导致了~~~~	https://www.yuque.com/pengzhiqiang999/xiaokenai/hkcfpr3ciepewg9r
+魔法指令3.0到时实用不实用？优点和缺点是什么？	https://www.yuque.com/pengzhiqiang999/xiaokenai/cvsvfg7zbxpfqvrl
+企业购买影刀RPA如何让它产生效益最大化？	https://www.yuque.com/pengzhiqiang999/xiaokenai/po8gcvgg6sxtgxrf
+公众号流量主真的赚钱吗？我的自媒体心路历程~	https://www.yuque.com/pengzhiqiang999/xiaokenai/bremdql3aqvd7q4i
+影刀RPA|一个小技巧，开发效率提升upup	https://www.yuque.com/pengzhiqiang999/xiaokenai/pyrfepdi4wqvqkoe
+影刀RPA|影刀到底有多少指令，那些是高频指令呢？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ob2rqm0rvsy3ctrt
+影刀RPA|手机自动化实现并发，且要求一个手机只能加一个手机号 高阶实战教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/ea8i0dxzlat8f34t
+影刀RPA|最近更新的细节，真的让我感觉到非常赞~	https://www.yuque.com/pengzhiqiang999/xiaokenai/ghr14in5zeotg1ka
+影刀RPA|该死的班迪录屏，竟然让影刀崩溃 避坑指南	https://www.yuque.com/pengzhiqiang999/xiaokenai/bn95ugics221gt0m
+影刀RPA|技术支持人员必备，破解向日葵、todesk会员功能	https://www.yuque.com/pengzhiqiang999/xiaokenai/pb2mg3k4x0cuz13e
+影刀RPA|有的时候思路比蛮干更重要！如何提取pdf发票中的数据~	https://www.yuque.com/pengzhiqiang999/xiaokenai/hu1e164wtbmucghk
+影刀RPA|页面元素经常变动怎么办？太崩溃了！	https://www.yuque.com/pengzhiqiang999/xiaokenai/xarh3rkvx4f7fcq5
+影刀RPA连接魔云腾客户端中的虚拟手机，实现手机自动化	https://www.yuque.com/pengzhiqiang999/xiaokenai/zgheteg7ysyq1fm6
+影刀RPA|小红书群聊申请描述抓取，用于画像数据分析	https://www.yuque.com/pengzhiqiang999/xiaokenai/akulnm0glrpcfw64
+使用影刀RPA软件是否安全，会不会封微信号？	https://www.yuque.com/pengzhiqiang999/xiaokenai/hgzdsghnf9qr5dsz
+影刀RPA|得物奇葩验证码一例，以及用影刀破解的思路解析	https://www.yuque.com/pengzhiqiang999/xiaokenai/ez54b1iq7u7osnu4
+影刀RPA|新版本的魔法指令到底更新了什么功能？	https://www.yuque.com/pengzhiqiang999/xiaokenai/wl5035oy57dnn6uk
+影刀RPA|手机自动化如何取消滑动屏幕的时候的惯性滑动？ 利用补丁包替换	https://www.yuque.com/pengzhiqiang999/xiaokenai/fe45ean3hh3099d2
+影刀RPA|如何判断客户端控件是否可点击？一个小技巧帮助你	https://www.yuque.com/pengzhiqiang999/xiaokenai/dcl3qqq7sv3v22go
+影刀RPA|魔法指令真的太好用了，记录一次项目实战和附带的坑点！	https://www.yuque.com/pengzhiqiang999/xiaokenai/tmsdlkha7leu9b66
+影刀 RPA：看似无关紧要的细节，竟让流程报错到崩溃！看我如何化解	https://www.yuque.com/pengzhiqiang999/xiaokenai/mb7krind5vac53fu
+技术支持人的刚需：全球远控？今天免费送！	https://www.yuque.com/pengzhiqiang999/xiaokenai/sv1vzm6q3wcpftfp
+影刀RPA|获取微信公众号阅读数大于1w的文章名字阅读数和文章链接	https://www.yuque.com/pengzhiqiang999/xiaokenai/zhbbkrb8olzycgid
+影刀RPA|统信UOS安装影刀教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/vveow4wiovwsobv8
+高级任务技巧	https://www.yuque.com/pengzhiqiang999/xiaokenai/xtm02cr9dvdh9d0t
+影刀RPA|抖店Cookie退出登陆指令失效-解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/rhc2rdht1hmug60o
+影刀RPA|如何判断DOC文件页眉表格中是否包含指定字符串	https://www.yuque.com/pengzhiqiang999/xiaokenai/cuca722rxgf2qu1n
+PDF文件转指定格式图片解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/wd691tnbpe4p0f3b
+影刀RPA|仿Todesk&向日葵 隐私屏	https://www.yuque.com/pengzhiqiang999/xiaokenai/bi80zxkee8qob3k1
+影刀RPA|获取win元素的文本内容的方法	https://www.yuque.com/pengzhiqiang999/xiaokenai/rmw6d7rdxliy9l7z
+影刀RPA|当元素出现一次异常后，怎么避免下一次异常	https://www.yuque.com/pengzhiqiang999/xiaokenai/cs3lky4egppy4251
+影刀RPA|实现筛选后可见行粘贴	https://www.yuque.com/pengzhiqiang999/xiaokenai/mw22ssblitolqqzr
+影刀RPA|如何依次点击屏幕上的所有相似图像？	https://www.yuque.com/pengzhiqiang999/xiaokenai/af4s6cw4qv7zg9zo
+影刀RPA|如何快速的通过一张图找到类似的图	https://www.yuque.com/pengzhiqiang999/xiaokenai/xlue7w1520fbxokk
+影刀RPA合并单元格拆分与填充内容	https://www.yuque.com/pengzhiqiang999/xiaokenai/nyg8rbgemmlw02bv
+影刀RPA|遇到 该应用暂不支持当前平台运行，敬请期待 怎么解决	https://www.yuque.com/pengzhiqiang999/xiaokenai/te4huw3ucp6g4z9u
+影刀RPA|高级任务中的定时触发器功能使用教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/km25bx5e27qa4107
+影刀RPA|突破网站防盗链实现网页图片轻松下载 魔法指令	https://www.yuque.com/pengzhiqiang999/xiaokenai/xcllp7b2gfpypfgw
+个人迁移企业	https://www.yuque.com/pengzhiqiang999/xiaokenai/lv7sovr5qac8x5xi
+影刀RPA历史版本在哪里，有办法让影刀不升级吗？	https://www.yuque.com/pengzhiqiang999/xiaokenai/nfo0olbwuscxblt9
+影刀RPA价格与续费全攻略——买之前必看	https://www.yuque.com/pengzhiqiang999/xiaokenai/cgvbm3425poxkgtq
+影刀RPA|飞书词条api创建踩坑记录	https://www.yuque.com/pengzhiqiang999/xiaokenai/ucogdmntcg46oan3
+影刀RPA|结合Selenium自动化实现数据流互通	https://www.yuque.com/pengzhiqiang999/xiaokenai/hnsce3k4lp8au2gp
+影刀RPA|钉钉多维表替代邮箱接收短信验证码 大家可扩展思路	https://www.yuque.com/pengzhiqiang999/xiaokenai/su8pgbp6ydf17pzm
+公司选型常遇到的问题 持续更新	https://www.yuque.com/pengzhiqiang999/xiaokenai/gaza1nsxavkrd5f8
+影刀RPA|程序突然报错，小心是插件导致的！	https://www.yuque.com/pengzhiqiang999/xiaokenai/xnbculb1qtz0nnqm
+影刀RPA | 钉钉和飞书提示api超标怎么续费？	https://www.yuque.com/pengzhiqiang999/xiaokenai/anga0mluhcuoc9ny
+影刀RPA | 明明账号是高级账号提示不支持调度运行？	https://www.yuque.com/pengzhiqiang999/xiaokenai/hrbq7mkgnylzrgqg
+影刀RPA|实现远程自动重启影刀 无需手动点击重启	https://www.yuque.com/pengzhiqiang999/xiaokenai/dgd4xy261l2vsppf
+影刀RPA|如何判断客户端元素是否可以被我们捕获？如何查看客户端元素的层级关系？	https://www.yuque.com/pengzhiqiang999/xiaokenai/xmtnlkv1gdwsq39i
+影刀RPA | 魔法指令实现xml格式的发票转成字典,提取发票信息在也不要钱了	https://www.yuque.com/pengzhiqiang999/xiaokenai/exrzge5d1q5d6dmm
+影刀RPA | 录屏功能拓展：轻松录屏各种自定义场景	https://www.yuque.com/pengzhiqiang999/xiaokenai/sqlashz1bruwc2l9
+影刀RPA | 开发思维的搭建，自定义指令	https://www.yuque.com/pengzhiqiang999/xiaokenai/mg58x8zkz0d4a9a0
+影刀RPA | 做一个通用版获取表格数据的自定义指令 超级干货	https://www.yuque.com/pengzhiqiang999/xiaokenai/mag5acpir9w3o2yq
+影刀RPA | 全局参数的妙用	https://www.yuque.com/pengzhiqiang999/xiaokenai/sxi7sm82lqh0yqwp
+RPA+Agent是噱头还是？一句话生成代码可能吗？？？	https://www.yuque.com/pengzhiqiang999/xiaokenai/fev6q6c1dgt1tvp3
+影刀RPA |在调度模式下，如何使用文件夹触发功能？巧用队列实现	https://www.yuque.com/pengzhiqiang999/xiaokenai/fyk8unfvxp3zhogo
+影刀RPA|如何实现	https://www.yuque.com/pengzhiqiang999/xiaokenai/mv2c42qoygelmugh
+影刀RPA | 高级任务 飞书表单触发	https://www.yuque.com/pengzhiqiang999/xiaokenai/gqguigkt471f9ann
+影刀RPA | 队列触发如何判断队列中某个任务是被那个机器运行的呢？？？	https://www.yuque.com/pengzhiqiang999/xiaokenai/bi0dbz20qo2k906z
+影刀 安装 插件配置环境配置问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/ssgs429n1z2m1pul
+插件一段时间失效 为啥呀？？？	https://www.yuque.com/pengzhiqiang999/xiaokenai/roaak2bybbcxtxwa
+影刀RPA有绿色版吗？影刀RPA绿色版怎么安装？	https://www.yuque.com/pengzhiqiang999/xiaokenai/hz6fqnzn4agerglt
+java插件安装正常 一运行就报java插件没安装	https://www.yuque.com/pengzhiqiang999/xiaokenai/zgtc61ohtt8gl3hx
+应用同步失败	https://www.yuque.com/pengzhiqiang999/xiaokenai/nkqyyvax2zfloxhu
+影刀登录不上 网络连接正常但影刀登录时显示网络异常	https://www.yuque.com/pengzhiqiang999/xiaokenai/dkpo28k2yci25sh4
+影刀RPA|DLL load failed: 找不到指定的模块	https://www.yuque.com/pengzhiqiang999/xiaokenai/eeifbzgt68k3i2v3
+影刀RPA支持哪些操作系统？Win / Mac / 麒麟 / 统信全说清楚	https://www.yuque.com/pengzhiqiang999/xiaokenai/ntd88vnm4k4c3zix
+影刀RPA安装不上 直接弹窗提示 或者没反应	https://www.yuque.com/pengzhiqiang999/xiaokenai/dvxzxtcavp6ocgya
+影刀.NET环境问题与DLL报错，一篇全搞定	https://www.yuque.com/pengzhiqiang999/xiaokenai/ey4gg3y9a4fgbz71
+SAP软件配置——让影刀RPA驱动SAP自动化	https://www.yuque.com/pengzhiqiang999/xiaokenai/uwfymo
+Java插件安装与排查——手动/自动两种方式详解	https://www.yuque.com/pengzhiqiang999/xiaokenai/enpnc7hfeqe6zmed
+插件安装不了 提示不安全	https://www.yuque.com/pengzhiqiang999/xiaokenai/qmxsgrl9kgm05gpe
+影刀RPA|关闭360全部网页报错 原来是浏览器的锅~~	https://www.yuque.com/pengzhiqiang999/xiaokenai/tkhub8g28a4iu7tu
+影刀RPA捕获元素时提示全屏可能的几种的情况	https://www.yuque.com/pengzhiqiang999/xiaokenai/atu2mn1iig2hf3s2
+多用户出现360浏览器无效的窗口句柄报错	https://www.yuque.com/pengzhiqiang999/xiaokenai/qwso95025okdsdzr
+浏览器插件安装——Chrome / Edge / 360 / 指纹浏览器全覆盖	https://www.yuque.com/pengzhiqiang999/xiaokenai/xnesf1
+指纹浏览器相关	https://www.yuque.com/pengzhiqiang999/xiaokenai/gf13pu5p9rys9m60
+紫鸟浏览器安装插件	https://www.yuque.com/pengzhiqiang999/xiaokenai/sgwrobspvb8crqke
+hubstudio 插件安装	https://www.yuque.com/pengzhiqiang999/xiaokenai/qbipu2p0smbrhelg
+AdsPower Browser浏览器安装插件 接口调用	https://www.yuque.com/pengzhiqiang999/xiaokenai/xoms3f3hhw54nv21
+影刀RPA如何在比特浏览器中安装影刀RPA插件 “保姆级教程”	https://www.yuque.com/pengzhiqiang999/xiaokenai/wig4od4xfbbzkyin
+牛卖浏览器安装影刀插件	https://www.yuque.com/pengzhiqiang999/xiaokenai/ugsbo3qhm5s56wop
+ap调度影刀应用	https://www.yuque.com/pengzhiqiang999/xiaokenai/qu8g35cfr1vmnzp2
+bug 排查思路 案例视频学习	https://www.yuque.com/pengzhiqiang999/xiaokenai/oa4lu5s0k73phcxu
+影刀RPA|软件如果卡死/无响应客户需要配合我们的事情	https://www.yuque.com/pengzhiqiang999/xiaokenai/yg5g446b7o5m4t3b
+影刀RPA|为啥手动运行正常,一用触发器就报错？	https://www.yuque.com/pengzhiqiang999/xiaokenai/bxw0qgbg9k41gisl
+插件失效 客户需要的配合	https://www.yuque.com/pengzhiqiang999/xiaokenai/evll8fdeg5cnpgvu
+企业版控制台常见功能分享 “保姆级教程”	https://www.yuque.com/pengzhiqiang999/xiaokenai/rhv21p
+高级任务 全攻略	https://www.yuque.com/pengzhiqiang999/xiaokenai/wrganqr1wd49ydy5
+影刀RPA|	https://www.yuque.com/pengzhiqiang999/xiaokenai/fgoz06mqkidkcwst
+影刀RPA | 任务编排逻辑参考	https://www.yuque.com/pengzhiqiang999/xiaokenai/uiczt9eccg3992di
+影刀RPA和飞书联动 实现飞书调度影刀	https://www.yuque.com/pengzhiqiang999/xiaokenai/xhqguv541g0giutm
+高级任务实现钉钉机器人	https://www.yuque.com/pengzhiqiang999/xiaokenai/ydmfgv3nk1d8dbav
+影刀RPA中高级任务中的工作队列是什么 ？附教学视频	https://www.yuque.com/pengzhiqiang999/xiaokenai/wbeogn4il38kqb69
+影刀RPA录屏无法录制成功是什么原因	https://www.yuque.com/pengzhiqiang999/xiaokenai/msceixosq8giq7g1
+控制台运行成功无日志	https://www.yuque.com/pengzhiqiang999/xiaokenai/vx8u23aa6ikghlbm
+资产做变量 批量获取资产	https://www.yuque.com/pengzhiqiang999/xiaokenai/aptipq9d0ewpgwii
+企业账号到期问题记录	https://www.yuque.com/pengzhiqiang999/xiaokenai/igz4o9qgzovpdy7g
+企业账号 admin改手机号	https://www.yuque.com/pengzhiqiang999/xiaokenai/bx7dl5w77b204gyf
+调度机器日志获取 日志目录学习	https://www.yuque.com/pengzhiqiang999/xiaokenai/ptukb6h5wf4iqhxq
+影刀RPA| 企业用户离职了怎么办?	https://www.yuque.com/pengzhiqiang999/xiaokenai/avptigxa1uptpa9s
+影刀RPA|报错统计	https://www.yuque.com/pengzhiqiang999/xiaokenai/lu4com5n5fpgni4q
+影刀RPA利用编码版调用可视化实现去广告	https://www.yuque.com/pengzhiqiang999/xiaokenai/ulbosi
+影刀RPA|如何让程序崩溃复原 影刀或者qq等等	https://www.yuque.com/pengzhiqiang999/xiaokenai/yhy1rlf2hnn3bag8
+SmsForwarder实现转发短信、发送短信、调度影刀 更多功能自己探索	https://www.yuque.com/pengzhiqiang999/xiaokenai/hywfwt5ydw6ytgsd
+企业迁移企业rpa应用 授权书	https://www.yuque.com/pengzhiqiang999/xiaokenai/pm9zfnzw7t7n42dg
+影刀RPA如何版本回退？如何实现影刀客户端版本控制？	https://www.yuque.com/pengzhiqiang999/xiaokenai/mc9ngtsbyef34qvm
+给企业客户的几点建议 限制版本更新	https://www.yuque.com/pengzhiqiang999/xiaokenai/yyz96q8qh6re4ssy
+公有云私有云导出日志 运行明细执行明细  运行记录 导出	https://www.yuque.com/pengzhiqiang999/xiaokenai/cks14p
+rpa项目管理 开发流程相关	https://www.yuque.com/pengzhiqiang999/xiaokenai/zsgh7nox3l7zszgt
+指令如何使用和配置	https://www.yuque.com/pengzhiqiang999/xiaokenai/xszmnegtk3qr2rgo
+不同RPA应用的迁移	https://www.yuque.com/pengzhiqiang999/xiaokenai/pk0fptod2xgrb75n
+影刀RPA | 如何实现电话语音通知提醒？电话语音通知提醒接入教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/deqngl6so2tg1kkk
+影刀RPA如何实现断网通知用户	https://www.yuque.com/pengzhiqiang999/xiaokenai/fdb0rd49nglyrsla
+影刀RPA中如何实现飞书机器人通知发送图片	https://www.yuque.com/pengzhiqiang999/xiaokenai/toa0rar1emiur3wn
+收集业务流程	https://www.yuque.com/pengzhiqiang999/xiaokenai/qtlwomg8f24346up
+怎么跟相关业务部门介绍影刀	https://www.yuque.com/pengzhiqiang999/xiaokenai/zax3g50ftwfoanhz
+业务场景分享 已经实现	https://www.yuque.com/pengzhiqiang999/xiaokenai/ciflzqiymorr8np3
+评估流程	https://www.yuque.com/pengzhiqiang999/xiaokenai/weimrl4n2f8f7ivd
+影刀RPA|开发应用顺序的建议	https://www.yuque.com/pengzhiqiang999/xiaokenai/aeuqx64r8hbp08tu
+交付落地 使用过程 rpa应用的持续跟踪	https://www.yuque.com/pengzhiqiang999/xiaokenai/xgt28gyldsi78g1r
+影刀RPA中的开发规范 重中之重！ 持续更新	https://www.yuque.com/pengzhiqiang999/xiaokenai/ae7h7czgac9ggtlh
+rpa应用的持续跟踪	https://www.yuque.com/pengzhiqiang999/xiaokenai/lil2m1i31eedoigi
+使用者不满意	https://www.yuque.com/pengzhiqiang999/xiaokenai/nx6z6dso8bbr2rs5
+调度相关问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/bwprgg
+影刀RPA | 远程文件触发影刀应用，白嫖调度功能	https://www.yuque.com/pengzhiqiang999/xiaokenai/tvdczaqdewgmviyi
+基础账号如何调度应用？	https://www.yuque.com/pengzhiqiang999/xiaokenai/er0a02zspuxccwx9
+影刀RPA遇到这个报错 No module named 'xxx'	https://www.yuque.com/pengzhiqiang999/xiaokenai/xa6a6g1r0azm751a
+应用uuid 获取	https://www.yuque.com/pengzhiqiang999/xiaokenai/auhupkiywl44mh4x
+影刀RPA|调度的时候入参和出参结果太大导致报错怎么办？	https://www.yuque.com/pengzhiqiang999/xiaokenai/xv8sb1g75ctmu99f
+调度结果 返回值	https://www.yuque.com/pengzhiqiang999/xiaokenai/svnt4h77l10q55x1
+调度api 问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/fg8gf6s7f2sed4i8
+应用接口	https://www.yuque.com/pengzhiqiang999/xiaokenai/kesisli1hdoepshl
+任务接口	https://www.yuque.com/pengzhiqiang999/xiaokenai/zbflipts1prdtbic
+高级用户非管理员 如何调度其他的账号应用	https://www.yuque.com/pengzhiqiang999/xiaokenai/mtp6cf60xsvh9d2c
+Excel指令原理与高频问题总览	https://www.yuque.com/pengzhiqiang999/xiaokenai/tanvtm
+设置边框低代码	https://www.yuque.com/pengzhiqiang999/xiaokenai/bfsgxnudn27wye5b
+Excel筛选专题——多条件、日期筛选、大数据量速度优化	https://www.yuque.com/pengzhiqiang999/xiaokenai/ka2kbiphpda5v9z5
+【小技巧】Excel数据执行筛选速度慢？巧用代码拆分子表来提速。	https://www.yuque.com/pengzhiqiang999/xiaokenai/odn0pcupkmvtoh96
+如何用影刀实现Excel中的高级筛选功能	https://www.yuque.com/pengzhiqiang999/xiaokenai/zfrck8mgbazm5apt
+一些关于多条件筛选的小秘籍，望能助你秒变筛选达人！🚀	https://www.yuque.com/pengzhiqiang999/xiaokenai/byzvisvou7vdhz3v
+Excel删除包含指定内容行的常见问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/zmp70hpg67ivlzf4
+影刀RPA|填充图片指令偏移	https://www.yuque.com/pengzhiqiang999/xiaokenai/wc02f35cokd30q8y
+《影刀RPA实战全书》第2章 · 2.2.8节 单元格格式设置：背景 / 字体 / 颜色 / 边框	https://www.yuque.com/pengzhiqiang999/xiaokenai/mka84wap3rtapoxg
+透视表指令细节	https://www.yuque.com/pengzhiqiang999/xiaokenai/flg8i0mx4siv0qwg
+影刀RPA | excel太大怎么插入数据库？	https://www.yuque.com/pengzhiqiang999/xiaokenai/fpnn62x997lnu2s3
+excel插件无法正常显示	https://www.yuque.com/pengzhiqiang999/xiaokenai/lqt5lwou2h9ci7ff
+《影刀RPA》2.2.6 超大Excel处理：写入数据库 / 拆分子	https://www.yuque.com/pengzhiqiang999/xiaokenai/cbzuakn82r55s6tu
+影刀RPA|Excel删除包含指定内容行的会删除不干净？？？	https://www.yuque.com/pengzhiqiang999/xiaokenai/xxingbx4ghmyw38h
+影刀RPA|如何跳过隐藏行或列，读取excel内容	https://www.yuque.com/pengzhiqiang999/xiaokenai/mx05gggtf1gdwwhd
+影刀RPA EXCEl截图不清楚怎么解决？	https://www.yuque.com/pengzhiqiang999/xiaokenai/mgv58ykbzawk3p6i
+影刀RPA|启动Excel文件就报错？奇怪的场景	https://www.yuque.com/pengzhiqiang999/xiaokenai/zdnqenk81bk63lb4
+影刀RPA|excel数据量过多怎么办?读取写入报错？	https://www.yuque.com/pengzhiqiang999/xiaokenai/yozax2vi6436laqy
+影刀RPA|实现excel区域单元格批量向下填充公式	https://www.yuque.com/pengzhiqiang999/xiaokenai/as77r2iyv307sw0x
+创建excel文件有问题 不支持[]字符	https://www.yuque.com/pengzhiqiang999/xiaokenai/qd68gpgp9tw4xccw
+影刀RPA|你知道excel筛选指令的原理吗？？？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ahtbw309dsbg5gnf
+影刀RPA (-2147352567, '发生意外。', (0, 'Microsoft Excel', '类 Workbooks 的 Open 方法无效', 'xlmain11.chm', 0, -2146827284), None)	https://www.yuque.com/pengzhiqiang999/xiaokenai/gzg3y4xik0xu5f4r
+图片填充与导出：浮动转嵌入	https://www.yuque.com/pengzhiqiang999/xiaokenai/vppgp62x3ln148g5
+操作excel文件效率优化	https://www.yuque.com/pengzhiqiang999/xiaokenai/wgyunguggtvir1bb
+Excel 「新建数据透视表」报错 Length cannot be less than zero.(Parameter ‘length’)	https://www.yuque.com/pengzhiqiang999/xiaokenai/kkn3qzk32b82zqgm
+类 Workbook 的 SaveAs 方法无效类 Workbooks 的 Open 方法无效	https://www.yuque.com/pengzhiqiang999/xiaokenai/yngi8lsaag1nebby
+《影刀RPA实战全书》第2章 · 2.2.7节 Excel与WPS兼容性问题排查	https://www.yuque.com/pengzhiqiang999/xiaokenai/rhgbh8u23atoihnw
+影刀RPA | 请不要忽略魔法指令！！！	https://www.yuque.com/pengzhiqiang999/xiaokenai/sxbsfvznod4saimp
+影刀RPA|如何在excel 筛选日期和日期范围	https://www.yuque.com/pengzhiqiang999/xiaokenai/bwsollm6wlt5ffmt
+excel对象 网页对象选择不了？	https://www.yuque.com/pengzhiqiang999/xiaokenai/vl531q5fe5ciat3a
+影刀RPA|excel筛选为什么会不成功呢？	https://www.yuque.com/pengzhiqiang999/xiaokenai/zdadq69myvbwakzt
+并发调用子流程中无法使用Excel	https://www.yuque.com/pengzhiqiang999/xiaokenai/ekw3xx
+影刀RPA|如何读取excel单元格背景颜色	https://www.yuque.com/pengzhiqiang999/xiaokenai/va68il8a3ogg2xx2
+影刀RPA|如何给excel设置密码 启动excel如何设置打开密码	https://www.yuque.com/pengzhiqiang999/xiaokenai/dxnkwwgz4lwmptbb
+打开xml	https://www.yuque.com/pengzhiqiang999/xiaokenai/tg81y7v96dza52o3
+影刀RPA|WPS如何运行宏并传参	https://www.yuque.com/pengzhiqiang999/xiaokenai/iuufy0ax14q6xspv
+影刀RPA常见数据库与Excel结合操作报错及解决方法	https://www.yuque.com/pengzhiqiang999/xiaokenai/nxhk9l7nlq2g42gg
+影刀RPA|插入MySQL提示TypeError: not enough arguments for format string怎么解决？	https://www.yuque.com/pengzhiqiang999/xiaokenai/rrfehoaohvcaob0g
+影刀RPA|PostgreSQL数据库批量插入就报错？明明数据库字段可以设置为空啊！	https://www.yuque.com/pengzhiqiang999/xiaokenai/egtth5mg14msr34g
+跳板机连接数据库	https://www.yuque.com/pengzhiqiang999/xiaokenai/xl4fd5sh6pdl6aqv
+插入数据到数据库报错	https://www.yuque.com/pengzhiqiang999/xiaokenai/gen79zwzgm4zrr8r
+数据库中读取出来的数据是json，包含换行符，如何转换成python格式	https://www.yuque.com/pengzhiqiang999/xiaokenai/ylwnpgsbmfctquq3
+数据库安装	https://www.yuque.com/pengzhiqiang999/xiaokenai/gc5cv1
+连接ORACLE数据库有些表的中文是? 乱码问号	https://www.yuque.com/pengzhiqiang999/xiaokenai/gevk4lg1tc6pvk57
+sqlserver 写入乱码并且报错	https://www.yuque.com/pengzhiqiang999/xiaokenai/gg708z5gzg7kytmf
+python3.7 连接sql server出现pymssql.OperationalError: (20009, b'DB-Lib error message 20009, severity 9:\nUnable to connect: Adaptive	https://www.yuque.com/pengzhiqiang999/xiaokenai/enlcdngdeeuv9f87
+影刀RPA中影刀浏览器常见问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/avn6w4
+sap 相关	https://www.yuque.com/pengzhiqiang999/xiaokenai/nyaomb0du0svxs77
+sap流程录制	https://www.yuque.com/pengzhiqiang999/xiaokenai/mruit1hmiashmqiq
+桌面自动化 图像键盘 win	https://www.yuque.com/pengzhiqiang999/xiaokenai/htt2rg
+开源微信聊天记录管理软件-Chatlog v0.0.15+dirty 实现RPA+AP实现外部企微群聊里的客服问答功能	https://www.yuque.com/pengzhiqiang999/xiaokenai/ohipf4ecpvgfdlos
+影刀RPA|点击图像如何把图像库的图像设置成变量	https://www.yuque.com/pengzhiqiang999/xiaokenai/dgzfyl40k6v88o7a
+影刀RPA小程序捕获不了?如何获取数据？	https://www.yuque.com/pengzhiqiang999/xiaokenai/gybcccre43qpey2k
+飞书通讯录案例	https://www.yuque.com/pengzhiqiang999/xiaokenai/qa3rf0idzisgf2iy
+影刀RPA权限问题删除不了文件？怎么解决	https://www.yuque.com/pengzhiqiang999/xiaokenai/ldebpiatgmy1guvx
+微信聊天文件获取小技巧	https://www.yuque.com/pengzhiqiang999/xiaokenai/zlupqpwopp9zqvv4
+python 键盘监听获取键盘按键	https://www.yuque.com/pengzhiqiang999/xiaokenai/vqf86wnzkngkk43n
+影刀RPA|捕获图像，截图不好截取怎么办？	https://www.yuque.com/pengzhiqiang999/xiaokenai/arqdixlap3pgyv6o
+《类Siri机器人 企业微信实现版》	https://www.yuque.com/pengzhiqiang999/xiaokenai/owzg480rf2etdbw1
+【店小秘】客服系统&影刀RPA企业发消息解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/zb94sio4u17du4bh
+影刀跨设备适配：1套逻辑+2类算法，解决图像失效/鼠标错位（含屏幕大小差异）	https://www.yuque.com/pengzhiqiang999/xiaokenai/rmaipwhaqmmitb2c
+企业微信和个人微信的文件获取思路	https://www.yuque.com/pengzhiqiang999/xiaokenai/syqu8eqwrv2mzb3a
+影刀RPA|企业微信中复制的图片不行直接保存，如何利用window原生api实现！	https://www.yuque.com/pengzhiqiang999/xiaokenai/oaud8botc2gdtfk1
+超过屏幕位置的下拉框选择	https://www.yuque.com/pengzhiqiang999/xiaokenai/mibu9ayirdaiy80d
+影刀RPA | 如何实现递归 实现win 批量数据抓取	https://www.yuque.com/pengzhiqiang999/xiaokenai/sbebk8ah80x2owcc
+获取剪切板 隐藏内容 剪切助手软件	https://www.yuque.com/pengzhiqiang999/xiaokenai/sfrv0u9ayf89vki1
+影刀RPA|如何精准控制鼠标滚动幅度大小	https://www.yuque.com/pengzhiqiang999/xiaokenai/exvvmknug1gpy5t9
+企微自定义应用-调度影刀机器人	https://www.yuque.com/pengzhiqiang999/xiaokenai/qpmpku6n7ocfevqt
+巧用歌单抓取歌曲信息	https://www.yuque.com/pengzhiqiang999/xiaokenai/lem476yy0ovn15d1
+巧用软件实现快速钉钉、微信、企业微信发消息	https://www.yuque.com/pengzhiqiang999/xiaokenai/mwuve6lkk891muqd
+影刀RPA | 巧用变量实现elif图像	https://www.yuque.com/pengzhiqiang999/xiaokenai/kmucv3wf5dka9iof
+网银自动化开发问题 合集	https://www.yuque.com/pengzhiqiang999/xiaokenai/ori0kgbvzaxypuc7
+影刀RPA遇到网银支付输入框怎么解决？“保姆级教程”	https://www.yuque.com/pengzhiqiang999/xiaokenai/upv0xv6e3odnrf7h
+通过键鼠盒子实现网银输入	https://www.yuque.com/pengzhiqiang999/xiaokenai/ia5irctzw66aitpr
+交通银行自动化输入网银 踩坑记录	https://www.yuque.com/pengzhiqiang999/xiaokenai/oipxx25cc5thwvl9
+驱动输入 dd输入 网银硬件输入	https://www.yuque.com/pengzhiqiang999/xiaokenai/vny5ey480alsdlms
+影刀等模拟键盘鼠标操作的软件引入第三方虚拟键盘、虚拟鼠标驱动导致远程服务受影响	https://www.yuque.com/pengzhiqiang999/xiaokenai/ig8dp2vcr8h8dmci
+网银自动化 农业银行 中国银行 实施经验	https://www.yuque.com/pengzhiqiang999/xiaokenai/wv8s9gcodegdiwn2
+影刀RPA如何控制阿谱斯网银实现u盘拔插自动化	https://www.yuque.com/pengzhiqiang999/xiaokenai/tgtawgi7baa8s197
+影刀RPA实现剪切板的图片保存到本地	https://www.yuque.com/pengzhiqiang999/xiaokenai/nb8l4bvwbrgmo5ly
+企业微信外部群聊发消息	https://www.yuque.com/pengzhiqiang999/xiaokenai/gu86pzfypwxkmo60
+企业微信会话存档问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/abp6t6cw6pvdsfei
+钉钉机器人监听(内部)群消息	https://www.yuque.com/pengzhiqiang999/xiaokenai/qd4b8ws9e54belkr
+微信hook1 实现微信聊天机器人	https://www.yuque.com/pengzhiqiang999/xiaokenai/bvqc53wyqguserem
+企业微信 插件	https://www.yuque.com/pengzhiqiang999/xiaokenai/wd74maryta1ve7o1
+qw hook方法3	https://www.yuque.com/pengzhiqiang999/xiaokenai/yc6xuomnknurnfc0
+微信hook 2	https://www.yuque.com/pengzhiqiang999/xiaokenai/rlm1ux1qwvz4x9vc
+影刀RPA|win下拉框选择	https://www.yuque.com/pengzhiqiang999/xiaokenai/yaxr65errwm1tt8g
+元素捕获偏移、软件细节捕获失败排查思路	https://www.yuque.com/pengzhiqiang999/xiaokenai/lp99lm6qzuzqipwv
+影刀RPA|元素可以效验点击就报错	https://www.yuque.com/pengzhiqiang999/xiaokenai/txgsag14blig0g2w
+窗口对象的那些事情 多开窗口	https://www.yuque.com/pengzhiqiang999/xiaokenai/uy4ges
+影刀RPA邮箱配置 授权码保姆级教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/dk8bme
+影刀RPA分享第95期|如何配置谷歌邮箱发送邮件？如何配置谷歌邮箱发送邮件？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ahig479gn2yp7p7m
+影刀RPA分享第96期|如何获取qq邮箱动态指定文件夹的邮件	https://www.yuque.com/pengzhiqiang999/xiaokenai/of9wgiq5qpm3np0m
+获取邮件中的附件 非附件	https://www.yuque.com/pengzhiqiang999/xiaokenai/yy2m1gm9hte665ux
+影刀RPA| 回复邮件时带⼊原邮件内容	https://www.yuque.com/pengzhiqiang999/xiaokenai/ry5xgnzma38y631t
+邮件发送太频繁 风控了怎么办	https://www.yuque.com/pengzhiqiang999/xiaokenai/ggmlxle018374vs9
+影刀RPA|飞书邮箱邮件发送——影刀发送邮件指令配置	https://www.yuque.com/pengzhiqiang999/xiaokenai/pc9e2o74bbliyye1
+Python 使用office365邮箱的发送邮件案例	https://www.yuque.com/pengzhiqiang999/xiaokenai/ww8xwvo38v0y6tef
+邮件拓展功能 倒序筛选	https://www.yuque.com/pengzhiqiang999/xiaokenai/em44hc18be3pb7ib
+巧用‘邮件分类’实现影刀RPA精准获取邮件内容	https://www.yuque.com/pengzhiqiang999/xiaokenai/rko7wkle2ikcg6cn
+技术文章：基于IMAP协议实现邮件智能分类与重复读取问题解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/go98ldbfvkd8xn7o
+网易邮箱大师配置凯方全球邮Kaifang GlobalMail（xx@qifu.com.cn）步骤（含协议解释）	https://www.yuque.com/pengzhiqiang999/xiaokenai/tgt45saeus6gn8a4
+Outlook	https://www.yuque.com/pengzhiqiang999/xiaokenai/kgmz8namislgzgiw
+163 编码版本 获取邮件	https://www.yuque.com/pengzhiqiang999/xiaokenai/ottr81vcoa7zsygz
+影刀发邮件常见报错原因分析及解决方案汇总	https://www.yuque.com/pengzhiqiang999/xiaokenai/uf4ey46wle1w4p2a
+获取邮件无法获取全部如何解决	https://www.yuque.com/pengzhiqiang999/xiaokenai/hk2g8fs3ptrtb26f
+邮件获取不到	https://www.yuque.com/pengzhiqiang999/xiaokenai/wz612au9eye893sc
+邮件发送动态html表格	https://www.yuque.com/pengzhiqiang999/xiaokenai/kv2hpf4vdg6h66lu
+邮件触发如何不会漏邮件	https://www.yuque.com/pengzhiqiang999/xiaokenai/qae7fkkvx49y1vrp
+如何发送含有图片的邮件	https://www.yuque.com/pengzhiqiang999/xiaokenai/pwyd69fk4cvooi9z
+影刀RPA屏幕解锁、屏幕锁屏指令使用详细教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/zg9xq2gdl1b43d1n
+网页专题 web最常见	https://www.yuque.com/pengzhiqiang999/xiaokenai/gu2ixm
+网页输入框不能输入？删除readonly属性一步解锁	https://www.yuque.com/pengzhiqiang999/xiaokenai/lg8p5qnfadvu5iay
+影刀RPA|天猫上架填写sku奇葩网页 异形表格如何处理	https://www.yuque.com/pengzhiqiang999/xiaokenai/cgtz5vmpswxivlff
+影刀RPA|一个指令将缩放的网页恢复到100%	https://www.yuque.com/pengzhiqiang999/xiaokenai/ofp7hzi9aldiidn1
+影刀RPA|如何实现5行代码搞定订单自动发货！	https://www.yuque.com/pengzhiqiang999/xiaokenai/gkzs0dsz8cbuc5ee
+影刀RPA|自动处理弹框(web)指令好用吗？本质原理是什么	https://www.yuque.com/pengzhiqiang999/xiaokenai/mi9iwwmuy406z6g7
+影刀RPA网页监听：保存媒体文件与抓包思路	https://www.yuque.com/pengzhiqiang999/xiaokenai/foer3hl1h9ow3ys7
+影刀RPA|遇到网页打开提示不是私密链接	https://www.yuque.com/pengzhiqiang999/xiaokenai/vko3gh1xqvruvqgu
+网页字体加密怎么破？影刀解决方案全攻略	https://www.yuque.com/pengzhiqiang999/xiaokenai/edi2dyl14qxqy80i
+天猫网页字体加密	https://www.yuque.com/pengzhiqiang999/xiaokenai/ab6hhi2sg9ls2vqk
+影刀RPA | 解决药房网字体加密	https://www.yuque.com/pengzhiqiang999/xiaokenai/axv4ebbssfv3uzmq
+在影刀RPA中遇到没有【下一页】按钮、不是【瀑布流】的网页如何翻页	https://www.yuque.com/pengzhiqiang999/xiaokenai/lfs54qdr2ue0gxd4
+内置属性 xbox-display = true	https://www.yuque.com/pengzhiqiang999/xiaokenai/go762t4pfq7giyfc
+影刀RPA | 保留格式复制网页中的某块区域内容的小技巧	https://www.yuque.com/pengzhiqiang999/xiaokenai/zr6504ymzl34btu1
+重写js方法 window.print()	https://www.yuque.com/pengzhiqiang999/xiaokenai/ahwig2sep9musrud
+影刀RPA|标题和网址都一样的多网页情况下选择打开指定网页	https://www.yuque.com/pengzhiqiang999/xiaokenai/ilhtdnpip9k3803e
+网页监听抓取小红书笔记内容视频和图片	https://www.yuque.com/pengzhiqiang999/xiaokenai/va906qqggpc0twhu
+影刀RPA|网页抓取数据的时候遇到不规则表格怎么办？	https://www.yuque.com/pengzhiqiang999/xiaokenai/hlwguf4mrpukcdzc
+影刀RPA|网页截图不全可能是什么原因？	https://www.yuque.com/pengzhiqiang999/xiaokenai/wr4aya1zgz4ig1rq
+在影刀RPA中带翻页的下拉框 比较少见 怎么解决？	https://www.yuque.com/pengzhiqiang999/xiaokenai/vqp5rb2z8d1vgx9f
+fail on RequestOnFrame , querySelectorAll	https://www.yuque.com/pengzhiqiang999/xiaokenai/dxmybesstsgkzuz3
+影刀RPA| 谷歌浏览器强制关闭恢复页面弹窗处理	https://www.yuque.com/pengzhiqiang999/xiaokenai/ogx26506lvvuhtiz
+影刀RPA网页图文保存为docx文档	https://www.yuque.com/pengzhiqiang999/xiaokenai/lxn1a5bv7pt0zew9
+js中常见得事件	https://www.yuque.com/pengzhiqiang999/xiaokenai/xd8gz79om9totwkd
+代码看起来没问题 但是报错No tab with id:1682523514.	https://www.yuque.com/pengzhiqiang999/xiaokenai/pf319gul7p80a0rw
+影刀RPA|错版网页的解决思路	https://www.yuque.com/pengzhiqiang999/xiaokenai/qyrafb914da3pew2
+影刀RPA文件下载指令常见问题大合集	https://www.yuque.com/pengzhiqiang999/xiaokenai/ufu9gu6wpc8pg3fo
+循环相似元素中提示下标值超过最大下标	https://www.yuque.com/pengzhiqiang999/xiaokenai/xxrc40swv4waulxg
+网页带话题标签#	https://www.yuque.com/pengzhiqiang999/xiaokenai/nazbzr8sowntwg6u
+影刀RPA | 通过装饰器实现应用一键更换浏览器 无需修改指令	https://www.yuque.com/pengzhiqiang999/xiaokenai/vwiv08akif48n3gd
+影刀RPA如何调用api启动比特浏览器和关闭浏览器	https://www.yuque.com/pengzhiqiang999/xiaokenai/imx579i2og4rqlki
+影刀RPA|截图不全,多了我不需要的数据 怎么解决？	https://www.yuque.com/pengzhiqiang999/xiaokenai/dg8c07r7hu5nl4t9
+影刀RPA|解决元素多层级问题 多个元素中找到可用的元素	https://www.yuque.com/pengzhiqiang999/xiaokenai/hz8q2dyi8tgatl29
+拼多多上架规格填写思路	https://www.yuque.com/pengzhiqiang999/xiaokenai/pqz7r74ltwctibke
+影刀RPA基金谷歌浏览器更新后 下载文件提示不安全 需要自己保留 怎么解决	https://www.yuque.com/pengzhiqiang999/xiaokenai/mnmg068l2uim0pwl
+批量数据抓取 加入随机数翻页	https://www.yuque.com/pengzhiqiang999/xiaokenai/hlrzry9yt2nuv2cp
+偏移 zoom属性相关	https://www.yuque.com/pengzhiqiang999/xiaokenai/veq0gslkk1hr3rns
+懒加载获取数据的另一种思路	https://www.yuque.com/pengzhiqiang999/xiaokenai/ehd65ix1rqb7kgnp
+影刀RPA|如何把Canvas标签元素 变成图片下载到本地	https://www.yuque.com/pengzhiqiang999/xiaokenai/uufxuie5qptxufi6
+懒加载网页 网页监听怎么写？	https://www.yuque.com/pengzhiqiang999/xiaokenai/gg1rmyonf6ybp9qr
+ie 捕获问题汇总	https://www.yuque.com/pengzhiqiang999/xiaokenai/ek7bgll0gvlmhr5q
+影刀浏览器关闭网页后不保存登录信息？	https://www.yuque.com/pengzhiqiang999/xiaokenai/eehmbgarzkru7xew
+网页截图 懒加载元素	https://www.yuque.com/pengzhiqiang999/xiaokenai/ansd63vlezov6ctq
+shadow-root网页自动化——三种方案解决捕获难题	https://www.yuque.com/pengzhiqiang999/xiaokenai/rx6q5lffpzmlvyem
+A generic error occurred in GDI+	https://www.yuque.com/pengzhiqiang999/xiaokenai/zcil9c5lqlp47z52
+影刀RPA|下载文件后如何给文件重命名呢？	https://www.yuque.com/pengzhiqiang999/xiaokenai/dcfmhpgg7gteu4up
+指定的浏览器页面尚未加载完成 网页加载报错	https://www.yuque.com/pengzhiqiang999/xiaokenai/zu8g63gqful2oy1u
+影刀RPA分享|网页抓取频繁崩溃？90%的人都忽略了这个内存问题！	https://www.yuque.com/pengzhiqiang999/xiaokenai/el1qlgqxhp817ti6
+如何在影刀内使用Chrome浏览器操作本地网页	https://www.yuque.com/pengzhiqiang999/xiaokenai/hmq6w66httco910y
+Chrome弹窗部分设置已重置	https://www.yuque.com/pengzhiqiang999/xiaokenai/bp1q7e2ikifmuoxw
+影刀RPA|淘宝登录风控怎么办？可以试试这个小妙招	https://www.yuque.com/pengzhiqiang999/xiaokenai/ybf93imquhggfq5b
+设置Chrome自动使用Flash插件	https://www.yuque.com/pengzhiqiang999/xiaokenai/cukh8fme42wipw9i
+如何解决网页无响应问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/ph1gmkevm438z3vh
+抖音下载视频 http下载	https://www.yuque.com/pengzhiqiang999/xiaokenai/plfwtfm7b06s286m
+影刀与 Firefox 浏览器的连接已断开，请尝试重启浏览器	https://www.yuque.com/pengzhiqiang999/xiaokenai/aevlf1ic4e2lmd52
+网页截图 利用软件截图	https://www.yuque.com/pengzhiqiang999/xiaokenai/lkm5vtipz8c2nhv1
+纯影刀实现xpath跨域	https://www.yuque.com/pengzhiqiang999/xiaokenai/azttq5swlweioeug
+影刀RPA|巧用eval函数实现对话框传入列表或者字段	https://www.yuque.com/pengzhiqiang999/xiaokenai/ko5rgzc9yfxeokb0
+IE浏览器元素捕获失败经验分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/pyun8amd3k5zrk2g
+Chrome多开独立环境——一键生成多个独立用户	https://www.yuque.com/pengzhiqiang999/xiaokenai/ck1ef6ysr028upqd
+iframe跨域元素定位——4种方法从简到难	https://www.yuque.com/pengzhiqiang999/xiaokenai/pgirpwvzg3bzhilv
+网页 悬浮数据的获取	https://www.yuque.com/pengzhiqiang999/xiaokenai/eqazcurd90pmv9oz
+如何利用影刀去下载网页中的视频	https://www.yuque.com/pengzhiqiang999/xiaokenai/kmrlexg5z2xhedxn
+网页截图利用打印和js语法截图	https://www.yuque.com/pengzhiqiang999/xiaokenai/or6n0v5dz5entgvr
+网页不行直接获取跳转链接怎么办	https://www.yuque.com/pengzhiqiang999/xiaokenai/khgtrkpc4fdx93xp
+报错提示The elementId field is required.	https://www.yuque.com/pengzhiqiang999/xiaokenai/uehk4lh76rz7etqe
+同浏览器多用户 网页	https://www.yuque.com/pengzhiqiang999/xiaokenai/uu7pxblo33lb15xc
+影刀RPA网页元素捕获不到？运行时找不到元素？这篇全搞定	https://www.yuque.com/pengzhiqiang999/xiaokenai/yyzdbll564xglpoz
+影刀RPA|遇到奇葩网页，如何把网页导出 ？singlefile插件分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/cssetp4gdx1dxc0n
+网页截图方案大全——从简单截图到手机版长截图	https://www.yuque.com/pengzhiqiang999/xiaokenai/kprqbiggculrnnen
+弹窗处理全攻略——从广告弹窗到浏览器弹窗，一篇搞定	https://www.yuque.com/pengzhiqiang999/xiaokenai/isshehq02nmxd2dp
+插件处理弹窗	https://www.yuque.com/pengzhiqiang999/xiaokenai/os5hkgeee4ecekxa
+关闭谷歌下载提示 去除影刀插件弹窗	https://www.yuque.com/pengzhiqiang999/xiaokenai/glpr91hsbwg2qnv3
+通过元素属性特征判断是否弹窗 提取归纳 网页弹窗思路	https://www.yuque.com/pengzhiqiang999/xiaokenai/keed9g7ut2lshts1
+js相关	https://www.yuque.com/pengzhiqiang999/xiaokenai/lep0oxczi8gbkxdu
+影刀rpa 执行js脚本 使用jquery语法	https://www.yuque.com/pengzhiqiang999/xiaokenai/bkoax71sgvgym0gg
+全平台风控破解实操教程：从基础配置到多场景落地 v20260208	https://www.yuque.com/pengzhiqiang999/xiaokenai/mck2k9zn1exp65oy
+影刀RPA在数据抓取过程中实现定时更换代理	https://www.yuque.com/pengzhiqiang999/xiaokenai/sz0eg5yysqgmagih
+【干货】多账号运营怕封号？指纹浏览器+RPA：跨境人的“防关联”财富密码！	https://www.yuque.com/pengzhiqiang999/xiaokenai/ugugek9ggyywguw5
+ip池的更换	https://www.yuque.com/pengzhiqiang999/xiaokenai/fss3ggx4t33lpgyp
+验证码处理全攻略——从简单滑块到reCAPTCHA	https://www.yuque.com/pengzhiqiang999/xiaokenai/kuagbry57dp2sppo
+影刀RPA遇到滑块问题如何解决	https://www.yuque.com/pengzhiqiang999/xiaokenai/nbyx4g40ikrfy8ll
+发票识别 国家税务总局全国增值税发票查验平台	https://www.yuque.com/pengzhiqiang999/xiaokenai/mtsty9zd5mxkgfry
+国家税务总局全国增值税发票查验平台 验证码	https://www.yuque.com/pengzhiqiang999/xiaokenai/vqyhmicqccuxwiad
+影刀RPA|客户端出现验证码怎么办？缺口滑块缺口元素捕获不到？	https://www.yuque.com/pengzhiqiang999/xiaokenai/zgg11yxprq43dfpm
+淘宝验证码 淘宝新验证码 物体识别 成功率80%	https://www.yuque.com/pengzhiqiang999/xiaokenai/plqqx2la1gzmnq1g
+影刀RPA |“变速缺口滑块”的解决方案 附案例分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/axkkc72a169yp0no
+多缺口滑块	https://www.yuque.com/pengzhiqiang999/xiaokenai/ieq9glsm14p2zug0
+唯品会 悬浮	https://www.yuque.com/pengzhiqiang999/xiaokenai/di4175vnno1yh2ct
+天猫新滑块解决思路	https://www.yuque.com/pengzhiqiang999/xiaokenai/hzc9a3hizu78ak2n
+单缺口滑块 js逆向分析	https://www.yuque.com/pengzhiqiang999/xiaokenai/ksgcixp76gg14xg5
+特殊滑块验证码解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/en60oa152hiz1zsz
+懒加载	https://www.yuque.com/pengzhiqiang999/xiaokenai/er5ukn19ke8uqtnt
+懒加载如何抓取数据	https://www.yuque.com/pengzhiqiang999/xiaokenai/gms7s12r94gune52
+懒加载网页数据抓取——通用解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/ahqgxwy8c6l74iyy
+懒加载 循环点击	https://www.yuque.com/pengzhiqiang999/xiaokenai/go3pndmtggupofo9
+懒加载 元素在中间	https://www.yuque.com/pengzhiqiang999/xiaokenai/fkqnv1c1cnzxd7zm
+影刀RPA瀑布流网页越滚越卡？这个方法让采集稳定跑到底	https://www.yuque.com/pengzhiqiang999/xiaokenai/zrbozq1x4l4rh080
+影刀RPA如何判断复选框是否被被勾选	https://www.yuque.com/pengzhiqiang999/xiaokenai/qgpxgv
+增值税发票	https://www.yuque.com/pengzhiqiang999/xiaokenai/wv4bsc
+Cookies登录与删除——影刀全套Cookie操作指南	https://www.yuque.com/pengzhiqiang999/xiaokenai/nbf6cp
+删除cookies	https://www.yuque.com/pengzhiqiang999/xiaokenai/pgahbw9tblzk4sxn
+大元素找小元素 订单号场景问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/ue8wn92xkadiimbk
+影刀RPA 遇到原网页跳转的元素如何在新网页打开	https://www.yuque.com/pengzhiqiang999/xiaokenai/wi6m1kazqwb3otq2
+影刀RPA|悬浮元素遮挡 导致点击不了	https://www.yuque.com/pengzhiqiang999/xiaokenai/yy6n81dlb8r8mfpx
+指令如何使用和配置 报错怎么解决	https://www.yuque.com/pengzhiqiang999/xiaokenai/qq12dm6ltbqffeox
+在线文档wps 钉钉 腾讯文档常见问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/ghgmnmo6pg39xgg1
+【TIP】在线表更新_钉钉监听机器人简化版	https://www.yuque.com/pengzhiqiang999/xiaokenai/eoh30zusqm4lgkw6
+利用Everyting的HTTP服务器实现快速文件定位及下载局域网内共享文件	https://www.yuque.com/pengzhiqiang999/xiaokenai/mpwgdgu0caao2nzp
+python3实现杀死所有Word进程和或者其他应用的进程	https://www.yuque.com/pengzhiqiang999/xiaokenai/xnh5mw9gzzsm0d2u
+钉钉发文件	https://www.yuque.com/pengzhiqiang999/xiaokenai/mq233ygsg68650k7
+影刀RPA | 如何实现操作wps在线文档	https://www.yuque.com/pengzhiqiang999/xiaokenai/al0exbdb1l5qzisf
+腾讯文档【初始化不成功】	https://www.yuque.com/pengzhiqiang999/xiaokenai/qho96sq3pmzy2xxk
+日期相关	https://www.yuque.com/pengzhiqiang999/xiaokenai/oggzhryu5rbuoykp
+影刀RPA分享202期|美团酒店后台管理奇葩日期选择	https://www.yuque.com/pengzhiqiang999/xiaokenai/gvhdngp96wfbagvb
+影刀RPA|不会吧，这个日期容错机制不会还有人没加吧~	https://www.yuque.com/pengzhiqiang999/xiaokenai/lxct8fw6nktit08y
+影刀RPA|Canvas元素的日期如何选择？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ari25ybnbxwpg7cp
+影刀RPA设计一个非常通用的日期选择-坐标思路	https://www.yuque.com/pengzhiqiang999/xiaokenai/xo9l3pe3vm6vmlgx
+影刀RPA|关于日期你们肯定会遇到的问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/rsax17bryy770a59
+word	https://www.yuque.com/pengzhiqiang999/xiaokenai/dzasft5mkgripvcd
+影刀RPA实现word表格和格式设置	https://www.yuque.com/pengzhiqiang999/xiaokenai/eavh26s465ksb6m6
+wrod实现填充表格	https://www.yuque.com/pengzhiqiang999/xiaokenai/zg8htb7xup7r2cxg
+关闭word指令报错	https://www.yuque.com/pengzhiqiang999/xiaokenai/zkgsb0yi9sa5vn2g
+word新建出现错误	https://www.yuque.com/pengzhiqiang999/xiaokenai/rq4kt91yw05gkr99
+word启动不了	https://www.yuque.com/pengzhiqiang999/xiaokenai/kvctma4mrowehmte
+OCR	https://www.yuque.com/pengzhiqiang999/xiaokenai/gn94nto0tvhhgtcd
+OCR识别报错：内存不足	https://www.yuque.com/pengzhiqiang999/xiaokenai/mp091lgcdrg219gq
+白嫖微信ocr 接口版本	https://www.yuque.com/pengzhiqiang999/xiaokenai/goccrp5nckdzrlgy
+白嫖腾讯ocr	https://www.yuque.com/pengzhiqiang999/xiaokenai/haieroksk5o12zau
+文件 文件夹 压缩包	https://www.yuque.com/pengzhiqiang999/xiaokenai/lwtm6m
+影刀RPA|如何实现python代码加密让别人看不懂源码	https://www.yuque.com/pengzhiqiang999/xiaokenai/bcmxsws67h1h6tpu
+如何定时删除过期文件？？？	https://www.yuque.com/pengzhiqiang999/xiaokenai/qb8xtip6c42cs3kf
+影刀RPA实现加密压缩文件	https://www.yuque.com/pengzhiqiang999/xiaokenai/uiuyclskigxrdgsg
+解压文件 文件夹问题 ftp	https://www.yuque.com/pengzhiqiang999/xiaokenai/rvy25e
+影刀内嵌的ftplib上传文件，中文文件乱码解决办法	https://www.yuque.com/pengzhiqiang999/xiaokenai/dbemi5zbosi97ax2
+影刀RPA|如何去除文件夹里面的重复文件，无视文件名	https://www.yuque.com/pengzhiqiang999/xiaokenai/ts2gz40r2l2lduts
+ftp上传文件失败	https://www.yuque.com/pengzhiqiang999/xiaokenai/cum5g33llgsli1c8
+不解压获取zip内文件名称	https://www.yuque.com/pengzhiqiang999/xiaokenai/clcanazl1tgh9h8a
+解决影刀RPA解压文件偶发乱码问题：简单有效的 Python 方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/bwy802
+影刀RPA|访问局域网下共享文件夹的网络文件位置	https://www.yuque.com/pengzhiqiang999/xiaokenai/ga4iqnq9qpft599l
+pdf 转换高清图片	https://www.yuque.com/pengzhiqiang999/xiaokenai/fql14kl5bgtvnuo8
+指令相关问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/dpgwoklwuvn4q5rm
+影刀RPA | 随机数指令的妙用，实现随机点击 随机选择等场景	https://www.yuque.com/pengzhiqiang999/xiaokenai/ymbvo930gkvgvtug
+存在无法识别的自定义指令	https://www.yuque.com/pengzhiqiang999/xiaokenai/ldhp40dov1g8ka8c
+影刀RPA|运行流程发现卡指令怎么办	https://www.yuque.com/pengzhiqiang999/xiaokenai/ida5bhtg8ogbun8k
+影刀RPA|写流程一定要有的好习惯！不然报错你哭都来不及！	https://www.yuque.com/pengzhiqiang999/xiaokenai/davvmdszkybirbob
+最常用到的指令	https://www.yuque.com/pengzhiqiang999/xiaokenai/awv9fkc9gcqumm7p
+发布到企业的指令 怎么从企业里面移除	https://www.yuque.com/pengzhiqiang999/xiaokenai/ggfgc51oeoheh23l
+指令分享源码	https://www.yuque.com/pengzhiqiang999/xiaokenai/gx6mga0p48geanpo
+私有云 专有云 使用问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/dv3v201wdcf6s8b9
+公有云开发的应用导入私有云客户端不可以使用	https://www.yuque.com/pengzhiqiang999/xiaokenai/nz0ln1kvefymk1ou
+api调用流程，上传输入内容阈值是多少，有知道的	https://www.yuque.com/pengzhiqiang999/xiaokenai/lyo71azph4hamhad
+专有云开启录屏方式	https://www.yuque.com/pengzhiqiang999/xiaokenai/lrr0nl9tkxz1t348
+私有云 升级相关问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/lffzm63i965ftfxf
+得物升级记录	https://www.yuque.com/pengzhiqiang999/xiaokenai/ztgdbfksythxf84q
+私有云 现象应用下载失败 解决清空日志文件	https://www.yuque.com/pengzhiqiang999/xiaokenai/ngqg4tcmkbvncboq
+部署过程	https://www.yuque.com/pengzhiqiang999/xiaokenai/pcq479akbgrpk00m
+私有云升级全流程，踩坑记录	https://www.yuque.com/pengzhiqiang999/xiaokenai/makcn6o5ic37yggn
+私有云6.2部署文档	https://www.yuque.com/pengzhiqiang999/xiaokenai/hpnfftntea26a1vq
+白皮书	https://www.yuque.com/pengzhiqiang999/xiaokenai/irvxg69og9fq3xfd
+部署物料	https://www.yuque.com/pengzhiqiang999/xiaokenai/quup77z5tf71dag1
+03私有云注册账号 下载客户端	https://www.yuque.com/pengzhiqiang999/xiaokenai/yysoqn0llt9x1wsq
+00下载必要软件	https://www.yuque.com/pengzhiqiang999/xiaokenai/ubg4x1s11mdmatgr
+01物料下载	https://www.yuque.com/pengzhiqiang999/xiaokenai/nn3cf81t042yanig
+02部署教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/kgwvdk1ixrn636p9
+私有云 调度报错	https://www.yuque.com/pengzhiqiang999/xiaokenai/cp26hw8gcfdtiadw
+专有云ocr	https://www.yuque.com/pengzhiqiang999/xiaokenai/rhrtgcg11p9y8cug
+指令管理 批量更新 运维	https://www.yuque.com/pengzhiqiang999/xiaokenai/of5z4314tia4h34k
+影刀RPA | 私有云如何安装第三方python包	https://www.yuque.com/pengzhiqiang999/xiaokenai/nube5g3lr8ontwni
+公有云转私有云 应用 指令 导出应用	https://www.yuque.com/pengzhiqiang999/xiaokenai/maxgv6tf6pn1hc8m
+东芝电梯 私有云 迁移经验	https://www.yuque.com/pengzhiqiang999/xiaokenai/vbykvhe6uu2o2dxz
+私有云 记录一个安装模块问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/sm1ox512lyq146gb
+触发器 定时任务	https://www.yuque.com/pengzhiqiang999/xiaokenai/lvbqazokf02wgi4y
+影刀RPA|邮件触发的时候可以获取触发的邮箱账号吗？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ehg8lgfbn26hy4fc
+影刀运行回放设置以及工程目录说明	https://www.yuque.com/pengzhiqiang999/xiaokenai/vvqspwgqs1xccxs5
+定位任务 重启影刀	https://www.yuque.com/pengzhiqiang999/xiaokenai/pvqo8x3mm5zhy6c1
+触发器选择不了已经发版的应用	https://www.yuque.com/pengzhiqiang999/xiaokenai/bu7nch92qaabbzwv
+影刀RPA|文件触发器为啥会失效？或者重复触发？	https://www.yuque.com/pengzhiqiang999/xiaokenai/opkl2zk1bx81zzk1
+邮件触发器会重复触发吗 各类情况整合	https://www.yuque.com/pengzhiqiang999/xiaokenai/mzailyfnn5dvloy7
+task failed用户不具备应用使用权限	https://www.yuque.com/pengzhiqiang999/xiaokenai/drepri4bgn9g8amt
+单机版问题合集	https://www.yuque.com/pengzhiqiang999/xiaokenai/tzxkio
+单机版触发器保姆版，一学就会！	https://www.yuque.com/pengzhiqiang999/xiaokenai/cym7rbkcgn083ub1
+单机版导入私有云	https://www.yuque.com/pengzhiqiang999/xiaokenai/bvy39t3hc0qwyrx5
+单机版安装python包	https://www.yuque.com/pengzhiqiang999/xiaokenai/wm0ukdi2pkowdf3s
+影刀RPA公有云、专有云、单机版有什么区别？怎么选？	https://www.yuque.com/pengzhiqiang999/xiaokenai/zrosypzw4y4gr8mb
+单机版启动	https://www.yuque.com/pengzhiqiang999/xiaokenai/lcfvvacxvv5uzpv2
+在线应用导入到单机版	https://www.yuque.com/pengzhiqiang999/xiaokenai/cf1g9u
+单机版定时任务	https://www.yuque.com/pengzhiqiang999/xiaokenai/kqy135
+公有云指令转换单机版指令	https://www.yuque.com/pengzhiqiang999/xiaokenai/xgpntz
+应用问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/pkn02p0zch7feaw2
+影刀RPA|由于缺失MSVCR14X.dll，无法继续执行代码	https://www.yuque.com/pengzhiqiang999/xiaokenai/ylgg5inz951ouf24
+影刀RPA|如何实现应用高级加密 让别人看不懂源码？	https://www.yuque.com/pengzhiqiang999/xiaokenai/gzgp0vkanedqdoef
+C盘空间不够！影刀工作目录缓存太大，挤爆C盘了怎么办？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ug1h8mlfa1ac3q3t
+加载应用失败怎么处理	https://www.yuque.com/pengzhiqiang999/xiaokenai/gb9yrvtmxg49ppz1
+影刀RPA|如何限制分享的应用给指定的人使用	https://www.yuque.com/pengzhiqiang999/xiaokenai/yoviyfemxkfq5tva
+解压应用文件失败，请联系官方	https://www.yuque.com/pengzhiqiang999/xiaokenai/bt92dgmlgft9zlgd
+应用问题 应用打不开 应用分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/gmlb2pfczwwgself
+影刀RPA|误删流程怎么恢复？	https://www.yuque.com/pengzhiqiang999/xiaokenai/tqt2hsnrmhvdmc1h
+debug重中之重 （专题课程）	https://www.yuque.com/pengzhiqiang999/xiaokenai/bgfn34
+打开电脑软件时弹出的用户账户控制窗口如何关闭	https://www.yuque.com/pengzhiqiang999/xiaokenai/rxcf715ddzkrmyu9
+影刀RPA应用分享和协作开发	https://www.yuque.com/pengzhiqiang999/xiaokenai/xv6ntolbgwgvrxk0
+命令行启动应用 其他 应用设置快捷方式	https://www.yuque.com/pengzhiqiang999/xiaokenai/et0mz0e91qo2uynx
+应用发版 回退版本	https://www.yuque.com/pengzhiqiang999/xiaokenai/qaknkxfuh0vopz5g
+应用执行失败:应用下载失败，请检查网络	https://www.yuque.com/pengzhiqiang999/xiaokenai/qsvsa2mxw92hhrz4
+影刀RPA|恶心的csv，让客户以为影刀出现了bug~	https://www.yuque.com/pengzhiqiang999/xiaokenai/gm4zzavxeipsqw4p
+应用一直卡运行 不停止	https://www.yuque.com/pengzhiqiang999/xiaokenai/vgsa06cp90xca306
+获取的应用运行时提示下载应用失败	https://www.yuque.com/pengzhiqiang999/xiaokenai/rd2t21d4qgkfu2yl
+影刀学院问题 100问？持续更新~	https://www.yuque.com/pengzhiqiang999/xiaokenai/dz0fystp9agul3fh
+提交不了作业	https://www.yuque.com/pengzhiqiang999/xiaokenai/gddy98wazpggn8nv
+手机自动化常见问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/hfg73m
+云手机产品推荐 可复制源码	https://www.yuque.com/pengzhiqiang999/xiaokenai/ovmo2sr10s3d5t4i
+影刀RPA|如何解决手机滚动下拉框 通用解决方法	https://www.yuque.com/pengzhiqiang999/xiaokenai/cl8nw15arit85c3z
+影刀RPA|手机如何设置常亮？如果电池起火了怎么办？	https://www.yuque.com/pengzhiqiang999/xiaokenai/vilg16wp280u2b8p
+影刀RPA|手机自动化无法获取准确UI树解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/hfo4z4toxrl0afso
+影刀RPA|手机自动化并发过程中如果流程报错怎么办？技术思路分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/uggi1n654wp7uca8
+影刀RPA|手机自动化多投屏工具	https://www.yuque.com/pengzhiqiang999/xiaokenai/kl4q3bk0rg29xcgu
+影刀RPA | 手机系统更新后投屏变成全黑了？黑屏	https://www.yuque.com/pengzhiqiang999/xiaokenai/vae7bqxbrk8hmvi2
+影刀RPA | 手机自动化如何选择实体手机型号	https://www.yuque.com/pengzhiqiang999/xiaokenai/chesifolyoc9fbh8
+影刀RPA|手机自动化如何并发传入对应的账号密码	https://www.yuque.com/pengzhiqiang999/xiaokenai/roye0uvnp6ycq3h1
+影刀RPA | 客户端&手机自动化 元素不在当前屏幕点击没成功导致报错	https://www.yuque.com/pengzhiqiang999/xiaokenai/gfyk3twk9240a6s2
+影刀RPA | 手机自动化控价场景，技术解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/gg24m5b78lvn60fq
+影刀RPA|如何限制手机充电到100%，避免火灾产生	https://www.yuque.com/pengzhiqiang999/xiaokenai/nzcmp3omn0ysg3zu
+影刀RPA|能否不手动链接手机就实现手机自动化	https://www.yuque.com/pengzhiqiang999/xiaokenai/krvu6km60ir8yqh6
+影刀RPA 手机自动化各种问题合集 “保姆级别教程”	https://www.yuque.com/pengzhiqiang999/xiaokenai/pqf2u6i41l9z3b9n
+可能的原因	https://www.yuque.com/pengzhiqiang999/xiaokenai/qo3631wnfgcgdxxy
+手机管理器 启动位置	https://www.yuque.com/pengzhiqiang999/xiaokenai/matdr69xfrx7n7qw
+手机自动化连接后屏幕黑屏	https://www.yuque.com/pengzhiqiang999/xiaokenai/egelm9cx2vvqa1lf
+手机自动化|连接手机和滑动屏幕等待时间很长 解决方法、异常掉线 解决办法	https://www.yuque.com/pengzhiqiang999/xiaokenai/hq9iucbl1uzba3sx
+uiautomator2模式 https报错	https://www.yuque.com/pengzhiqiang999/xiaokenai/tdvzww47gty45z0e
+影刀RPA|手机小红书如何循环进入一个个笔记编辑呢？？？附带解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/gr05bfi8252444af
+手机自动化指令“if手机包含”发送报错“selector参数类型不正确”	https://www.yuque.com/pengzhiqiang999/xiaokenai/cd2ainozfpc6mo8x
+手机自动化 滑块 模拟滑动停顿	https://www.yuque.com/pengzhiqiang999/xiaokenai/lb3zpg70c2hxe8yb
+影刀RPA_手机中的滚动日期选择框 怎么选择日期_实战教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/buvh4adpr8i1a9n7
+抓包&攻克	https://www.yuque.com/pengzhiqiang999/xiaokenai/gr7zgld6xv6l94ud
+抖音图片下载	https://www.yuque.com/pengzhiqiang999/xiaokenai/tlatg4uo8tn1sk7l
+HOOK技术 装饰器改写逻辑	https://www.yuque.com/pengzhiqiang999/xiaokenai/nd4nlcqxeb4ykd7l
+攻克抓包 手机自动化	https://www.yuque.com/pengzhiqiang999/xiaokenai/apf1kyqum60gpddo
+抖音 小红书抓包思路	https://www.yuque.com/pengzhiqiang999/xiaokenai/wxorzb8101dc55ze
+高版本安卓抓包教程 配合攻克 fiddler等等	https://www.yuque.com/pengzhiqiang999/xiaokenai/lg5mve75z3s4angq
+windows安装OpenSSL	https://www.yuque.com/pengzhiqiang999/xiaokenai/gop0cixw0xxqfd4a
+手机自动化点击图像提示报错	https://www.yuque.com/pengzhiqiang999/xiaokenai/oiel2avops3ygqxe
+手机不行截图？遇到不能截图的APP怎么办？	https://www.yuque.com/pengzhiqiang999/xiaokenai/uw90gnxff74ng5ow
+手机自动化 点选验证码 通杀解决	https://www.yuque.com/pengzhiqiang999/xiaokenai/uv8e8w7gqglz8q20
+影刀RPA | oppo、真我手机安装不了手机自动化安装包 Appium Settings 导致连接不上	https://www.yuque.com/pengzhiqiang999/xiaokenai/alnk2t3pv4mxgaap
+如何快速定位到密码	https://www.yuque.com/pengzhiqiang999/xiaokenai/bamksbo0wd4gwqqd
+基于位置坐标思路获取饿了么 美团 得物等app 数据思路	https://www.yuque.com/pengzhiqiang999/xiaokenai/ovm96pruhhovnc7z
+影刀RPA|如何判断手机日期选择框有没有被选择	https://www.yuque.com/pengzhiqiang999/xiaokenai/wpa4gfqwt554gbk8
+win11正式版怎么安装新版WSA子系统【详细步骤】	https://www.yuque.com/pengzhiqiang999/xiaokenai/mw8d1dyhfrbgfn8s
+手机 电脑 设置代理改IP 手机改地址	https://www.yuque.com/pengzhiqiang999/xiaokenai/ccgpydf22xyp5h0y
+iOS 抓包最简单方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/qvllg005w9tmod9a
+影刀RPA | 手机自动化硬件的选择，手机型号选择什么？	https://www.yuque.com/pengzhiqiang999/xiaokenai/zvtffgcokr68qcf7
+手机自动化循环超过下标值	https://www.yuque.com/pengzhiqiang999/xiaokenai/nflsl32t2iyd3hrt
+影刀RPA| 一行代码实现搞定打电话发短信	https://www.yuque.com/pengzhiqiang999/xiaokenai/flww9ayz30fkm7at
+影刀RPA|手机自动化长按没反应	https://www.yuque.com/pengzhiqiang999/xiaokenai/rl64agddncfbanmp
+手机长截屏  截图 系统自带和adb	https://www.yuque.com/pengzhiqiang999/xiaokenai/cchne1xs9niwq0em
+影刀RPA | 手机自动化弹窗解决办法	https://www.yuque.com/pengzhiqiang999/xiaokenai/hapcpxpbmtvmki12
+手机连接云手机 废弃	https://www.yuque.com/pengzhiqiang999/xiaokenai/mp4nziq6yp566zeo
+手机自动化元素定位技巧xpath	https://www.yuque.com/pengzhiqiang999/xiaokenai/azkm0bfcer1fazs7
+华为手机连接后无法解锁密码	https://www.yuque.com/pengzhiqiang999/xiaokenai/bloar8g1tgwdiu6c
+如何扩展手机自动化指令功能 adb命令	https://www.yuque.com/pengzhiqiang999/xiaokenai/wm2cwhx3mk15kcva
+手机多线程 并发1	https://www.yuque.com/pengzhiqiang999/xiaokenai/ggabl1e7gyr805bd
+手机等待元素偶先报错	https://www.yuque.com/pengzhiqiang999/xiaokenai/ka2df8mwc76vwv92
+云上的虚拟机连接本地的实体机 非同wifi下	https://www.yuque.com/pengzhiqiang999/xiaokenai/go3rvlieh0l5wdly
+手机如何进行无线连接	https://www.yuque.com/pengzhiqiang999/xiaokenai/hrohnn7nycfr687f
+手机app单缺口滑块解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/okd1fhx2hmx6ky9c
+影刀RPA|手机数据抓取如何判断已经到底部了	https://www.yuque.com/pengzhiqiang999/xiaokenai/nw490a7sg60v8bla
+群控手机场景整理	https://www.yuque.com/pengzhiqiang999/xiaokenai/ch70lg1no4g8doe2
+影刀RPA如何操作微信自动扫码支付 实现无人支付	https://www.yuque.com/pengzhiqiang999/xiaokenai/gcgs4rcgmagqyhe8
+手机自动化捕获元素偏移	https://www.yuque.com/pengzhiqiang999/xiaokenai/xzmpkilwcbxwov5k
+app中的h5网页版	https://www.yuque.com/pengzhiqiang999/xiaokenai/cm6mtncb9utb5hyb
+手机多线程 并发2	https://www.yuque.com/pengzhiqiang999/xiaokenai/kgwbaiwe1czznv1s
+手机自动化：获取手机元素信息	https://www.yuque.com/pengzhiqiang999/xiaokenai/fuw05s
+影刀RPA | 手机自动化如何使用pc自动化的指令	https://www.yuque.com/pengzhiqiang999/xiaokenai/yrxg9u
+python 编码版 编辑器问题 模块	https://www.yuque.com/pengzhiqiang999/xiaokenai/lgb73q
+钉钉机器人如何发送图文并茂的消息（无需图床，支持外部群）	https://www.yuque.com/pengzhiqiang999/xiaokenai/mffrcdoxswgq1mi2
+影刀RPA|调度模式会下载最新版本python包？如何查询应用引用的所有指令和对应python包？	https://www.yuque.com/pengzhiqiang999/xiaokenai/fldoep6kyog7xace
+影刀RPA|编码版如何使用云元素库中的元素	https://www.yuque.com/pengzhiqiang999/xiaokenai/zzol0wyybs5c5blz
+编码模式使用捕获的元素	https://www.yuque.com/pengzhiqiang999/xiaokenai/pmc5vfc5us34r950
+Python中可以连续执行dos命令。	https://www.yuque.com/pengzhiqiang999/xiaokenai/miyze6qv7qggnmfv
+win32api库隐藏文件或者文件夹	https://www.yuque.com/pengzhiqiang999/xiaokenai/rr8xph7x16ahew08
+dictdiffer库 对比两个字典间的差异	https://www.yuque.com/pengzhiqiang999/xiaokenai/git5u25676wlvbzs
+影刀RPA调用emoji库删除文本中的表情符号	https://www.yuque.com/pengzhiqiang999/xiaokenai/uyr73958qvsbyuip
+自己写可视化源码在哪里	https://www.yuque.com/pengzhiqiang999/xiaokenai/ui2idxyehnqv37i1
+python 调用打印机	https://www.yuque.com/pengzhiqiang999/xiaokenai/ghyxvvopupifp3uh
+安装模块成功但实际依赖的库在本地环境没有	https://www.yuque.com/pengzhiqiang999/xiaokenai/fw2pgz5078ngo0ff
+pythonnet实现，.NET语言调用	https://www.yuque.com/pengzhiqiang999/xiaokenai/aft7g38ucpf02qzg
+影刀RPA|快速获取顺丰快递物流轨迹	https://www.yuque.com/pengzhiqiang999/xiaokenai/nygonmololb1yw9d
+模块安装 会影响程序的运行时间吗？ 不会	https://www.yuque.com/pengzhiqiang999/xiaokenai/mzn3ourxndrhm8k9
+新建Python模块，一直在转圈	https://www.yuque.com/pengzhiqiang999/xiaokenai/sgs60b
+影刀RPA|如何生成默认人工签名图片，绕过机器审核	https://www.yuque.com/pengzhiqiang999/xiaokenai/fcsx5ru2yg70892e
+下载模块出现问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/at0rogicesp728r2
+Python启动和退出相关问题 Dll load Failed	https://www.yuque.com/pengzhiqiang999/xiaokenai/rhtbuhnz4goyvp7i
+基于高德地图api实现地址补全	https://www.yuque.com/pengzhiqiang999/xiaokenai/ugklocem19e1glma
+科学学习 gpt	https://www.yuque.com/pengzhiqiang999/xiaokenai/iy5g62vgash6hamg
+编码版用可视化全局变量和流程参数	https://www.yuque.com/pengzhiqiang999/xiaokenai/gyails4i93y9y0i4
+白嫖七牛云_免费10G图床	https://www.yuque.com/pengzhiqiang999/xiaokenai/lo5km6h4a7xseg7x
+维格表图床	https://www.yuque.com/pengzhiqiang999/xiaokenai/bfn16gktosamglkm
+pynput 库 实现鼠标操作	https://www.yuque.com/pengzhiqiang999/xiaokenai/bpwcttwpgqc4ltki
+如何升级影刀RPA内置python版本	https://www.yuque.com/pengzhiqiang999/xiaokenai/dnritt
+python执行程序提示 can't start new thread 报错	https://www.yuque.com/pengzhiqiang999/xiaokenai/ffpeg2ugmsyczwxn
+影刀如何调用pyqt5实现应用运行完成展示一个界面	https://www.yuque.com/pengzhiqiang999/xiaokenai/asqf7y8ey5zp4wii
+影刀RPA|dos指令调用其他脚本 python java	https://www.yuque.com/pengzhiqiang999/xiaokenai/yw9hxgg9bhpq7rzy
+python流程如何import另一个本地纯py脚本作为模块	https://www.yuque.com/pengzhiqiang999/xiaokenai/asvz94idpmooyxed
+编码互转	https://www.yuque.com/pengzhiqiang999/xiaokenai/gl13iq31tw75pn1a
+关于python中Crypto库和pycryptodome库无法使用的解决方法	https://www.yuque.com/pengzhiqiang999/xiaokenai/mhp20gm3d1k6isyb
+影刀RPA开代理后requests连接失败的问题解决方法 OpenAI: HTTPSConnectionPool(host='api.openai.com', port=443)	https://www.yuque.com/pengzhiqiang999/xiaokenai/ou07r2u3bekhh0wp
+pyautogui模块 实现键盘长按	https://www.yuque.com/pengzhiqiang999/xiaokenai/ulfzqfakgra27gwl
+win32gui 获取鼠标状态 其他	https://www.yuque.com/pengzhiqiang999/xiaokenai/syxcpcu2mvihfans
+keyboard模块实现键盘	https://www.yuque.com/pengzhiqiang999/xiaokenai/vk5ds15w1cqgb39i
+小技巧&常见问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/icu11honstcluo2w
+Excel 透视表 列排序	https://www.yuque.com/pengzhiqiang999/xiaokenai/vyrznieg6pvwuwdl
+影刀RPA|键盘输入总是少输入几个数字怎么解决	https://www.yuque.com/pengzhiqiang999/xiaokenai/lmvtbsq772piiv10
+运行影刀应用报错：DLL load failed	https://www.yuque.com/pengzhiqiang999/xiaokenai/aogs21tovv06gix7
+影刀RPA|如何在企微右侧集成AI机器人	https://www.yuque.com/pengzhiqiang999/xiaokenai/gi60gum0uit2ygyq
+影刀RPA|小红书规律，搞定xsec_token，获取永久笔记链接	https://www.yuque.com/pengzhiqiang999/xiaokenai/xylm5l7di3fcetcz
+影刀RPA飞书群通知指令实现艾特指定人/艾特所有人	https://www.yuque.com/pengzhiqiang999/xiaokenai/uk45afhztmtx098o
+影刀RPA流程搭建问题 多账号多平台下载表格的搭建思路 实战教程 以落地	https://www.yuque.com/pengzhiqiang999/xiaokenai/maitpg9h098mcm90
+如何通过店铺名 批量创建谷歌快捷方式	https://www.yuque.com/pengzhiqiang999/xiaokenai/gbe1izbehgyoq0g4
+如何实现电脑多开谷歌？如何影刀RPA调用多开谷歌“实战教程”	https://www.yuque.com/pengzhiqiang999/xiaokenai/wcga3g7cykb5kilg
+资产真的不会有人不会用吧！！！他等于云配置文件啊！！！	https://www.yuque.com/pengzhiqiang999/xiaokenai/bp1cw4aehvakmp9o
+钉钉Flow表单触发影刀部署过程	https://www.yuque.com/pengzhiqiang999/xiaokenai/mvz506snwv3mycii
+影刀目录解析	https://www.yuque.com/pengzhiqiang999/xiaokenai/kkk2g7lngxxp9g0p
+飞书机器人发送文件	https://www.yuque.com/pengzhiqiang999/xiaokenai/bg058pptgivhuz0s
+影刀RPA | 飞书机器人发送图片	https://www.yuque.com/pengzhiqiang999/xiaokenai/hygtuymvoou0gfg2
+表达式中存在无效字符	https://www.yuque.com/pengzhiqiang999/xiaokenai/lwayz3rk2ygo75gw
+登录提示操作失败 请稍后重试	https://www.yuque.com/pengzhiqiang999/xiaokenai/tfgk8ritfyccf1cb
+网页或软件上传几十个文件时_上传文件对话框文件名输入框内容长度限制260个字符_解决方法	https://www.yuque.com/pengzhiqiang999/xiaokenai/yf9ts2fg7h61sqrm
+影刀RPA常见逻辑问题 多层循环退出思路	https://www.yuque.com/pengzhiqiang999/xiaokenai/bqosv60nbp0c1b07
+如何在影刀中终止应用程序	https://www.yuque.com/pengzhiqiang999/xiaokenai/ghbti3g636xfdpsc
+WPS Office如何设置关联 取消默认wps打开	https://www.yuque.com/pengzhiqiang999/xiaokenai/mszrmkcyfcbxw0l4
+影刀RPA如何下载网页中嵌入的pdf文件	https://www.yuque.com/pengzhiqiang999/xiaokenai/igagxp0axakr2my3
+在WIN11调用ie浏览器	https://www.yuque.com/pengzhiqiang999/xiaokenai/os1ked
+扩展服务充值 mac和win版本都可以	https://www.yuque.com/pengzhiqiang999/xiaokenai/oiezocuwg9zbgbuq
+一个流程抛出异常，但让其他流程继续运行，应该如何操作？	https://www.yuque.com/pengzhiqiang999/xiaokenai/idep7r94zuvg4vkl
+影刀 RPA 执行 JS 脚本报错？控制台正常、页面加载完成仍失效的终极解决教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/gacbzo5bgf56qzah
+获取edge浏览器的默认下载路径	https://www.yuque.com/pengzhiqiang999/xiaokenai/ihse60ce7m05gc3u
+基于文件触发器实现开机自启影刀运行某个应用	https://www.yuque.com/pengzhiqiang999/xiaokenai/gwwvlvn5qyduzt0s
+mac开发的应用win电脑打不开	https://www.yuque.com/pengzhiqiang999/xiaokenai/cg57s62i68n3wlin
+增值服务里的余额怎么退款？	https://www.yuque.com/pengzhiqiang999/xiaokenai/fviruxzueoy6cf6e
+影刀RPA|应用会无故丢失吗？	https://www.yuque.com/pengzhiqiang999/xiaokenai/tazg50uu5wqehemu
+服务端应用包损坏导致本地应用无法打开的问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/hem2rt98kbobx8el
+钉钉捕获问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/ym6y4due4qx6tigv
+官方应用、官方指令使用不了的反馈	https://www.yuque.com/pengzhiqiang999/xiaokenai/hk2w8vetpgbhh4bf
+local variable 'exception' referenced before assignment	https://www.yuque.com/pengzhiqiang999/xiaokenai/ri1kgurvi8eycbyh
+Unable to load DLL 'QtAccEnabler.dll' or one of its dependencies: The specified module could not be found. (0x8007007E)”	https://www.yuque.com/pengzhiqiang999/xiaokenai/zgcr0di8bdsn44gh
+影刀秒运行	https://www.yuque.com/pengzhiqiang999/xiaokenai/rdp2zrtkfpnoi6yy
+电脑总是无故锁屏？？	https://www.yuque.com/pengzhiqiang999/xiaokenai/dpxhdee8vl9gt5wb
+DLL一键快速修复工具	https://www.yuque.com/pengzhiqiang999/xiaokenai/es9sqqseggnh612t
+变量那些事 持续更新	https://www.yuque.com/pengzhiqiang999/xiaokenai/vcbxi122g5kyaq8v
+影刀RPR|一键浏览器更换，在也不要改程序代码了	https://www.yuque.com/pengzhiqiang999/xiaokenai/zb2a1akntqmooh2i
+影刀RPA|常规模式切换到调度模式后就会小窗口消失	https://www.yuque.com/pengzhiqiang999/xiaokenai/weo9gxc4laad7bqt
+影刀的开机自启动关闭以后，电脑开机影刀还是会启动	https://www.yuque.com/pengzhiqiang999/xiaokenai/dh08zvrmvgylbeym
+系统语音是英文 影刀如何设置中文	https://www.yuque.com/pengzhiqiang999/xiaokenai/iceem68p539q286k
+影刀32位和64位怎么选？切换时有哪些坑？	https://www.yuque.com/pengzhiqiang999/xiaokenai/be4qaq84go4585yy
+长链接压缩成短链接	https://www.yuque.com/pengzhiqiang999/xiaokenai/kfqaoi0avdar77qg
+影刀开机自启动项	https://www.yuque.com/pengzhiqiang999/xiaokenai/vof5gw85h3rtsg80
+杀毒软件导致我们捕获异常	https://www.yuque.com/pengzhiqiang999/xiaokenai/fti0zxsecah3luug
+影刀RPA|大漠插件破解版有吗？如何被影刀调用？	https://www.yuque.com/pengzhiqiang999/xiaokenai/urx8wmasp87lzf4i
+获取当前进程运行的文件安装路径 其他	https://www.yuque.com/pengzhiqiang999/xiaokenai/rnrs2gkpnsnv7bli
+钉钉发送图片 其他	https://www.yuque.com/pengzhiqiang999/xiaokenai/ma7x0coharvte41g
+影刀调用QT5界面的方法 对话框	https://www.yuque.com/pengzhiqiang999/xiaokenai/fbfu7qpwblupo6k1
+命令行启动应用任务	https://www.yuque.com/pengzhiqiang999/xiaokenai/tg9m89qq0bl6e1yu
+Windows 启用长路径支持	https://www.yuque.com/pengzhiqiang999/xiaokenai/wisagil9e1deuyp2
+剪切板被占用	https://www.yuque.com/pengzhiqiang999/xiaokenai/bl6uck4w5p56gs7x
+访问地址 白名单 影刀网络错误	https://www.yuque.com/pengzhiqiang999/xiaokenai/qvm4lacd5nwq6fo5
+mitm自定义监听指令使用说明	https://www.yuque.com/pengzhiqiang999/xiaokenai/hei5ushmwe75l0gq
+固定位置水印识别判断	https://www.yuque.com/pengzhiqiang999/xiaokenai/bn6snmgb5ioqxe61
+影刀RPA|1分钟搞定快捷方式启动影刀某个应用	https://www.yuque.com/pengzhiqiang999/xiaokenai/zqh8biatfzvy3o5f
+影刀RPA分享119期|周末躺平指南：电脑自动开机跑影刀任务，结束还能自己关机！	https://www.yuque.com/pengzhiqiang999/xiaokenai/bf1emgh35chuw6i8
+动态调用子流程	https://www.yuque.com/pengzhiqiang999/xiaokenai/ikl9ivtwmh66tug6
+如何以管理员身份设置开机自启程序	https://www.yuque.com/pengzhiqiang999/xiaokenai/gm3wdnqf1yy7gmcp
+各类图片、小红书素材、抖音图片去水印的方法	https://www.yuque.com/pengzhiqiang999/xiaokenai/ynnmxkbqsqsietgk
+无法提交作业，或者提交作业失败？	https://www.yuque.com/pengzhiqiang999/xiaokenai/klfmwh3g45k7kefs
+如何改写官方填写输入框指令 让他加入自动效验功能？	https://www.yuque.com/pengzhiqiang999/xiaokenai/tk4y3qfmgiw6rl4a
+记录一次奇怪的鼠标偏移	https://www.yuque.com/pengzhiqiang999/xiaokenai/ac2e9r5ub7g5vzdl
+短信转发流转 发短信	https://www.yuque.com/pengzhiqiang999/xiaokenai/tkrggg
+短信转发教程，无需刷机刷 简单配置就可以	https://www.yuque.com/pengzhiqiang999/xiaokenai/yu7ofbrguzk86tnc
+影刀RPA| 个人开发者福音！轻松搞定短信验证码难题	https://www.yuque.com/pengzhiqiang999/xiaokenai/qhgrsdz6ny469pk6
+用快捷指令打通 iOS 短信转发 “最后一公里”，效率飙升不是梦！	https://www.yuque.com/pengzhiqiang999/xiaokenai/asu8adisssu5wztd
+硬件短信转发排查手册	https://www.yuque.com/pengzhiqiang999/xiaokenai/nbb5afz05g9tpl17
+合宙air780e/718h硬件实现短信转发 最终版本 全网通 通用 支持电信	https://www.yuque.com/pengzhiqiang999/xiaokenai/bhzrqf68i9i07qac
+其他教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/iysg15x5bbtybpkz
+软件实现短信验证码存到数据库or飞书表格	https://www.yuque.com/pengzhiqiang999/xiaokenai/nymg6gmzidn6ekhv
+腾讯云发短信	https://www.yuque.com/pengzhiqiang999/xiaokenai/hn1dotsbv4wy108f
+安卓短信转发	https://www.yuque.com/pengzhiqiang999/xiaokenai/ohzzn23f5t0ovm4r
+手机验证码转发-软硬件低成本解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/ke2cbmuc33r36svg
+自动获取IOS短信验证码	https://www.yuque.com/pengzhiqiang999/xiaokenai/yvru9gtoxbkqgkz8
+虚拟机问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/mk70rq
+计划任务 Windows 电源设置永不息屏	https://www.yuque.com/pengzhiqiang999/xiaokenai/uqsyaibq8tohgy4c
+WindowsServer2012R2缺少MFPlat.dll解决方法	https://www.yuque.com/pengzhiqiang999/xiaokenai/lo3ddsx2ex243wox
+缺少 MFPlat.dll 解决方法	https://www.yuque.com/pengzhiqiang999/xiaokenai/tufp7w6a1ww15hz4
+运行影刀所需要配置 实体机迁移到服务器	https://www.yuque.com/pengzhiqiang999/xiaokenai/bx9g3ly8mphictmf
+锁屏下执行任务与服务器渲染配置	https://www.yuque.com/pengzhiqiang999/xiaokenai/vx326229axa1qzmp
+点击图片报错 windows server 2012 R2 安装桌面体验	https://www.yuque.com/pengzhiqiang999/xiaokenai/ty6i9aat4u5mxls8
+云服务器配置推荐	https://www.yuque.com/pengzhiqiang999/xiaokenai/khzh8gg16w9tccti
+RPA机器人部署方案选型报告 是买服务器好还是用实体电脑好？	https://www.yuque.com/pengzhiqiang999/xiaokenai/df89kh2uqt4ifrsg
+多用户Windows系统是什么？	https://www.yuque.com/pengzhiqiang999/xiaokenai/fwl479kkka2hl5lw
+影刀RPA|如何让一台机器同时运行多个影刀RPA	https://www.yuque.com/pengzhiqiang999/xiaokenai/wx5y0dnz62q913cu
+Hyper-V，是由微软开发的本地虚拟化平台	https://www.yuque.com/pengzhiqiang999/xiaokenai/nkd4smt54caa1xat
+无需重装系统，把家庭版升级为专业版！	https://www.yuque.com/pengzhiqiang999/xiaokenai/vr9zybk7cbbi7rsd
+VMware安装虚拟机	https://www.yuque.com/pengzhiqiang999/xiaokenai/lnfm5g02qfr8aq2o
+windows多用户实现同时运行影刀RPA	https://www.yuque.com/pengzhiqiang999/xiaokenai/tczuffioh3wkt6wl
+保持渲染官方文档(最新版)持续更新	https://www.yuque.com/pengzhiqiang999/xiaokenai/am13k1cpan5ux8qk
+渲染最新版本 v2	https://www.yuque.com/pengzhiqiang999/xiaokenai/doz4de9nqnvsq34o
+渲染问题的几种方式	https://www.yuque.com/pengzhiqiang999/xiaokenai/nyf75g6v2eiotmow
+配置windows自动重启和渲染工具自启动	https://www.yuque.com/pengzhiqiang999/xiaokenai/birxbmfg2ung3mtg
+命令行调用渲染工具 批量安装渲染工具	https://www.yuque.com/pengzhiqiang999/xiaokenai/vkgd02bxv04frsda
+腾讯云服务器改不了分辨率	https://www.yuque.com/pengzhiqiang999/xiaokenai/zc5q6t
+指令文档&官方文档	https://www.yuque.com/pengzhiqiang999/xiaokenai/hatv5fixvwzm6zp8
+html页面这么获取数据	https://www.yuque.com/pengzhiqiang999/xiaokenai/pxs50gnb8ke9dzre
+影刀RPA“并发调用子流程”指令，并发数如何控制？	https://www.yuque.com/pengzhiqiang999/xiaokenai/xzb60ekgx84olgsu
+小红书批量发贴自动化 基于指纹浏览器浏览器	https://www.yuque.com/pengzhiqiang999/xiaokenai/ox70ece6nyn0a60p
+影刀Http指令获取出来的结果是乱码	https://www.yuque.com/pengzhiqiang999/xiaokenai/kgr96h8o3k7qx97v
+影刀RPA如何连接wiki表单？飞书在线表格连接不上？	https://www.yuque.com/pengzhiqiang999/xiaokenai/qbvwigvqk61z3ucq
+影刀RPA | 页面异常卡顿，如何写一个稳定的程序？	https://www.yuque.com/pengzhiqiang999/xiaokenai/aptmzru07nn7uikm
+小技巧 杂七杂八	https://www.yuque.com/pengzhiqiang999/xiaokenai/uvpl6zz3hqcuo6ow
+飞书审批如何联动影刀RPA	https://www.yuque.com/pengzhiqiang999/xiaokenai/ldf3s51mw59qewcd
+将表格指定区域内每个单元格中的指定文本改成指定颜色，支持EXCEL / WPS	https://www.yuque.com/pengzhiqiang999/xiaokenai/auu2fchrsgrgh9rv
+遇到数据透视表不再“瑟瑟发抖”	https://www.yuque.com/pengzhiqiang999/xiaokenai/xn154kscd6cxh2tw
+影刀RPA|海外用户建议购买一个飞书吧，远程协助不怎么卡,本人推荐	https://www.yuque.com/pengzhiqiang999/xiaokenai/cbm8at1uupp31aeq
+影刀RPA|谷歌浏览器Chrome安装历史版本（亲测可用）	https://www.yuque.com/pengzhiqiang999/xiaokenai/il9lzwqg93vbynhm
+影刀RPA| 关于“未找到元素，元素名：XXX”的排查方式	https://www.yuque.com/pengzhiqiang999/xiaokenai/ng4g6b5ti58v2uoc
+影刀RPA|将列表类型其转换为Excel表格样式图片	https://www.yuque.com/pengzhiqiang999/xiaokenai/pf0qd2yfd79ofdiv
+影刀RPA|微信隐藏风控要做微信需求的记得注意避坑	https://www.yuque.com/pengzhiqiang999/xiaokenai/th3vuxo260o9ps8e
+影刀RPA|用锚点定位需要注意的细节	https://www.yuque.com/pengzhiqiang999/xiaokenai/tnxuya6gemu367m1
+影刀RPA|这个异常处理很多人都不会加，小白必看！	https://www.yuque.com/pengzhiqiang999/xiaokenai/qtkxfhxrxbet6y5x
+影刀RPA|飞书替换单元格指令报错可能是什么原因	https://www.yuque.com/pengzhiqiang999/xiaokenai/lq4bfelawggw6bf1
+Power Automate初体验，真的是太难用了，果然软件不迭代就会被超越~	https://www.yuque.com/pengzhiqiang999/xiaokenai/umpke0lng2w6eib7
+影刀RPA|AI客户端配置影刀MCP-本地模式	https://www.yuque.com/pengzhiqiang999/xiaokenai/bfdeeetrnwqzgac4
+影刀RPA|飞书发送卡片如何传递变量	https://www.yuque.com/pengzhiqiang999/xiaokenai/skbgh7dwp8ttxgbs
+影刀RPA|excel数据清洗小练习_实战练习和案例解析	https://www.yuque.com/pengzhiqiang999/xiaokenai/hvghzxsb1dipqgo8
+畅享DeepSeek-R1满血版，无惧网络繁忙，白嫖昇腾云的 Deepseek满血版	https://www.yuque.com/pengzhiqiang999/xiaokenai/mr21t97trgqndz65
+解锁远程办公新姿势：常用工具大盘点	https://www.yuque.com/pengzhiqiang999/xiaokenai/vucc528pcww33sg8
+以整理	https://www.yuque.com/pengzhiqiang999/xiaokenai/yskpxdflxuzstex7
+20260713	https://www.yuque.com/pengzhiqiang999/xiaokenai/tlowop6g4uuwwxgy
+影刀 RPA MCP 开发	https://www.yuque.com/pengzhiqiang999/xiaokenai/hgspp7nqap5cx8oq
+我做了一个企业微信关键词监听推送器：客户一发关键字，自动推送到接口	https://www.yuque.com/pengzhiqiang999/xiaokenai/gdg0mmhgrpq0pu1c
+复刻收费公众号 AI 排版工具，我用影刀 AIWorkOs 做了一套零代码智能体	https://www.yuque.com/pengzhiqiang999/xiaokenai/haug1y0y5d5ykv2e
+SmsForwarder 竟然可以做收款通道？技术可行，但藏巨大合规与实操风险	https://www.yuque.com/pengzhiqiang999/xiaokenai/ocbmg2wui1xaqg83
+拔牙	https://www.yuque.com/pengzhiqiang999/xiaokenai/hly6mfaowio0dwwe
+分享某东的私域运营策略，感兴趣的可以学习学习	https://www.yuque.com/pengzhiqiang999/xiaokenai/ygyqpf3uydfyovd2
+职场AI落地实战：把AI变成提效工具的完整方法论	https://www.yuque.com/pengzhiqiang999/xiaokenai/drhx2ot22qicntdk
+说白了，就是钱不够多而已	https://www.yuque.com/pengzhiqiang999/xiaokenai/niok951v65p3g1t7
+待整理	https://www.yuque.com/pengzhiqiang999/xiaokenai/cluesah72lnl4wn4
+ai改变世界	https://www.yuque.com/pengzhiqiang999/xiaokenai/xw8wh61odrg1wzvp
+ClipBoard+｜Windows 智能剪贴板管理工具（免费好用）	https://www.yuque.com/pengzhiqiang999/xiaokenai/hgx05uppxlkl8w9r
+关键代码	https://www.yuque.com/pengzhiqiang999/xiaokenai/yt5eqvpa40rul5eg
+从零搭建全能本地记账网页应用：功能迭代、问题排查与完整落地记录	https://www.yuque.com/pengzhiqiang999/xiaokenai/qxeincq2obqguhy8
+AI 生成 PHP 网站源码 + 宝塔面板完整部署教程（小白零代码版）	https://www.yuque.com/pengzhiqiang999/xiaokenai/pc76awh7hpbkk56q
+宝塔部署PHP项目90%新手必踩的坑！网站目录、运行目录、路径报错、样式丢失彻底讲透	https://www.yuque.com/pengzhiqiang999/xiaokenai/mwlkn2b9dvdt36ic
+解决微信网页版登录限制	https://www.yuque.com/pengzhiqiang999/xiaokenai/fr9gs1igva28p1tm
+6k Star！ChatTTS：开源领域最强的文本到语音转换（TTS）模型！	https://www.yuque.com/pengzhiqiang999/xiaokenai/ro84onsua4cm2qx0
+【部署教程】无须服务器，6块钱成本 五分钟部署公众号机器人 本公众号已经接入	https://www.yuque.com/pengzhiqiang999/xiaokenai/hzxslun6hfbqee7f
+无须服务器，6块钱成本 五分钟部署公众号机器人	https://www.yuque.com/pengzhiqiang999/xiaokenai/pcx44au03f5q9eee
+备案	https://www.yuque.com/pengzhiqiang999/xiaokenai/hgyy0v8o3lf7f8w0
+9.9引流 微信群	https://www.yuque.com/pengzhiqiang999/xiaokenai/ww70ktsqhbswpv6h
+鲸发卡	https://www.yuque.com/pengzhiqiang999/xiaokenai/rlhin251ofu5g1cm
+域名解析	https://www.yuque.com/pengzhiqiang999/xiaokenai/xuromo01d25lud5n
+宝塔搭建	https://www.yuque.com/pengzhiqiang999/xiaokenai/iqx8nqwzgw61dh7q
+最新超详细宝塔建站完整部署流程（含域名解析、Nginx优化、默认首页、）不需要编程经验	https://www.yuque.com/pengzhiqiang999/xiaokenai/gwhaq1b83labd958
+v 免签	https://www.yuque.com/pengzhiqiang999/xiaokenai/qizactu9h42p49aa
+数据分析的目的	https://www.yuque.com/pengzhiqiang999/xiaokenai/uo8miqgxi1h6k5r8
+自媒体经验	https://www.yuque.com/pengzhiqiang999/xiaokenai/fguddtl10v4ghh7z
+自媒体有哪些平台	https://www.yuque.com/pengzhiqiang999/xiaokenai/nmsphgf29mczkrcw
+全域矩阵	https://www.yuque.com/pengzhiqiang999/xiaokenai/kd3qu7sqygwx52n4
+小红薯	https://www.yuque.com/pengzhiqiang999/xiaokenai/gxo3a17pk0pcmixp
+微信公众号进入自主注销冻结期是怎么回事？可以解决吗	https://www.yuque.com/pengzhiqiang999/xiaokenai/uwkkyioq2csbg2t5
+市场周报	https://www.yuque.com/pengzhiqiang999/xiaokenai/bngff8zbone5dgrg
+影刀市场2026/01/26本周精选内容同步	https://www.yuque.com/pengzhiqiang999/xiaokenai/rgxfacnrepge8g4r
+做想做一个真实的自己，不伪装，不做作	https://www.yuque.com/pengzhiqiang999/xiaokenai/xkoyn21vmeusksre
+游学胖东来：我的6点真实感受	https://www.yuque.com/pengzhiqiang999/xiaokenai/crkk2yl6kgzl07yc
+特此声明：找我借钱请先说好三要素，时间，事由，利息	https://www.yuque.com/pengzhiqiang999/xiaokenai/fs96bbinogq7d7p2
+佘山徒步遇00后：一顿饭聊透人生，原来每个年龄都有专属答案	https://www.yuque.com/pengzhiqiang999/xiaokenai/ly1bo4v3tp6qkmo4
+曾国藩的逆袭心法：低谷期必做的3件小事，30天重启人生！✨	https://www.yuque.com/pengzhiqiang999/xiaokenai/lg4ng9ovd3slk7yf
+当你为全勤奖欣喜时，同学已喜提奔驰：比较的人生，该如何自处？	https://www.yuque.com/pengzhiqiang999/xiaokenai/sg53auzevp88eg6n
+关于献血，我不想说那些“高大上”的话	https://www.yuque.com/pengzhiqiang999/xiaokenai/lp3hiifm7dy9rl2t
+为什么有人攒30万如获至宝，有人却视若零钱？拆解财富背后的代际博弈与底层困局	https://www.yuque.com/pengzhiqiang999/xiaokenai/gt1nym9di13hqf6e
+深夜失眠时，我终于想通了“命运”：原来你现在的生活，早被自己写好了答案	https://www.yuque.com/pengzhiqiang999/xiaokenai/gfuz2z4osx76f9fh
+我突然不想在大城市买房了：比起房产证，我其实更想要的是惬意吧	https://www.yuque.com/pengzhiqiang999/xiaokenai/yo20n6p5mxvvhngr
+上海性价比租房指南：我的 5 级需求清单，帮你少花冤枉钱	https://www.yuque.com/pengzhiqiang999/xiaokenai/sp939ovqx9utldfq
+一个合格的技术支持，需要 “上心”	https://www.yuque.com/pengzhiqiang999/xiaokenai/slx5m87x0xc395ux
+我感觉我是一个喜新厌旧的人，但我也是一个理性务实派	https://www.yuque.com/pengzhiqiang999/xiaokenai/lht3wtvi2fw44rzs
+这是一篇道歉贴，有错误就要改。	https://www.yuque.com/pengzhiqiang999/xiaokenai/dbvx4bcrl7h07qvv
+要开始做抖音短视频了，想认识更多同频的小伙伴~	https://www.yuque.com/pengzhiqiang999/xiaokenai/cty9qb8s1rcy94tx
+技术支持4年心里话：我不是神，更不是天生的“大神”	https://www.yuque.com/pengzhiqiang999/xiaokenai/ys6gaa19u1aw2nyz
+医院里的 1000 块，藏着成年人最扎心的真相	https://www.yuque.com/pengzhiqiang999/xiaokenai/pqy7ehfzi5agczw1
+看书是最廉价的提高认知的事情！	https://www.yuque.com/pengzhiqiang999/xiaokenai/wwxu94iuze5lbzvk
+三点一线的日子，我终于想通了生活的意义	https://www.yuque.com/pengzhiqiang999/xiaokenai/tp9l2hfg5ee3c5x0
+短视频喊你“搞钱”时，别丢了最珍贵的“无用之物”	https://www.yuque.com/pengzhiqiang999/xiaokenai/zkms09rt61xlkzre
+96年存款金额的量化目标、分层标准及增长路径	https://www.yuque.com/pengzhiqiang999/xiaokenai/vvnmt62xd0yisl7e
+理财保险返现佣金其实很正常，医疗保险是不应该返现的！	https://www.yuque.com/pengzhiqiang999/xiaokenai/zkcf3zaspggky47o
+想赚钱？这 4 个实用方向，普通人也能轻松上手！	https://www.yuque.com/pengzhiqiang999/xiaokenai/vd3wzabb9b9d3cuu
+因为那次诈骗，我再也不敢借别人钱了，当然我也现在也没钱~	https://www.yuque.com/pengzhiqiang999/xiaokenai/xs8k3ff5nyr7ktql
+价值观没有对错，只要你可以接受未来不后悔就行~~~	https://www.yuque.com/pengzhiqiang999/xiaokenai/kxwxmlpbrcqm6buh
+节俭≠抠门！3招教你守住钱包，还不丢体面	https://www.yuque.com/pengzhiqiang999/xiaokenai/vnlnnt939zdnszad
+谈恋爱和赚钱，本质都是同一件事：懂人性	https://www.yuque.com/pengzhiqiang999/xiaokenai/ao82vrag874cngpd
+「领导，我想加工资」：敢提的人都赢了，你在怕什么？	https://www.yuque.com/pengzhiqiang999/xiaokenai/thkh0lgny7hrw5nq
+母亲节，你有给你的母亲准备什么吗？	https://www.yuque.com/pengzhiqiang999/xiaokenai/mg3i0b4pf3wslfkc
+别活成别人期待的样子：遵从内心，才是对人生最好的负责	https://www.yuque.com/pengzhiqiang999/xiaokenai/euvao2mkyd7rm8wd
+丁克并没有什么，只是一种选择方式而已~	https://www.yuque.com/pengzhiqiang999/xiaokenai/rwvvlo6igoaip466
+学会祛魅，没有人是真的完美个体	https://www.yuque.com/pengzhiqiang999/xiaokenai/qg4dsgbqebqwg7td
+我感觉我是一个纠结的人，为什么我会舍不得给自己花钱，我应该改变自己！	https://www.yuque.com/pengzhiqiang999/xiaokenai/hmg1k5da67mba98p
+为啥我知道可能有法律风险，我还是会做互助献血	https://www.yuque.com/pengzhiqiang999/xiaokenai/muc8dob0s5g7i5g6
+我的理想生活是什么？我未来会做什么动作？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ktls7hbw0avggklw
+一转正就怀孕？是否合理？	https://www.yuque.com/pengzhiqiang999/xiaokenai/hut6zdurqp48vq2s
+我所认为的财富自由是什么样子？	https://www.yuque.com/pengzhiqiang999/xiaokenai/kqh7y76tutt9q4h5
+大道至简的搞钱方法	https://www.yuque.com/pengzhiqiang999/xiaokenai/anwfdwyutywqq2q4
+扣门是一个坏习惯吗？我是怎么打工5年存到35w的	https://www.yuque.com/pengzhiqiang999/xiaokenai/gz0ld14nug270fzp
+被裹挟的人生，如何快乐一生？	https://www.yuque.com/pengzhiqiang999/xiaokenai/qahb0y8vbpzavigh
+工龄高就要涨工资吗?有没有想过凭什么？	https://www.yuque.com/pengzhiqiang999/xiaokenai/izk5ed229ikrumqx
+婚姻的本质 你有思考过吗？	https://www.yuque.com/pengzhiqiang999/xiaokenai/zesup8ww323d6evg
+最后的轻语 妈妈的爱	https://www.yuque.com/pengzhiqiang999/xiaokenai/phgim798t3v95rrk
+分享究竟有什么好处？你会分享吗？	https://www.yuque.com/pengzhiqiang999/xiaokenai/pg6zg7c2yx3wkh00
+你有考虑你死后的事情吗？	https://www.yuque.com/pengzhiqiang999/xiaokenai/chp9sa37bbg7cn4q
+你都充值过哪些会员？隐形消费 合租省钱！	https://www.yuque.com/pengzhiqiang999/xiaokenai/sfn00w98miu195qu
+总在原地打转？学会“复盘”，让每一次经历都成成长垫脚石	https://www.yuque.com/pengzhiqiang999/xiaokenai/kytb0trcy7dkgg1r
+我“抠门”到每月存30%工资，不是爱钱，是不想在父母生病时慌了神	https://www.yuque.com/pengzhiqiang999/xiaokenai/wpqdysd5aalgelwg
+只有穷人，才喜欢免费帮助别人	https://www.yuque.com/pengzhiqiang999/xiaokenai/gcwbv7zxur8m7yei
+最好的投资自己 勇于试错	https://www.yuque.com/pengzhiqiang999/xiaokenai/htx3s2tb8ogea06x
+做长线其实就是等周期	https://www.yuque.com/pengzhiqiang999/xiaokenai/vrqvpuvvn8t6mvno
+成人本科需要办理吗 学历提示	https://www.yuque.com/pengzhiqiang999/xiaokenai/gyg8fswpaqyxwh8w
+为什么道理我都懂，但为什么就是做不到？	https://www.yuque.com/pengzhiqiang999/xiaokenai/uy70po5rgx6kmcqi
+有想过死亡后的事情吗？要不要立遗嘱？怎么立遗嘱？	https://www.yuque.com/pengzhiqiang999/xiaokenai/fixmlcrrh1nva507
+“份子钱”收不收？人情往来纯粹一点吧~	https://www.yuque.com/pengzhiqiang999/xiaokenai/nprp5hhd2r8pngce
+要不要献血，如何找到献血互助群？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ldo9tszxglu4uyrl
+我的低谷时期 回忆录	https://www.yuque.com/pengzhiqiang999/xiaokenai/iqk3bhhxvdyb81nm
+人总是要死的，生是死的过程	https://www.yuque.com/pengzhiqiang999/xiaokenai/or0ty3dfy79zhgo1
+做视频，写公众号真的赚钱吗？？？	https://www.yuque.com/pengzhiqiang999/xiaokenai/esg1zlzbyklqaepw
+环境决定命运？普通人破局的关键，藏在这两个字里	https://www.yuque.com/pengzhiqiang999/xiaokenai/slckpxfm1tvxe3zc
+大家有想过器官捐献吗？我建议人人都是志愿者。	https://www.yuque.com/pengzhiqiang999/xiaokenai/lewihbvc8y7k8vfa
+职场5条“生存法则”：比能力更重要的，是这些隐形底气	https://www.yuque.com/pengzhiqiang999/xiaokenai/urbk4sprpfld1anb
+向上社交的本质：不是攀附，而是价值互换	https://www.yuque.com/pengzhiqiang999/xiaokenai/kx7x43mxztehaqwa
+如果你觉得自己的年终奖不平衡？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ltkobwesp5hiungc
+大城市还是小地方？真正的答案，藏在你的需求里	https://www.yuque.com/pengzhiqiang999/xiaokenai/qxgir6bt84fz94qw
+如何避免进入达克效应	https://www.yuque.com/pengzhiqiang999/xiaokenai/qpgy63w3lp3sz6bk
+如何做好自己的人生的定位	https://www.yuque.com/pengzhiqiang999/xiaokenai/wh0m6486f7mfhuwa
+如何找到适合自己的另一半	https://www.yuque.com/pengzhiqiang999/xiaokenai/cr9bpbxxrxmma9gt
+丢失信用卡很严重！无密码也可以消费！	https://www.yuque.com/pengzhiqiang999/xiaokenai/gsm2s5wq9aakk0h9
+关于要不要孩子的思考？穷人生孩子是为了继承贫穷吗？	https://www.yuque.com/pengzhiqiang999/xiaokenai/imattqh2iotce5us
+《历史转折中的邓小平》观后感	https://www.yuque.com/pengzhiqiang999/xiaokenai/phrg8tbgy3bul01k
+知识付费的底层逻辑：我们到底在为什么买单？	https://www.yuque.com/pengzhiqiang999/xiaokenai/dllv0agaygmbgx86
+与人深交，就看这7个“靠谱信号”	https://www.yuque.com/pengzhiqiang999/xiaokenai/bu2sq8c86htwruu5
+飞书仪表盘的学习	https://www.yuque.com/pengzhiqiang999/xiaokenai/yz88acnqbbo0mu4a
+飞书仪表盘 进度条	https://www.yuque.com/pengzhiqiang999/xiaokenai/gmgyazgz154ysbau
+飞书仪表盘 漏洞图学习	https://www.yuque.com/pengzhiqiang999/xiaokenai/fwdlhug2hlvs52ko
+飞书仪表盘 透视表学习	https://www.yuque.com/pengzhiqiang999/xiaokenai/nu3xb2nmc9g664oy
+飞书仪表盘 排行榜	https://www.yuque.com/pengzhiqiang999/xiaokenai/ozvrougiaabbrvtb
+飞书仪表盘柱状图和折线图的学习	https://www.yuque.com/pengzhiqiang999/xiaokenai/xzycsetohh5536gd
+内推渠道 你赚钱，我赚钱，都赚钱	https://www.yuque.com/pengzhiqiang999/xiaokenai/gtv58xsixv0sw09t
+公司招聘-找RPA人才	https://www.yuque.com/pengzhiqiang999/xiaokenai/ti5gam4ezkcfh1bo
+影刀RPA内推全攻略｜从公司真相到内推通道，小可耐手把手教你！	https://www.yuque.com/pengzhiqiang999/xiaokenai/bx3v92hugrvpqu0i
+杭州诚轩电子商务有限公司RPA开发工程师招聘 内推通道	https://www.yuque.com/pengzhiqiang999/xiaokenai/wei8eoq57gebrddq
+这些需求我全接了！开发对接、招聘协助、转行培训，一站式搞定～	https://www.yuque.com/pengzhiqiang999/xiaokenai/xbqyrff1adatvm1i
+投递简历-RPA开发者找工作	https://www.yuque.com/pengzhiqiang999/xiaokenai/glkrbc03kq8lbpmp
+【急聘|RPA开发工程师】8-12K·北京朝阳，与‘易数盘’共筑智能自动化未来！	https://www.yuque.com/pengzhiqiang999/xiaokenai/zthbbshciagbwk5o
+电商数据分析师（AI 方向）预计薪资 15-20k 杭州	https://www.yuque.com/pengzhiqiang999/xiaokenai/th4ygw9q9adgygqh
+免责声明	https://www.yuque.com/pengzhiqiang999/xiaokenai/dsm4wvhpf2kfp2zg
+RPA工程师岗位职责 上海长宁区招聘	https://www.yuque.com/pengzhiqiang999/xiaokenai/tip2m451agopq5ht
+什么是到手可用的影刀RPA服务包	https://www.yuque.com/pengzhiqiang999/xiaokenai/hsqv3g63zmnov8ql
+科普文章	https://www.yuque.com/pengzhiqiang999/xiaokenai/ggktumlgbvo8zxbn
+WPS×DeepSeek R1：一键开启AI办公新时代 一键生成PPT不是梦	https://www.yuque.com/pengzhiqiang999/xiaokenai/wgyg4h4drkwibtmg
+如何防止丢东西，一个小技巧帮到你！	https://www.yuque.com/pengzhiqiang999/xiaokenai/cyawbb6tqybe70os
+揭秘“空心病”：你的迷茫与无意义感从何而来？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ss6a3h6084p6mgdi
+山东地区个体经营如何填写年报	https://www.yuque.com/pengzhiqiang999/xiaokenai/bfk6gryqo4f8yacl
+windows已保护你的电脑怎么关闭？	https://www.yuque.com/pengzhiqiang999/xiaokenai/moggua1qugsl9ntt
+复利公式	https://www.yuque.com/pengzhiqiang999/xiaokenai/hbwoefhssbe5a59x
+个人养老金制度来了！如何用？适合谁？有哪些优势？	https://www.yuque.com/pengzhiqiang999/xiaokenai/au75tdsxtb5394pv
+个人养老金会亏损吗？	https://www.yuque.com/pengzhiqiang999/xiaokenai/segicpo6wig70wu4
+个人养老金如何提取？如何提前提取？	https://www.yuque.com/pengzhiqiang999/xiaokenai/vnwc0cvt6zf43hc2
+个人养老金如何退税？如何计算自己最多可以抵扣多少钱？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ga2dkgmgemqas116
+充错话费的话，怎么申请退回 实战教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/mz850xpv3d84m3r8
+什么是康波周期	https://www.yuque.com/pengzhiqiang999/xiaokenai/rp96a5f42qr6hh82
+微信视频聊天可以开美颜了！小米用户狂喜	https://www.yuque.com/pengzhiqiang999/xiaokenai/ks37l0h2kty4h18v
+微信删除好友检测 影刀RPA执行删除	https://www.yuque.com/pengzhiqiang999/xiaokenai/gik621g17z7en88b
+茅台有哪些平台可以申购、申购茅台的流程和技巧	https://www.yuque.com/pengzhiqiang999/xiaokenai/wnyrwe9830b2nssd
+主动离职、协商离职可以申请失业保险金吗？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ihem5fxc736fgvgo
+晚餐的习惯	https://www.yuque.com/pengzhiqiang999/xiaokenai/dc8szr7s0damw8g7
+一直没注销的手机卡、银行卡，最后会欠很多钱吗？	https://www.yuque.com/pengzhiqiang999/xiaokenai/pt71sw76hh2s09ep
+【业务场景】知识星球文章获取	https://www.yuque.com/pengzhiqiang999/xiaokenai/ziv03ggovu010871
+wps没保存关闭了怎么恢复数据 恢复误删除的数据的操作步骤	https://www.yuque.com/pengzhiqiang999/xiaokenai/vei4dgasuqhmg60i
+买基金也有技巧？如何省钱？手把手教你找管理费最低的基金	https://www.yuque.com/pengzhiqiang999/xiaokenai/zs9w671pv6be7wl8
+360压缩怎么给压缩包添加注释_360压缩怎么查看注释`	https://www.yuque.com/pengzhiqiang999/xiaokenai/wvy59i1ff95i3g06
+开发者故事	https://www.yuque.com/pengzhiqiang999/xiaokenai/tleecv6nsknxbgmv
+域名新手全攻略：10年限制、付费流向、注册流程及高性价比平台推荐	https://www.yuque.com/pengzhiqiang999/xiaokenai/yhy8ea9pcycbn7t3
+影刀RPA开发者故事|小花的逆袭人生	https://www.yuque.com/pengzhiqiang999/xiaokenai/pnsc0ddx8hynpvu0
+好好吃饭	https://www.yuque.com/pengzhiqiang999/xiaokenai/etrqkn3bib9u5kgu
+省钱技巧，如何找到餐厅隐藏优惠劵	https://www.yuque.com/pengzhiqiang999/xiaokenai/syextlxksqxyirc0
+鸡翅根炖土豆	https://www.yuque.com/pengzhiqiang999/xiaokenai/rh6mvkl63w4twwug
+手把手教你将域名托管到Cloudflare实现域名跳转到语雀文章实战教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/wn7u5rhugs405fx2
+🚀 影刀 RPA 新客户首月交付 SOP (Coach Version)	https://www.yuque.com/pengzhiqiang999/xiaokenai/orny4ydw3bh2zgk8
+okr	https://www.yuque.com/pengzhiqiang999/xiaokenai/cfhwltr620csyuqh
+SaaS 核心指标手册：NDR (净收入留存率) 完全指南	https://www.yuque.com/pengzhiqiang999/xiaokenai/fmh81simt88al6io
+ai搭建看板	https://www.yuque.com/pengzhiqiang999/xiaokenai/yqifke1422gte8hy
+私有部署LDAP配置	https://www.yuque.com/pengzhiqiang999/xiaokenai/egspp7lywamh7u4c
+课程推荐	https://www.yuque.com/pengzhiqiang999/xiaokenai/ermsh659udgen4zi
+sop	https://www.yuque.com/pengzhiqiang999/xiaokenai/xgyzvc359y4id240
+电影资源	https://www.yuque.com/pengzhiqiang999/xiaokenai/xkikrgk5ou88sp19
+电影合集	https://www.yuque.com/pengzhiqiang999/xiaokenai/tvhtyshvpegnxt12
+diy 其他	https://www.yuque.com/pengzhiqiang999/xiaokenai/ignosewg4qnc4vg6
+现成的硬件 实现短信转发教程 成本39	https://www.yuque.com/pengzhiqiang999/xiaokenai/pq0pa7smk6s5a8qz
+ai 扩展功能 chat	https://www.yuque.com/pengzhiqiang999/xiaokenai/ypgrnoh1ie3likoe
+扩展 好用的api	https://www.yuque.com/pengzhiqiang999/xiaokenai/kl7wihcpe03g00a0
+有道翻译	https://www.yuque.com/pengzhiqiang999/xiaokenai/gnir27gkyvku8p33
+chatgpt	https://www.yuque.com/pengzhiqiang999/xiaokenai/wybzg7kuznvolobt
+利用对话框实现ChatGPT的可视化应用，并可以连续对话	https://www.yuque.com/pengzhiqiang999/xiaokenai/npetpr4w0svh23yo
+运营心法	https://www.yuque.com/pengzhiqiang999/xiaokenai/omc0xirrugz5pmvs
+从「客观事实」到「主观感受」再到「主观想象」来讲产品	https://www.yuque.com/pengzhiqiang999/xiaokenai/hawdspfqw6s6sd0n
+🐣 初级运营·竞品分析“防挨骂”实操指南	https://www.yuque.com/pengzhiqiang999/xiaokenai/mqqlgassykd4r2pp
+无标题文档	https://www.yuque.com/pengzhiqiang999/xiaokenai/ldqx4dalv77yzfo5
+拒绝“无效搬运”：一份真正能解决问题的竞品分析指南	https://www.yuque.com/pengzhiqiang999/xiaokenai/kkvg0i24p4l5sp57
+rpa每日一期分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/gewwm9rkaxwcxx6v
+油猴脚本禁止网页跳转	https://www.yuque.com/pengzhiqiang999/xiaokenai/igeh3xzxmr53lama
+玩转微信PC端@人剪贴板：从原理拆解到Python一键实现，手把手踩坑复盘	https://www.yuque.com/pengzhiqiang999/xiaokenai/pe2z70f3xdkll3lq
+Python实操｜轻松读取/设置Windows剪贴板（支持纯文本+HTML格式）	https://www.yuque.com/pengzhiqiang999/xiaokenai/wamxo32ay61qtkfx
+魔法指令搞定批量人名桌牌制作	https://www.yuque.com/pengzhiqiang999/xiaokenai/usy16erbg07pife6
+影刀插件启用注册表实现	https://www.yuque.com/pengzhiqiang999/xiaokenai/twtlqk8gopllhe6y
+JS脚本注入实战——批量填写输入框 / 日期选择 / 上传文件	https://www.yuque.com/pengzhiqiang999/xiaokenai/xgnyl1vg9gnoggpe
+破解浏览器自动化检测的核心密钥：--disable-blink-features=AutomationControlled 全解析	https://www.yuque.com/pengzhiqiang999/xiaokenai/gkowttaxmaqzb47g
+生意参谋绕过方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/rs58c4c1yy57wrwe
+案例	https://www.yuque.com/pengzhiqiang999/xiaokenai/arp32nycw5r5z3m5
+微信自动回复	https://www.yuque.com/pengzhiqiang999/xiaokenai/va5slpymidmodxr4
+完整的电商运营指标体系（建议收藏！）	https://www.yuque.com/pengzhiqiang999/xiaokenai/gi09fnzecb62emw5
+高效办公必看！影刀RPA玩转企微自动化的全场景攻略	https://www.yuque.com/pengzhiqiang999/xiaokenai/washst6lxtv3zarr
+告别手动搬运！影刀 RPA 自动抓取抖音罗盘达人 Top 30带货商品，实现周度深度分析	https://www.yuque.com/pengzhiqiang999/xiaokenai/yfnqr51ezdts0yww
+影刀DC：电商数据连接器 (E-Commerce Data Connector)	https://www.yuque.com/pengzhiqiang999/xiaokenai/hep6todap6sbsyd3
+告别人工对账：影刀DC如何助企业掌握200+银行的“资金脉搏”？	https://www.yuque.com/pengzhiqiang999/xiaokenai/fff22avqhhp5pyvf
+Openclaw接入飞书	https://www.yuque.com/pengzhiqiang999/xiaokenai/yosfy4a9ou7gf48q
+Openclaw接入钉钉	https://www.yuque.com/pengzhiqiang999/xiaokenai/aqkpt4s2fzngkrv8
+Openclaw接入企业微信	https://www.yuque.com/pengzhiqiang999/xiaokenai/eoe126r8ipd5l7fn
+影刀RPA分享20260309期|AI搭建流程和魔法指令和手搓流程对比	https://www.yuque.com/pengzhiqiang999/xiaokenai/row0dqqf3d53usgi
+影刀RPA分享206期|谷歌浏览器禁止更新 edge浏览器禁止更新	https://www.yuque.com/pengzhiqiang999/xiaokenai/tqwb96ncmlmzliq1
+影刀RPA分享205期|ai驱动的pdf提取内容 josn数据解析	https://www.yuque.com/pengzhiqiang999/xiaokenai/ssyw6vu5ifx3zrf7
+影刀RPA分享204期|座位分配难题：Python 挑战来袭！	https://www.yuque.com/pengzhiqiang999/xiaokenai/fl1g7hwuzl9wikrz
+做 RPA 需求表，千万别把“亚马逊”当大类！这才是让老板买单的“顶级菜单”	https://www.yuque.com/pengzhiqiang999/xiaokenai/mg1ixsxav0cc8q4i
+标题：亚马逊精品卖家请注意：你的 RPA 需求单里，藏着 4 个“吞金坑”和 3 座“真金矿”！	https://www.yuque.com/pengzhiqiang999/xiaokenai/hd5061r08qt1flcg
+做跨境精品模式，运营累成狗？这 5 个影刀 RPA 场景，把你的“王牌运营”从 Excel 表格里救出来！	https://www.yuque.com/pengzhiqiang999/xiaokenai/kgokh6dxb2zengh1
+凌晨 3 点被“偷塔”？亚马逊跟卖毁掉链接只需一晚，RPA 机器人如何帮你 24 小时守家？	https://www.yuque.com/pengzhiqiang999/xiaokenai/itlzs7s3deakv4n8
+影刀RPA分享203期|点击元素偶尔出现不跳转的情况什么原因？	https://www.yuque.com/pengzhiqiang999/xiaokenai/nnb1r5kdi7u7pfmu
+2026大众点评风控完整解决教程：从识别到规避全攻略	https://www.yuque.com/pengzhiqiang999/xiaokenai/le13a2857rog1lsy
+影刀RPA耐家军 并发指令 真并发不吹牛	https://www.yuque.com/pengzhiqiang999/xiaokenai/pv0qiazzv7y6shyr
+影刀RPA下载框架参考	https://www.yuque.com/pengzhiqiang999/xiaokenai/taso6aa0n3ycbzbd
+影刀rpa如何设计一个并发抓取数据的程序	https://www.yuque.com/pengzhiqiang999/xiaokenai/azf1ll1glghd8y4x
+可画PPT制作网址	https://www.yuque.com/pengzhiqiang999/xiaokenai/dqd94u36aovg79lm
+影刀RPAipass指令和rpa指令的区别 飞书电子表格指令使用教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/bktrmg3aprlcnrlg
+影刀RPA分享201期|元素总失效 如何定位是什么原因导致的失效？教你一招直接搞定	https://www.yuque.com/pengzhiqiang999/xiaokenai/krowh84yyq5bl2cs
+魔法流程和影刀GO的区别	https://www.yuque.com/pengzhiqiang999/xiaokenai/si81n10noheebnqn
+影刀RPA分享200期|企业账号注册如何关闭链接注册	https://www.yuque.com/pengzhiqiang999/xiaokenai/mr2s5fng3i646leb
+影刀RPA企业版部署与应用参考指南	https://www.yuque.com/pengzhiqiang999/xiaokenai/on30on3nieq0c7tt
+影刀RPA分享199期| 影刀企业微信违规处罚规则及相关说明	https://www.yuque.com/pengzhiqiang999/xiaokenai/sqkzuoow5kaddbdg
+【软件分享】mac 版 wps 历史版本下载链接	https://www.yuque.com/pengzhiqiang999/xiaokenai/qr0pgfxil52s6kzf
+从看板需求开发踩坑看：单兵作战与协同开发的本质差异	https://www.yuque.com/pengzhiqiang999/xiaokenai/sak8g5su377ioayb
+目标无法作为锚点，就这一个不行，别的都可以，需要用前边的描述作为一个锚点。——文本内容超过20个长度字符串	https://www.yuque.com/pengzhiqiang999/xiaokenai/ck7bfudvfk26ogyh
+影刀RPA分享205期|【WPS - 单元格嵌入图片】指令，当图片较大时，指令运行会跳出弹窗，导致程序卡住——勾选wps选项	https://www.yuque.com/pengzhiqiang999/xiaokenai/pwb9v9aovevm5sb9
+影刀RPA分享197期|微信服务号抓取数据 源码分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/rwp5op6bukbbrrni
+影刀RPA分享196期| 实现win元素滚动元素至可视区域 源码分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/awwbv3r10m1lcy8z
+影刀高级任务 - 钉钉消息V2 配置完毕以后，艾特钉钉机器人发送的消息，机器人会回复相同的消息——钉钉消息V2会回复 webhook不会回复	https://www.yuque.com/pengzhiqiang999/xiaokenai/fl58p48cyrin846e
+客户使用基础指令连接数据库，查出来的数据是乱码，64位影刀，64位ODBC——oracle数据库	https://www.yuque.com/pengzhiqiang999/xiaokenai/ik8e00039xfzw1hy
+影刀魔法指令 是否有内容数量限制呢？——50K的限制	https://www.yuque.com/pengzhiqiang999/xiaokenai/cfs514gfyg7hw8tg
+工作队列 - 并发场景】工作队列在并发获取队列项时，偶发报错：ValueError: 获取队列项失败:队列项出列异常	https://www.yuque.com/pengzhiqiang999/xiaokenai/cah5mfq8tyuqm9kv
+影刀单机版-命令行命令汇总	https://www.yuque.com/pengzhiqiang999/xiaokenai/ue65mnpydhqgnq44
+AP配置正常，但是捕获元素不正确(无sap标签),日志显示"Retrieving the COM class factory for component with CLSID"——SAP和影刀位数不一致导致的	https://www.yuque.com/pengzhiqiang999/xiaokenai/wmucm03sb4gf4pgx
+操作系统UOS，使用【点击图像】指令报错："Thetype initializer for 'Emgu.CV.CV.Cvinvoke' threw an exception"	https://www.yuque.com/pengzhiqiang999/xiaokenai/vbvx9u7mtkaeuevd
+本地影刀python为3.10，新建应用内安装了版本为2.2的pandas模块，但是该应用在调度机器上运行就会发生报错："ModuleNotFoundError: No module named 'pandas'"	https://www.yuque.com/pengzhiqiang999/xiaokenai/efodc2ugcyaubti5
+python3.10版本使用"导出excel"指令发生报错："ValueError: numpy.dtype size changed, may indicate binary incompatibility. Expected 96 from	https://www.yuque.com/pengzhiqiang999/xiaokenai/lcgfovvxfse8hbre
+上传文件到云空间】指令可以默认设置文档密级吗？——目前不支持	https://www.yuque.com/pengzhiqiang999/xiaokenai/vr860tao19i66m8z
+【飞书多维表格-新增记录】附件添加本地文件后，执行指令稳定报错，客户电脑和我的本地电脑可稳定复现问题。	https://www.yuque.com/pengzhiqiang999/xiaokenai/mx45rb7hi7zkbi4e
+客户期望了解开启录屏和异常重试机制后，云端录屏文件是否仅显示最后一次运行记录及如何获取前几次异常记录录屏，同时确认任务结束后删除本地录屏是否为控制台录屏逻	https://www.yuque.com/pengzhiqiang999/xiaokenai/xk5tfpguhyt2to4m
+淘宝详情页图片采集思路——元素长截图	https://www.yuque.com/pengzhiqiang999/xiaokenai/nb8gkrgsx0md8cdb
+使用Python代码获取chrome浏览器所有用户以及对应用户名	https://www.yuque.com/pengzhiqiang999/xiaokenai/nscn1r12cnw9w3rs
+【ipass - 飞书多维表格 - 新增记录】指令报错："ValueError: IPaaS 指令运行失败:Msg: TextFieldConvFail, Code: 1254060"	https://www.yuque.com/pengzhiqiang999/xiaokenai/wobxdznf16wywomn
+企业微信智能表格-自定义指令，注意事项说明——有对应组件可以实现	https://www.yuque.com/pengzhiqiang999/xiaokenai/lipa8gf9ubwyh6ml
+跨境卫士浏览器——影刀插件安装教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/tcgiwfze6ve1c4w9
+Cursor代码编辑器 - 快捷键汇总	https://www.yuque.com/pengzhiqiang999/xiaokenai/zbs8mug5sgavg1y5
+影刀API回调地址配置——公网ip地址、webhook地址	https://www.yuque.com/pengzhiqiang999/xiaokenai/uhn5k1d5mxzs8l1k
+SQLite可视化工具	https://www.yuque.com/pengzhiqiang999/xiaokenai/ixgqo1ayer3cdtnl
+影刀RPA分享195期|影刀RPA遇到反验证码的网站 键盘鼠标自动化都搞定不了 大家来挑战一下吧 解决给红包	https://www.yuque.com/pengzhiqiang999/xiaokenai/rkb97o0vlit8nyvh
+影刀RPA分享194期|飞书群消息监听+批量转发完整实现思路（基于消息v2接口）	https://www.yuque.com/pengzhiqiang999/xiaokenai/esu85fvafna624mu
+excel直接读csv的坑爹细节	https://www.yuque.com/pengzhiqiang999/xiaokenai/imzlui1vgac16qtq
+影刀RPA分享193期|携程酒店数据获取 源码分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/mgbgktw5om24ssss
+影刀RPA分享191期|小红书获取标题正文图片 源码分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/cu6n941ggebxf7lw
+影刀RPA分享191期|手机自动化微信群发源码分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/mig8ointxiuri2ml
+影刀RPA分享190期|白嫖Ai 好记会员，全平台音视频解析获取文案	https://www.yuque.com/pengzhiqiang999/xiaokenai/fouk7dl8az0cawzo
+影刀RPA分享189期|js上传文件	https://www.yuque.com/pengzhiqiang999/xiaokenai/yd7qs9eo2myyxl44
+影刀RPA分享188期|js实现日期选择	https://www.yuque.com/pengzhiqiang999/xiaokenai/copmmanlq6ebkw2a
+影刀RPA分享187期|js脚本注入，秒速批量填写输入框	https://www.yuque.com/pengzhiqiang999/xiaokenai/vgurytwe094e7xr1
+影刀RPA分享186期|学院课程抓取教程 源码分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/vayczsc68bx9sg7x
+错误码: 99991403; 错误信息: This month's API call quota has been exceeded	https://www.yuque.com/pengzhiqiang999/xiaokenai/fmn00vbxp8gcqx1e
+影刀RPA分享185期|抖音热榜数据抓取rpa源码分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/no4bs5g5noa41yz4
+影刀RPA分享184期|公众号金句赛道拆解：不出镜不写稿，RPA 提效加持，新手 3 天起号稳赚收益	https://www.yuque.com/pengzhiqiang999/xiaokenai/nf0g3lu1xcpoewm6
+影刀RPA分享183期|小红书虚拟项目 一份资料赚两份收益，如何让rpa帮我们自动上品	https://www.yuque.com/pengzhiqiang999/xiaokenai/nsfr9k8ee1825qz4
+影刀RPA分享183期|配合高级任务飞书消息V2触发器获取抖音视频号数据回传到群里	https://www.yuque.com/pengzhiqiang999/xiaokenai/px8kcgfa51gl6tng
+人脸识别服务的API 分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/tb23dyntuwldq0wt
+影刀RPA分享182期|新增记录报错：Message:IPaaS 指令运行失败：Msg: AttachFieldConvFail, Code: 1254069	https://www.yuque.com/pengzhiqiang999/xiaokenai/iglhpmg948n6cmrh
+影刀RPA分享181期|Word 文档图片精准替换教程（附 Python 代码）	https://www.yuque.com/pengzhiqiang999/xiaokenai/ccs011oyrh6te1z8
+影刀RPA分享180期|同花顺对账单数据抓取实战教程 附带源码分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/hpm4y9a58b7674k3
+影刀RPA分享179期|QQ自动化加群 实战教程 附带源码分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/kgbysc6ezyilfbi3
+影刀RPA分享178期|利用相对位置原理实现点击对应下载	https://www.yuque.com/pengzhiqiang999/xiaokenai/xwx0l8tnrzetk823
+影刀RPA分享176期|8行代码实现微信通讯录抓取 实战教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/uwp3of2f0u8cukev
+影刀RPA分享175期|微信飞书钉钉群发消息源码分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/lrx203i31lzmzgcg
+影刀RPA分享174期|nanoBanana-proAI在线以图生图接口分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/gdw7chg0ot0t4p62
+影刀RPA分享173期|【影刀魔法指令】一键搞定Excel数据批量插入SQL Server！动态配置超灵活	https://www.yuque.com/pengzhiqiang999/xiaokenai/fn1qf3q5dutq3smg
+影刀RPA分享172期|流程分享 🎄 2025 秘密圣诞老人：寻找你的“头号侦探”！🎁	https://www.yuque.com/pengzhiqiang999/xiaokenai/obg7g7hh1zsgldiq
+影刀RPA分享171期|获取公众号历史文章阅读量大于0的文章名字和文章链接	https://www.yuque.com/pengzhiqiang999/xiaokenai/viiggzgpol9a8v3z
+影刀RPA分享170期|找到了影刀RPA中的一个小缺陷，文字很多的时候建议调用AI工作流	https://www.yuque.com/pengzhiqiang999/xiaokenai/qqz2uq8xe9szd7a3
+影刀RPA分享169期|把table表格变成二维列表代码分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/pgwo9kbcn96cwqsd
+影刀RPA分享168期|巧用离线ocr指令实现特定区域截图	https://www.yuque.com/pengzhiqiang999/xiaokenai/zdq2hw6x4irwypgp
+影刀RPA分享168期|有功能可以让调度台的常规任务计划像本地触发器一样统一执行运行错误处理吗？	https://www.yuque.com/pengzhiqiang999/xiaokenai/agugrxuz87n496hz
+影刀RPA分享167期|用aipower实现图床	https://www.yuque.com/pengzhiqiang999/xiaokenai/kaxvgtxqvznvo07m
+影刀RPA分享166期|apifox影刀接口文档分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/ahziipqdsmimdm72
+影刀RPA分享165期|实现一个微信激活系统	https://www.yuque.com/pengzhiqiang999/xiaokenai/ag462n65oqgpnfyy
+影刀RPA分享164期|手把手教你把 Python “圈小猫” 游戏打包成可执行 EXE	https://www.yuque.com/pengzhiqiang999/xiaokenai/qcad9glfw4c3uhr8
+影刀RPA分享163期|基于企业微信会话存档实现群聊聊天触发影刀rpa应用	https://www.yuque.com/pengzhiqiang999/xiaokenai/cmzfnn235slgyztm
+影刀RPA分享162期|影刀RPA和飞书工作流的联动配置实战教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/qwwei2t7aq8e2rp4
+影刀RPA分享161期|影刀点击按钮不跳转新网页？点击元素不生效？	https://www.yuque.com/pengzhiqiang999/xiaokenai/vcowp3azh2x0l6xb
+影刀RPA分享160期|违章扣分批量查询rpa场景分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/auvx2dxokoabrbkm
+影刀RPA分享159期|去水印工具分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/fbcx9giulvpxlula
+影刀RPA分享158期|提取ai回复中的base64源码	https://www.yuque.com/pengzhiqiang999/xiaokenai/zsr1zgdz9in46ykb
+browser.querySelectorAll 请求执行超时，请检查页面是否加载完成或有弹窗！；	https://www.yuque.com/pengzhiqiang999/xiaokenai/csqe7ukpzls9fdlc
+影刀RPA分享157期|应用丢失 但是本地文件可以找到	https://www.yuque.com/pengzhiqiang999/xiaokenai/bgrhgqxz5visfo3y
+影刀RPA分享156期|如何禁止客户端更新，如何获取影刀客户端安装包老版本	https://www.yuque.com/pengzhiqiang999/xiaokenai/eg0w4a3x6bobqr0e
+影刀RPA分享155期|如何正确启用“无痕模式”？避免缓存/ Cookie 干扰流程	https://www.yuque.com/pengzhiqiang999/xiaokenai/dtfdi4lzftdixxme
+影刀RPA分享154期|5分钟搞懂！用DMXAPI在影刀享6.8折调用Gemini3，附API实战教程视频	https://www.yuque.com/pengzhiqiang999/xiaokenai/pwrsi9u31s0u07ic
+影刀RPA排查bug经验001|一个痛苦的bug让我排查了3小时	https://www.yuque.com/pengzhiqiang999/xiaokenai/rgyxzdqg3aabsoxb
+影刀RPA分享153期| rar 解压文件文件失败	https://www.yuque.com/pengzhiqiang999/xiaokenai/dc4axybg7gctlhlt
+影刀单机版/专有云/公有云的差异文档	https://www.yuque.com/pengzhiqiang999/xiaokenai/rxnxsv31rgt1s8x1
+线下培训：需求文档收集、开发规范参考、开发过程中常见报错定位和解决	https://www.yuque.com/pengzhiqiang999/xiaokenai/kbga4xb42gybo19u
+影刀RPA分享152期|云码滑块单缺口接口分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/bf3c0rtdxobsgggt
+影刀RPA分享151期|伪元素操作实战：获取文本与display属性（附8bo.com实操案例）	https://www.yuque.com/pengzhiqiang999/xiaokenai/vads5t10dy96rm82
+影刀RPA分享150期|获取元素标签的CSS样式颜色	https://www.yuque.com/pengzhiqiang999/xiaokenai/svi715rqtft7y3h0
+影刀RPA分享149期|如何离线保存整个“影刀帮助中心”？	https://www.yuque.com/pengzhiqiang999/xiaokenai/yzxr4rgfslxgwq48
+影刀RPA分享148期|各类Python包的解决方法	https://www.yuque.com/pengzhiqiang999/xiaokenai/dqrgbtkuzu125cy4
+影刀RPA分享147期|如何全部隐藏影刀运行提示框	https://www.yuque.com/pengzhiqiang999/xiaokenai/yx68cw95o5g1bitn
+影刀RPA分享146期|运行错误处理中的邮件通知为啥不触发	https://www.yuque.com/pengzhiqiang999/xiaokenai/zo7dppg5axca15gs
+影刀RPA分享145期|批量导出触发器应用运行日志	https://www.yuque.com/pengzhiqiang999/xiaokenai/sls9wdfrpht9h2fc
+影刀RPA分享145期|迁移的时候如何加密底代码	https://www.yuque.com/pengzhiqiang999/xiaokenai/xymxtglqh6o602ug
+影刀RPA分享第144期|通过修改插件实现shadow-root标签关闭变成打开	https://www.yuque.com/pengzhiqiang999/xiaokenai/ufuevrq3ltn1xxpc
+影刀RPA分享第143期|私有云模块依赖python包问题，最终解决方案（推荐）！！！	https://www.yuque.com/pengzhiqiang999/xiaokenai/xryz76r7oybu0niu
+影刀RPA分享第142期|调度模式没有日志 如何查询	https://www.yuque.com/pengzhiqiang999/xiaokenai/ysrfu9k5b2rbg1hw
+影刀RPA分享第141期|3 步精准定位自定义指令报错行号，告别排查难题！	https://www.yuque.com/pengzhiqiang999/xiaokenai/suy2d5bwgy0m851b
+两款神仙工具封神！翻译 / 游戏加速一站式搞定，效率直接拉满！直接玩转 github的教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/uaeav4lvghtzb867
+影刀RPA分享第140期|Outlook获取邮件怎么授权	https://www.yuque.com/pengzhiqiang999/xiaokenai/sdrzgqgyl0fkqze2
+影刀RPA分享第139期|屏幕上（或指定区域内）查找该图片的所有匹配位置，并返回去重后的中心坐标列表。	https://www.yuque.com/pengzhiqiang999/xiaokenai/vw9x9l97g3wznoe7
+影刀RPA分享第138期|安装不了的python包\模块怎么解决？	https://www.yuque.com/pengzhiqiang999/xiaokenai/zypktmr7nwi939h4
+影刀RPA分享第137期|读取筛选内容不生效？	https://www.yuque.com/pengzhiqiang999/xiaokenai/gzxlf7g3e7y010r3
+影刀RPA分享第136期|发送文件到手机失败？这篇实战复盘救大命	https://www.yuque.com/pengzhiqiang999/xiaokenai/mskt8nva2tanq9kn
+影刀RPA分享第135期|微信旧版本登入方法，强制登录3.9版本，快收藏，怕和谐	https://www.yuque.com/pengzhiqiang999/xiaokenai/lilxzvk2fls773qu
+影刀RPA分享第135期|http指令如何使用？如何上传文件json格式 form-data 格式如何使用	https://www.yuque.com/pengzhiqiang999/xiaokenai/dgy7co
+影刀RPA分享第134期|并发子流程的妙用，让你的流程并发运行，40秒时间变成20秒	https://www.yuque.com/pengzhiqiang999/xiaokenai/shpv8npoagym4ngm
+影刀RPA分享第133期|关于AP与RPA账号体系变更公告	https://www.yuque.com/pengzhiqiang999/xiaokenai/cla6byp61shlw828
+影刀RPA分享第132期|影刀 RPA 莫名退出？教你通过 Windows 系统日志查原因！实战教程来了	https://www.yuque.com/pengzhiqiang999/xiaokenai/qibflsdgakd61lwl
+影刀RPA分享第131期|淘宝 天猫 京东 拼多多 1688  等平台api获取数据教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/xeit4sl3efvpv01x
+影刀RPA分享第130期|如何对excel进行清洗 挑战赛	https://www.yuque.com/pengzhiqiang999/xiaokenai/kwpni4swm7flxofn
+影刀RPA分享第129期|告别手动拖拽！用Python一键给Excel单元格插图片，尺寸、位置精准可控	https://www.yuque.com/pengzhiqiang999/xiaokenai/lpeec7g2duqlxpby
+影刀RPA分享第128期|Python批量实现文本部分亮Excel文本，效率直接拉满！	https://www.yuque.com/pengzhiqiang999/xiaokenai/hcmux5lp0r7v8gg9
+影刀RPA分享第127期|如何判断并发子流程所有流程运行完毕和子流程中的错误原因	https://www.yuque.com/pengzhiqiang999/xiaokenai/ullbdrcqba4h6b4k
+影刀RPA分享第126期|用魔法指令批量给图片加水印，10分钟搞定300张图（附可直接用的代码）	https://www.yuque.com/pengzhiqiang999/xiaokenai/px1yryv4xlk4hy7p
+影刀RPA分享第125期|如何判断影刀客户端是异常退出还是正常退出	https://www.yuque.com/pengzhiqiang999/xiaokenai/qq2qgda5ns8i7g1b
+影刀RPA分享第124期|因为联想电脑卡顿导致影刀RPA卡顿的解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/khfbzr2ygdhx4vzp
+影刀RPA分享第123期|网页截图挑战题	https://www.yuque.com/pengzhiqiang999/xiaokenai/pvnrivd1wagd1kvn
+影刀RPA分享第122期|影刀版本已经是5.30了微信为啥还是不行捕获？	https://www.yuque.com/pengzhiqiang999/xiaokenai/gfd95xrht90ui4ka
+影刀RPA分享第121期|一次RPA调用AI工作流失败的排查手记	https://www.yuque.com/pengzhiqiang999/xiaokenai/tatvo02su44qhaeh
+影刀RPA分享第120期|魔法指令实现图层居中叠加	https://www.yuque.com/pengzhiqiang999/xiaokenai/izb0m4sswr859z61
+影刀RPA分享第119期|解决界面元素无法捕获的实用方案：从识别到定位的全流程思路	https://www.yuque.com/pengzhiqiang999/xiaokenai/wnew71dgpp3r8z9d
+影刀RPA分享第118期|奇葩网站一个登录4种验证码	https://www.yuque.com/pengzhiqiang999/xiaokenai/nqdpkm4nekn0ubn7
+影刀RPA分享第117期|http下载前自动检测视频大小，超500MB不下载！	https://www.yuque.com/pengzhiqiang999/xiaokenai/bugcinqaqo9ex6be
+影刀RPA分享第116期|指令误分享到市场？3个关键问题帮你解决！	https://www.yuque.com/pengzhiqiang999/xiaokenai/vx7kd7g84ev5v0o0
+影刀RPA分享第116期|抓到手价新思路	https://www.yuque.com/pengzhiqiang999/xiaokenai/pn4qkfn5assqacnp
+影刀RPA分享第115期|懒加载判断元素是否处理过的新套路	https://www.yuque.com/pengzhiqiang999/xiaokenai/to2omlyqo1l5ocx3
+影刀RPA分享第114期|飞书多维表指令列出记录(分页)显示数据表数目不全不是Bug！竟是权限在“捣乱”	https://www.yuque.com/pengzhiqiang999/xiaokenai/oiu6fmgtbeyc5n2q
+影刀RPA|我是如何用AI生成文章的，附实操教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/mxlei4epnrigogup
+影刀RPA分享第113期|为啥公有云应用导入不进去私有化客户端	https://www.yuque.com/pengzhiqiang999/xiaokenai/qxhu4a6wuz5y70tk
+不用部署后端，只要买个域名就可以让它重定向到你的云文档	https://www.yuque.com/pengzhiqiang999/xiaokenai/uxzu1f7yzb9pybtp
+影刀RPA分享第112期|小红书截流AI 提示词和源码分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/tc8u0o2xybgg64uy
+影刀RPA分享第111期|自定义指令下拉选择如何实现选项动态更新	https://www.yuque.com/pengzhiqiang999/xiaokenai/gqk1ch9vfzkzfpwr
+影刀RPA分享第110期|如何强制关闭轮盘功能	https://www.yuque.com/pengzhiqiang999/xiaokenai/gdg4qqcagsth04gs
+影刀RPA分享第109期|用位置区间实现元素与父元素精准关联	https://www.yuque.com/pengzhiqiang999/xiaokenai/undkt02u3oghdx31
+影刀RPA分享第109期|Excel又踩坑！日期列显示#######，一读取就报错？3步轻松搞定！	https://www.yuque.com/pengzhiqiang999/xiaokenai/hvwydhrq4g2p9ot2
+影刀RPA分享第108期|影刀RPA应用不同运行方式对应的文件路径说明	https://www.yuque.com/pengzhiqiang999/xiaokenai/vc7fd6dtpib2u3qx
+影刀RPA分享第107期|Excel填充坑！空白向上填充/公式填充不生效？罪魁祸首竟是它！	https://www.yuque.com/pengzhiqiang999/xiaokenai/qqnx0s8gpiie7ng9
+影刀RPA分享第106期|邮件图片提取不用愁！2 种方案任选：直接提 / 用 eml，新手也能 1 分钟上手	https://www.yuque.com/pengzhiqiang999/xiaokenai/rv1vs2bglzz5hrdz
+影刀RPA分享第105期|元素真的不好编辑怎么办？可以试试大元素关联技巧	https://www.yuque.com/pengzhiqiang999/xiaokenai/muaarvdhlc1g09lz
+影刀RPA分享第104期|识别发票腾讯高精度版本	https://www.yuque.com/pengzhiqiang999/xiaokenai/ggdid3h1x5pavhx7
+影刀RPA分享第103期|票据识别提示Message:OCR error:图片解码失败	https://www.yuque.com/pengzhiqiang999/xiaokenai/gdlp9ltweuzevcoz
+影刀RPA分享第102期|指纹浏览器如何安装v3插件支持多用户	https://www.yuque.com/pengzhiqiang999/xiaokenai/gn2l0qz9yyw6gi19
+影刀RPA分享第101期|分享：2025可以用的免费图床&文件分享网盘	https://www.yuque.com/pengzhiqiang999/xiaokenai/hpgs4wrsor2de490
+影刀RPA分享第100期|影刀程序没运行？如何判断是电脑重启导致的还是影刀本身问题？如何查看电脑近期开机与关机记录？教你2个实用方法	https://www.yuque.com/pengzhiqiang999/xiaokenai/gg1yrc7uwf734dgt
+影刀RPA分享第99期|企业管理者如何审计影刀中的数据安全	https://www.yuque.com/pengzhiqiang999/xiaokenai/ci3mg5e7frmuiu4y
+影刀RPA分享第98期|如何跳过已经抓取的内容	https://www.yuque.com/pengzhiqiang999/xiaokenai/kdv0keb2gcfa2dcu
+文件触发器原理，文件触发器转态	https://www.yuque.com/pengzhiqiang999/xiaokenai/qx4g0wm5b778yuv4
+影刀RPA分享第97期|为啥单步调试正常 图像可以找到为啥流程中不行呢	https://www.yuque.com/pengzhiqiang999/xiaokenai/psqkn6ptbx8ywpyd
+影刀RPA分享第94期|队列+smsforwarder实现短信验证码传输	https://www.yuque.com/pengzhiqiang999/xiaokenai/sf5c50ur828hr1zc
+如何为软件安装时候必须设置管理员输入密码安装	https://www.yuque.com/pengzhiqiang999/xiaokenai/fiagovn5lebtnqpi
+影刀RPA分享第93期|边缘算法实现天眼查单缺口滑块验证——思路可拓展其他单缺口滑块完全免费通过率99%	https://www.yuque.com/pengzhiqiang999/xiaokenai/mpl86a5evm4qyqq8
+影刀RPA分享第92期|应用为啥会被触发运行？	https://www.yuque.com/pengzhiqiang999/xiaokenai/td4y9bke9sgaqpfc
+影刀RPA分享第91期|手机自动化判断元素抓取新思路 通讯录采集图像比对法	https://www.yuque.com/pengzhiqiang999/xiaokenai/giggbz8z3p2xww60
+影刀RPA分享第89期|使用pyPDF2及PyMuPdf库更改pdf文件中文字及删除部分区域	https://www.yuque.com/pengzhiqiang999/xiaokenai/qgkgdkqn03b22cx6
+360浏览器或者其他浏览器或报错找不到下载窗口等无法使用下载文件、处理下载对话框指令解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/ivvfht959n2slwxi
+影刀RPA分享第90期|Windows通过自带的定时计划任务 , 执行bat脚本文件	https://www.yuque.com/pengzhiqiang999/xiaokenai/hhpcvkyhv6sdtyre
+批量运营	https://www.yuque.com/pengzhiqiang999/xiaokenai/ocu4xwf6w9ip277a
+影刀RPA分享第85期|手搓系列之oppo滑块验证通过率90%——思路可拓展其他滑块验证	https://www.yuque.com/pengzhiqiang999/xiaokenai/cz3qmkvthut46cdn
+影刀RPA分享第84期|论：电脑端如何点击相似图片如何点击指定区域的图片识别指定区域的图像在指定区域内找图	https://www.yuque.com/pengzhiqiang999/xiaokenai/meuvlhxtc8nk0vkl
+影刀RPA分享第83期|飞书发送消息组件使用配置方法	https://www.yuque.com/pengzhiqiang999/xiaokenai/tiiknlsx56vbyhcn
+影刀RPA分享第82期|解决 “点击下载未弹出对话框，转至其他页面下载” 问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/tb0mrgtw2uq77r0r
+影刀RPA分享第81期|魔法指令解决不了的问题，我们群里解决了,解决动态git的验证码	https://www.yuque.com/pengzhiqiang999/xiaokenai/ftgc9x66lsia81f1
+企业微信可信域名 转载	https://www.yuque.com/pengzhiqiang999/xiaokenai/fqhd1ygs9rrdis0r
+小程序 无法捕获大元素，如何点击我想要的提货按钮	https://www.yuque.com/pengzhiqiang999/xiaokenai/whqz7e6nkzspkgav
+影刀RPA分享第80期|我用ai做了一个批量生成谷歌浏览器用户工具 碉堡了	https://www.yuque.com/pengzhiqiang999/xiaokenai/tg69w4rn1rfgefg5
+影刀RPA分享第79期|影刀应用程序有最大执行时间限制吗，比如一个应用最多运行24小时之类的	https://www.yuque.com/pengzhiqiang999/xiaokenai/dlec8b4uqgtg3x6t
+影刀RPA分享第78期|如何实现影刀社区有新帖子就监控通知	https://www.yuque.com/pengzhiqiang999/xiaokenai/yfzvm4rcotyu755u
+影刀RPA|钉钉群通知指令提示 urllib.error.URLError: <urlopen error [Errno 11001] getaddrinf报错	https://www.yuque.com/pengzhiqiang999/xiaokenai/fdmd4vhyz2x3h2ax
+影刀RPA分享第76期|钉钉企业微信飞书绑定教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/agxe331f3gdy0dmt
+影刀RPA分享第75期|懒加载填写输入跳节点？拼多多sku填写	https://www.yuque.com/pengzhiqiang999/xiaokenai/nvixs1xbkfrr57o3
+影刀RPA分享第74期|智能元素来了，真的好用吗？	https://www.yuque.com/pengzhiqiang999/xiaokenai/bwrz48bd4incs4vl
+影刀RPA分享第73期|python引擎升级到3.10后 一直报错	https://www.yuque.com/pengzhiqiang999/xiaokenai/pfscs9rr7yc3xzr6
+影刀RPA分享第72期|如何让影刀筛选excel后填充公式	https://www.yuque.com/pengzhiqiang999/xiaokenai/la08yxxvupouqyo5
+影刀RPA分享第71期|你还在傻傻的写需求文档？能让影刀自己写需求文档吗？	https://www.yuque.com/pengzhiqiang999/xiaokenai/dqrwu9pn8izem505
+影刀账号类型全解析：社区版、创业版、企业版怎么选？	https://www.yuque.com/pengzhiqiang999/xiaokenai/euhsq34wwvzfkd91
+影刀RPA分享第70期|全程监听随机验证码滑块出现处理-适用于win和web通用不卡死方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/ybnda2uzw4k9kk10
+影刀RPA分享第71期 | 网页自动化三级类目选择问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/oqhnbc0ut8r54u29
+影刀RPA练习题｜069期 从邮件里面批量获取表格信息？	https://www.yuque.com/pengzhiqiang999/xiaokenai/zgofxbq6p51g6nuw
+影刀RPA|列表强转str实现数据清洗	https://www.yuque.com/pengzhiqiang999/xiaokenai/umpqcxngcmbhs5fa
+影刀RPA | 炼丹炉获取数据开发思路	https://www.yuque.com/pengzhiqiang999/xiaokenai/we8daym0g57e37td
+微信 捕获不了元素	https://www.yuque.com/pengzhiqiang999/xiaokenai/wczribkpi8nwomgc
+应用_指令导入导出（迁移）	https://www.yuque.com/pengzhiqiang999/xiaokenai/ohg5uhdosuaxr3uq
+学什么微信排版课，让ai帮你排版吧！	https://www.yuque.com/pengzhiqiang999/xiaokenai/wxpuv0hwdhtq289m
+影刀RPA练习题｜068期 卧槽，pandas也被淘汰了？百万级别数据用那个库比较好呢？	https://www.yuque.com/pengzhiqiang999/xiaokenai/dzuctgu8mh79qu92
+影刀RPA练习题｜067期 谷歌浏览器用户如何批量获取	https://www.yuque.com/pengzhiqiang999/xiaokenai/hyt5zswk6kk41fo9
+影刀RPA练习题｜065期 应用打不开，自定义指令安装不上 可能的报错是？	https://www.yuque.com/pengzhiqiang999/xiaokenai/amaeh0vk8mty4pev
+影刀RPA练习题｜064期 微软rpa	https://www.yuque.com/pengzhiqiang999/xiaokenai/msxmoi4yx67lm0t2
+影刀RPA练习题｜063期 30行代码实现微信消息批量转发群聊	https://www.yuque.com/pengzhiqiang999/xiaokenai/ctognlza5u8bp3xe
+影刀RPA练习题｜062期 一键生成“发送gmail邮件”、“获取gmail邮件”指令	https://www.yuque.com/pengzhiqiang999/xiaokenai/ruov4wn8gxggr65n
+影刀RPA练习题｜061期 企业微信微盘和本地同步怎么弄？无需api对接	https://www.yuque.com/pengzhiqiang999/xiaokenai/azuxwge3oszlag3p
+影刀RPA练习题｜060期  AI Weave  低代码产品分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/dgqvale3b15k3pay
+影刀RPA练习题｜059期 wps 区域截图 有bug？截图不全	https://www.yuque.com/pengzhiqiang999/xiaokenai/bkd69r1yogg0s59v
+影刀RPA练习题｜058期 循环相似元素，如何倒序点击	https://www.yuque.com/pengzhiqiang999/xiaokenai/ggey76lw6iov6mvp
+影刀RPA练习题｜057 期 如何实现pdf特定区域打码	https://www.yuque.com/pengzhiqiang999/xiaokenai/ozbligvie2o9iko1
+影刀RPA练习题｜056 期teams软件消息推送	https://www.yuque.com/pengzhiqiang999/xiaokenai/yvatvg7gzgsgh4dp
+影刀RPA练习题｜055期 利用js改css长截图	https://www.yuque.com/pengzhiqiang999/xiaokenai/vb3hl94z19nmybfy
+影刀RPA练习题｜054期 关闭窗口指令不生效的原因	https://www.yuque.com/pengzhiqiang999/xiaokenai/cmq5tvslm7u1n0km
+影刀RPA练习题｜054期 用渲染脚本点击look退出 分辨率有变化	https://www.yuque.com/pengzhiqiang999/xiaokenai/ua6i1qxdhczq66xu
+影刀RPA练习题｜054期 批量数据抓取直接报错？元素不行关联父元素？还是懒加载？如何破解数据抓取难题？	https://www.yuque.com/pengzhiqiang999/xiaokenai/uc2w79x55w6bx1sb
+影刀RPA练习题｜053期 python引擎升级导致应用报错怎么办？	https://www.yuque.com/pengzhiqiang999/xiaokenai/dvouvivinplrl3i2
+影刀RPA练习题｜052期 破解Excel合并中的图片、单元格格式复制难题	https://www.yuque.com/pengzhiqiang999/xiaokenai/lsxl97d0k1mraxnx
+影刀RPA练习题｜051期 aipower 调用影刀客户端应用 输出参数丢失？？？	https://www.yuque.com/pengzhiqiang999/xiaokenai/vg8oqmqfkfcpycbg
+影刀RPA练习题｜050期 mac电脑常见的快捷键	https://www.yuque.com/pengzhiqiang999/xiaokenai/mgg1btcwupa8nnm7
+影刀RPA练习题｜049期 远程虚拟机偏移，且虚拟机无法从远程会话更改显示设置。解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/eipwv3ca9cv1g3tg
+影刀RPA练习题｜048期 影刀无法与Google Chrome 浏览器建立连接，请尝试重启浏览器或重启插件	https://www.yuque.com/pengzhiqiang999/xiaokenai/hqvgpq45k5xkpi03
+影刀RPA练习题｜047期 实体电脑没显示器导致运行影刀报错的解决方案参考	https://www.yuque.com/pengzhiqiang999/xiaokenai/kpsilpgunulxntst
+影刀RPA练习题｜046期 个人微信、企业微信文件触发影刀应用	https://www.yuque.com/pengzhiqiang999/xiaokenai/oigxwylpupk1g8vg
+短信转发器在熄屏后转发不了？这么解决？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ig8a5rwk7q3c4gmf
+影刀RPA练习题｜045期 我找到批量拷贝列的方法了 ，再也不要复制粘贴指令了	https://www.yuque.com/pengzhiqiang999/xiaokenai/xorrd1mte1mypzdp
+影刀RPA练习题｜044期 手机自动化获取数据的骚操作	https://www.yuque.com/pengzhiqiang999/xiaokenai/fnfzoib1mwu3u9pe
+影刀RPA练习题｜043期 我的排查问题的思路 控制变量法	https://www.yuque.com/pengzhiqiang999/xiaokenai/achnx5xo91gm95g5
+影刀RPA练习题｜042期 影刀启动不了可能的原因	https://www.yuque.com/pengzhiqiang999/xiaokenai/luqitcfm6qm23cs3
+影刀RPA|如何判断输入网银密码是正确的？？	https://www.yuque.com/pengzhiqiang999/xiaokenai/gxqqu1zkp3vde7ly
+影刀RPA练习题｜041期 开发中最重要的事情 保持统一性	https://www.yuque.com/pengzhiqiang999/xiaokenai/mhd4fuik71sfkkgc
+调度模式 未找到激活的浏览器窗口	https://www.yuque.com/pengzhiqiang999/xiaokenai/dusvqfoidizycppr
+影刀RPA练习题｜040期 启动影刀浏览器2.0 隐藏入口 可安装插件	https://www.yuque.com/pengzhiqiang999/xiaokenai/flpkxq55bef335b5
+影刀RPA练习题｜039期 excel 多条件筛选如何实现？巧用公式实现复杂条件筛选~	https://www.yuque.com/pengzhiqiang999/xiaokenai/gm4lr854ggvazmax
+影刀RPA练习题｜038期 农业银行闪动gif图片验证码怎么解决？	https://www.yuque.com/pengzhiqiang999/xiaokenai/vhuvh2x8bysg2vnh
+影刀RPA练习题｜037期 手机自动化连接不上 小米系统	https://www.yuque.com/pengzhiqiang999/xiaokenai/arqlmf813mfnilgt
+影刀RPA浏览器插件之悬浮元素固定助手	https://www.yuque.com/pengzhiqiang999/xiaokenai/wgbm1zzw406vgn31
+影刀RPA | 应用版本与当前客户端不兼容，请尝试将客户端升级到最新版本	https://www.yuque.com/pengzhiqiang999/xiaokenai/oai8338r8w3o43yb
+影刀RPA练习题｜036期 rpa操作企业微信风控 怎么绕过	https://www.yuque.com/pengzhiqiang999/xiaokenai/dcpt392213ssnfub
+影刀RPA分享第78期|魔法指令生成的Excel指令如何和原生指令配合	https://www.yuque.com/pengzhiqiang999/xiaokenai/ow30a869egyg0sr1
+网页练习题目	https://www.yuque.com/pengzhiqiang999/xiaokenai/rsgbxw
+正则题目	https://www.yuque.com/pengzhiqiang999/xiaokenai/ifbnhx
+数据库 题目	https://www.yuque.com/pengzhiqiang999/xiaokenai/tpt6ekt13l4q15ai
+Exce练习题目	https://www.yuque.com/pengzhiqiang999/xiaokenai/uk9gim
+影刀RPA分享第034期|  利用魔法指令实现键盘按键功能	https://www.yuque.com/pengzhiqiang999/xiaokenai/qugupstg80htu0hz
+影刀RPA分享第033期|  如何捕获 Web页面中悬浮元素	https://www.yuque.com/pengzhiqiang999/xiaokenai/io41ovrovsu2dd84
+影刀RPA分享第032期|  客户端不行捕获 如何实现定位下载 看我的思路	https://www.yuque.com/pengzhiqiang999/xiaokenai/gr92hfibm7zk4inw
+影刀RPA分享第031期|  在客户端中如何选择所有的下拉框？遍历下载	https://www.yuque.com/pengzhiqiang999/xiaokenai/ywyccsmxb92i0mqt
+影刀RPA分享第030期|  我要对眼部区域实现打码 悬赏题目 幸运红包一个	https://www.yuque.com/pengzhiqiang999/xiaokenai/otsyu7fh4hnw9bgp
+影刀RPA分享第029期|  我要写一个多平台、多页面数据，我要怎么去架构？	https://www.yuque.com/pengzhiqiang999/xiaokenai/zqpuil16lvkwmnfv
+抖音平台下载上传到bi	https://www.yuque.com/pengzhiqiang999/xiaokenai/qfg00ppye2kwb94x
+应用开发规范和开发实操	https://www.yuque.com/pengzhiqiang999/xiaokenai/gbfoffe8ge6lt56r
+影刀RPA工具使用文档	https://www.yuque.com/pengzhiqiang999/xiaokenai/hgpiub5m069a8gbk
+流程设计文档	https://www.yuque.com/pengzhiqiang999/xiaokenai/iwbkq0mbhduvswk3
+影刀RPA分享第028期|  定时判断文件是否增加内容 有就执行对应流程	https://www.yuque.com/pengzhiqiang999/xiaokenai/par8kqt10qptyb09
+影刀RPA分享第027期|  我需要登录但是需要别人扫码怎么办？我不知道他扫码的时间~	https://www.yuque.com/pengzhiqiang999/xiaokenai/din5a5byytz4appm
+影刀RPA分享第027期|   批量数据抓取元素失效了怎么办	https://www.yuque.com/pengzhiqiang999/xiaokenai/ifenz0sqnxmozlgn
+影刀RPA分享第025期|  如何做一个微信机器人 接收表单去运行rpa任务	https://www.yuque.com/pengzhiqiang999/xiaokenai/tqp1dsv5wqpvgnwz
+影刀RPA分享第024期|  获取元素信息-文本内容（win）获取不到怎么办？	https://www.yuque.com/pengzhiqiang999/xiaokenai/dtf4gtqfcb6619bi
+影刀RPA分享第023期|  元素不行捕获全屏，如何选择指定日期元素？	https://www.yuque.com/pengzhiqiang999/xiaokenai/lps2gv5vsr4zwzrz
+影刀RPA分享第022期|  元素编辑大挑战，赚钱了兄弟们！第一个做出来的私聊我奖励幸运红包一个哦~~~	https://www.yuque.com/pengzhiqiang999/xiaokenai/qg194z3nra2zf00i
+影刀RPA分享第021期|  手机自动化为啥会无故运行效率变低？	https://www.yuque.com/pengzhiqiang999/xiaokenai/gcsntc193bt71iti
+影刀RPA分享第020期|  字体出现方框乱码怎么解决	https://www.yuque.com/pengzhiqiang999/xiaokenai/fhcz9qgygl8l9cuo
+影刀RPA分享第019期|  如何批量更新影刀指令	https://www.yuque.com/pengzhiqiang999/xiaokenai/gc7cv65i82dknbbu
+影刀RPA分享第018期|  如何白嫖免费大模型接口	https://www.yuque.com/pengzhiqiang999/xiaokenai/lko88336eulg6w84
+影刀RPA分享第017期|  用魔法指令实现影刀商城中emoji相融@刀刀游戏	https://www.yuque.com/pengzhiqiang999/xiaokenai/smly34vfan4hsfc1
+影刀RPA分享第016期|  如何轻松拿捏pdf文件，轻松修改pdf里面内容	https://www.yuque.com/pengzhiqiang999/xiaokenai/ked2xy6asg2mfi59
+影刀RPA分享第015期|  http下载指令不带后缀名怎么办？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ss3maf4uhgrgi87p
+影刀RPA分享第014期|  怎么用影刀删除一列数据中值为2的所有行数据？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ruzbtmkitt0ye4xc
+影刀RPA分享第013期|  键盘指令网银驱动输入如何提高速度，并且保障输入不会错误	https://www.yuque.com/pengzhiqiang999/xiaokenai/onh0uglgn7pg3e56
+影刀RPA分享第012期| 网页截图的图像，如何放入excel单元格当中？	https://www.yuque.com/pengzhiqiang999/xiaokenai/lcgcgpwawrfsftgv
+影刀RPA分享第012期| 如何处理奇怪点选验证码，就让人工牛马解决吧	https://www.yuque.com/pengzhiqiang999/xiaokenai/gzgge6dr8r33okk7
+影刀RPA分享第011期| 如何实现勾选word中的一个复选框 有奖悬赏	https://www.yuque.com/pengzhiqiang999/xiaokenai/nilyknk08qe147yi
+影刀RPA分享第010期|  按照时间排序截图的图片 如何删除类似图片	https://www.yuque.com/pengzhiqiang999/xiaokenai/nxz6ixf5e3q5vr0g
+影刀RPA分享第009期|  SQL Server插入emoji总乱码？3步轻松搞定，附避坑指南！	https://www.yuque.com/pengzhiqiang999/xiaokenai/tptnbhl74p2peaci
+影刀RPA分享第008期| excel有几百行，一行一行写太慢了有办法优化吗？	https://www.yuque.com/pengzhiqiang999/xiaokenai/xqy21st8k3raablf
+影刀RPA分享第007期| 影刀可以设置一定时间就停止运行吗，比如运行30分钟就停止，我不想没授权的人一直运行程序~	https://www.yuque.com/pengzhiqiang999/xiaokenai/seirao85yv60g10l
+影刀RPA分享第006期| 如何快速收集异常报错的日志，高级任务的巧妙用法	https://www.yuque.com/pengzhiqiang999/xiaokenai/qedrvns0gh8xu42s
+影刀RPA分享第005期| 网页中表格横向截图怎么样解决	https://www.yuque.com/pengzhiqiang999/xiaokenai/ege19sirwrzpkuir
+影刀RPA分享第004期| 网页抓取数据案例	https://www.yuque.com/pengzhiqiang999/xiaokenai/mkirahp2vs2w48cy
+影刀RPA分享第003期| 并发网页案例	https://www.yuque.com/pengzhiqiang999/xiaokenai/vadiwwepcxbd4w84
+影刀RPA分享第002期| 网页抓取数据案例 奖金4.89	https://www.yuque.com/pengzhiqiang999/xiaokenai/ec9a6fk86lagzbnc
+影刀RPA分享第001期| 表格筛选替换案例 今日奖金6.9	https://www.yuque.com/pengzhiqiang999/xiaokenai/zb02thrcc6wyt9ge
+影刀RPA实操题目	https://www.yuque.com/pengzhiqiang999/xiaokenai/qhm6wyqnckvhgngl
+影刀RPA实操题目001|excel循环处理实战题目	https://www.yuque.com/pengzhiqiang999/xiaokenai/yzcdbt7sgs95slti
+比特浏览器指令集 已经封装	https://www.yuque.com/pengzhiqiang999/xiaokenai/aoil8202xhos5blg
+代理和检测	https://www.yuque.com/pengzhiqiang999/xiaokenai/yventua577hqnidf
+代理检测接口	https://www.yuque.com/pengzhiqiang999/xiaokenai/whs0rd9d16or08k7
+RPA和工具	https://www.yuque.com/pengzhiqiang999/xiaokenai/kkg0pgu7ywy0mgxe
+停止RPA任务	https://www.yuque.com/pengzhiqiang999/xiaokenai/dds2s101hmvbdi3e
+执行RPA任务	https://www.yuque.com/pengzhiqiang999/xiaokenai/edv8g9b3vny1hal6
+仿真输入	https://www.yuque.com/pengzhiqiang999/xiaokenai/viiozwimamuip49g
+进程和端口	https://www.yuque.com/pengzhiqiang999/xiaokenai/qcxrpsto8eexfmxu
+获取所有已打开窗口的调试端口	https://www.yuque.com/pengzhiqiang999/xiaokenai/icua9zpe7p9kyi45
+获取已打开窗口的进程	https://www.yuque.com/pengzhiqiang999/xiaokenai/oh1u65v0g285q65g
+获取所有活着的已打开的窗口的进程ID	https://www.yuque.com/pengzhiqiang999/xiaokenai/rh2ztgv89tv14p1i
+获取活着的给定窗口的进程ID	https://www.yuque.com/pengzhiqiang999/xiaokenai/eku4btooahessx0l
+缓存和指纹	https://www.yuque.com/pengzhiqiang999/xiaokenai/zowno51yf44m80ng
+随机指纹值	https://www.yuque.com/pengzhiqiang999/xiaokenai/oha7w5eav02bv13z
+保留扩展数据	https://www.yuque.com/pengzhiqiang999/xiaokenai/lgemn1ag2n8mgw04
+清理窗口缓存	https://www.yuque.com/pengzhiqiang999/xiaokenai/tsgqymf4sz5ksaza
+Cookie管理	https://www.yuque.com/pengzhiqiang999/xiaokenai/dlf31x2fssx6cowu
+对已打开窗口设置实时 cookie	https://www.yuque.com/pengzhiqiang999/xiaokenai/kyu0sfddgcayh7dm
+获取已打开窗口的实时cookies	https://www.yuque.com/pengzhiqiang999/xiaokenai/aidqvzztoghy45h4
+格式化给定cookie	https://www.yuque.com/pengzhiqiang999/xiaokenai/hu5u92wwgqvt2pha
+清空cookie	https://www.yuque.com/pengzhiqiang999/xiaokenai/rmsgadketfgofupp
+窗口排列	https://www.yuque.com/pengzhiqiang999/xiaokenai/fw1dqhch4rp7q2to
+获取所有显示器列表	https://www.yuque.com/pengzhiqiang999/xiaokenai/brmfcbfadp4nk94v
+排列窗口以及调整窗口尺寸	https://www.yuque.com/pengzhiqiang999/xiaokenai/yw6u19p75vaubxr7
+一键自适应排列窗口	https://www.yuque.com/pengzhiqiang999/xiaokenai/zsg9aflwusb5ydyi
+批量操作	https://www.yuque.com/pengzhiqiang999/xiaokenai/xi49a3pkl44x7rlb
+批量修改窗口备注	https://www.yuque.com/pengzhiqiang999/xiaokenai/ev1vb4u40zfnpxdt
+批量修改窗口代理信息	https://www.yuque.com/pengzhiqiang999/xiaokenai/ruqv7ur42e4didl7
+修改窗口与指纹指定字段值	https://www.yuque.com/pengzhiqiang999/xiaokenai/vp4h3h2lu0ykki73
+批量删除窗口	https://www.yuque.com/pengzhiqiang999/xiaokenai/lg4nby08z4ri0mb6
+批量修改浏览器窗口分组	https://www.yuque.com/pengzhiqiang999/xiaokenai/ytkf6au1bk0wy455
+窗口管理	https://www.yuque.com/pengzhiqiang999/xiaokenai/fk2oinrqkzc8h7av
+重置浏览器关闭状态	https://www.yuque.com/pengzhiqiang999/xiaokenai/eg4invymi13azx0y
+打开浏览器窗口	https://www.yuque.com/pengzhiqiang999/xiaokenai/am5g0xx2y2hu74ni
+健康检查	https://www.yuque.com/pengzhiqiang999/xiaokenai/kg3agh003dmkenuq
+分页获取浏览器窗口列表	https://www.yuque.com/pengzhiqiang999/xiaokenai/hvcz8gaelvfhrelr
+获取浏览器窗口详情	https://www.yuque.com/pengzhiqiang999/xiaokenai/dqc6r4xqvksunnz4
+删除浏览器窗口	https://www.yuque.com/pengzhiqiang999/xiaokenai/qdrsir3riyqgq6hm
+创建浏览器窗口	https://www.yuque.com/pengzhiqiang999/xiaokenai/qvhgz1kek5ntiub1
+通过序号批量关闭窗口	https://www.yuque.com/pengzhiqiang999/xiaokenai/bf9gcqat07fygwar
+关闭指定浏览器窗口	https://www.yuque.com/pengzhiqiang999/xiaokenai/woy4e8lpc1c2ngbk
+关闭所有窗口	https://www.yuque.com/pengzhiqiang999/xiaokenai/tw2x76alh2bxtzvm
+培训文档 实战课程	https://www.yuque.com/pengzhiqiang999/xiaokenai/xu1fwpuq5nurspn5
+集中化服务探索	https://www.yuque.com/pengzhiqiang999/xiaokenai/beohcg5931ydgtb2
+如何学好影刀RPA？一套真正有用的学习路径	https://www.yuque.com/pengzhiqiang999/xiaokenai/tw0vy8uwckk667bu
+想转行？致RPA开发者的一份信！	https://www.yuque.com/pengzhiqiang999/xiaokenai/na1tk3gyobmd4qk0
+影刀RPA 遇到自己搞不定的项目怎么办？？？	https://www.yuque.com/pengzhiqiang999/xiaokenai/elk8xwv2wkh9zgmv
+影刀RPA|提问题的正确方式	https://www.yuque.com/pengzhiqiang999/xiaokenai/idvgggq0fphf0ckc
+影刀RPA遇到问题找不到答案？这套排查方法帮你少走90%弯路	https://www.yuque.com/pengzhiqiang999/xiaokenai/tf0zwccp897o0b2r
+关于实施程序维护问题的思考	https://www.yuque.com/pengzhiqiang999/xiaokenai/wwf28v466d1zowev
+影刀RPA | 维护别人程序最痛苦的地方是？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ozgg3d2v4cuz7bpz
+今日思考 | 为啥有的销售很赚钱	https://www.yuque.com/pengzhiqiang999/xiaokenai/htq31uigpqiwszev
+【集中化服务】案例课程表	https://www.yuque.com/pengzhiqiang999/xiaokenai/ksca2r8rpslnrs5b
+【集中化服务】线下集中化服务指南	https://www.yuque.com/pengzhiqiang999/xiaokenai/eutaknwqa2n4yqox
+RPA程序烂尾！如何救火？	https://www.yuque.com/pengzhiqiang999/xiaokenai/sgbd1gz6vt2z1qb6
+win软件练习题目	https://www.yuque.com/pengzhiqiang999/xiaokenai/tt8feu
+数据清洗变形题目	https://www.yuque.com/pengzhiqiang999/xiaokenai/eosepp
+逻辑题	https://www.yuque.com/pengzhiqiang999/xiaokenai/bw9g0b
+影刀RPA|数据表格高频问题	https://www.yuque.com/pengzhiqiang999/xiaokenai/qhseux9t0w68kpzv
+平台场景题目	https://www.yuque.com/pengzhiqiang999/xiaokenai/eqn5ag
+http请求 题目	https://www.yuque.com/pengzhiqiang999/xiaokenai/eqrquq0o31zklsb1
+上海RPA共创研习社 | 周末公益工作坊	https://www.yuque.com/pengzhiqiang999/xiaokenai/rxbxmv4k71ekvg1f
+耐家军实战课程	https://www.yuque.com/pengzhiqiang999/xiaokenai/idzvknrncb20q93o
+通用面试题	https://www.yuque.com/pengzhiqiang999/xiaokenai/ttu9sceoxe0tddn0
+python面试题目	https://www.yuque.com/pengzhiqiang999/xiaokenai/uurlftnwtl82ha5r
+培训课	https://www.yuque.com/pengzhiqiang999/xiaokenai/zd2cgq1d32pwvqfx
+应用分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/wwlzg5gwckzr9fq2
+数据抓取	https://www.yuque.com/pengzhiqiang999/xiaokenai/kkpt7bd2gkakq1k2
+扩展学习	https://www.yuque.com/pengzhiqiang999/xiaokenai/gi6tvw
+xml解析实战	https://www.yuque.com/pengzhiqiang999/xiaokenai/nuyfxq27480fo6l1
+影刀RPA|获取小红书进群申请信息，基于xml文本解析实现	https://www.yuque.com/pengzhiqiang999/xiaokenai/mkftzx1ycss6hygf
+JavaScript扩展	https://www.yuque.com/pengzhiqiang999/xiaokenai/egktpa
+EXCEL自学教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/wfdmsq
+推荐的 book	https://www.yuque.com/pengzhiqiang999/xiaokenai/qv9ya3
+如何学习正则表达式？有什么书籍和练习网站推荐吗？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ii0m5n
+正则收集书籍	https://www.yuque.com/pengzhiqiang999/xiaokenai/fygxwm
+题目 and 答案	https://www.yuque.com/pengzhiqiang999/xiaokenai/zscq00
+网页操作	https://www.yuque.com/pengzhiqiang999/xiaokenai/mekgx7779tnlti1e
+第二章-匹配单个字符	https://www.yuque.com/pengzhiqiang999/xiaokenai/qg7lwx
+第三章-匹配一组字符 取反1\	https://www.yuque.com/pengzhiqiang999/xiaokenai/hg8zg9
+第四章-使用元字符	https://www.yuque.com/pengzhiqiang999/xiaokenai/qi6pnq
+第五章-重复匹配 贪婪非贪婪	https://www.yuque.com/pengzhiqiang999/xiaokenai/lq7mqd
+第六章-位置匹配	https://www.yuque.com/pengzhiqiang999/xiaokenai/qseqh2
+第7章正则表达式子表达式	https://www.yuque.com/pengzhiqiang999/xiaokenai/to9xrr
+第8章 反向引用 回溯引用	https://www.yuque.com/pengzhiqiang999/xiaokenai/rkuv7r
+第9章 前后查找 环视	https://www.yuque.com/pengzhiqiang999/xiaokenai/xtdpv4
+第10章嵌入条件	https://www.yuque.com/pengzhiqiang999/xiaokenai/df7sgi
+影刀RPA| xpath怎么学？保姆级教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/qu92bv
+新课程思维导图	https://www.yuque.com/pengzhiqiang999/xiaokenai/loseiv51gwhsg6eq
+影刀RPA|python—ntpath问题 No module 'ntpath' has no attribute 'sep'. 解决	https://www.yuque.com/pengzhiqiang999/xiaokenai/whoeei5dvhp681fq
+扩展 Crontab表达式	https://www.yuque.com/pengzhiqiang999/xiaokenai/gnf37l
+探索多元业务，追寻平凡梦想 —— 欢迎多多合作	https://www.yuque.com/pengzhiqiang999/xiaokenai/fb0hdk0sutcw1ef8
+致某些人的一封信，你可以不付费，但是不行不能没有礼貌！	https://www.yuque.com/pengzhiqiang999/xiaokenai/orveax0idogni4yq
+外部实施资源池	https://www.yuque.com/pengzhiqiang999/xiaokenai/bnfqc22iu42xuhpb
+影刀RPA资源对接|云服务器、实体服务器、实体电脑、直供电手机、云手机、短信转发器	https://www.yuque.com/pengzhiqiang999/xiaokenai/pdz3mxrf2igef218
+开发团队怎么选？兼职工 vs 官方队 vs 公司队，一篇说透！	https://www.yuque.com/pengzhiqiang999/xiaokenai/ly6omsgnfqg205g6
+影刀赚钱群机制	https://www.yuque.com/pengzhiqiang999/xiaokenai/sssthhhcrrvfk9k0
+需求验收模板参考	https://www.yuque.com/pengzhiqiang999/xiaokenai/ml1er1sa4sb998sg
+业务合伙“股份制”规则（含股份回收说明）（20% 分红版）	https://www.yuque.com/pengzhiqiang999/xiaokenai/kh5cyqxb0ehyv1gn
+兼职接活总吃亏？这篇「需求匹配指南」帮你少扯皮、多拿钱	https://www.yuque.com/pengzhiqiang999/xiaokenai/cgkkyx71yzlizwpi
+接单交定金及项目合作规则	https://www.yuque.com/pengzhiqiang999/xiaokenai/cq9vxwtv0umvg2gm
+乙方实施服务致胜指南：不止于交付，更在于共赢	https://www.yuque.com/pengzhiqiang999/xiaokenai/cq1qhxwm8th0znbo
+群会议流程	https://www.yuque.com/pengzhiqiang999/xiaokenai/xr7ubepdx4o5lhai
+我很庆幸，我做了一个影刀赚钱圈子~	https://www.yuque.com/pengzhiqiang999/xiaokenai/tgcd7cq9ixqcvxgg
+官方内购合集 | 韩国潮流品牌（NERDY 、vivicycle、BRAV等）骨折、 百思图 、水星家纺、罗莱家纺、丽婴房、依恋集团 马克华菲 欧莱雅 等等	https://www.yuque.com/pengzhiqiang999/xiaokenai/gcfwusgxs0l924p7
+影刀RPA包年服务案例（远程 / 线下通用）	https://www.yuque.com/pengzhiqiang999/xiaokenai/yc79h6yqas2gd0dm
+powerbi兼职接单平台怎么找？免费吗？承接各类技术项目，诚邀技术人才加入	https://www.yuque.com/pengzhiqiang999/xiaokenai/eom4837ngs8m0n2f
+做好服务，其他的交给天意，遇到白嫖怪怎么办？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ypvqmsiu8l4xmn9t
+影刀RPA开发者召集令，等你来战！搞钱走起！	https://www.yuque.com/pengzhiqiang999/xiaokenai/hie35w7kikx5m7i3
+影刀学院课程地址	https://www.yuque.com/pengzhiqiang999/xiaokenai/wqi248kdtp3g0pyg
+影刀RPA能做什么？不能做什么？一篇说清楚	https://www.yuque.com/pengzhiqiang999/xiaokenai/tx2py9
+让AI写代码再也不用怕英文！1个万能提示词，直接生成纯中文代码	https://www.yuque.com/pengzhiqiang999/xiaokenai/tse9g1l8tqg7ngle
+影刀RPA部署在杭州内网怎么让上海同事直接访问？Cisco AnyConnect太贵？这几个免费方案更省心！	https://www.yuque.com/pengzhiqiang999/xiaokenai/gdogx0pl7rgu39tf
+如何无脑部署一个网页，影刀rpa业务场景地图	https://www.yuque.com/pengzhiqiang999/xiaokenai/ggxpgl5g2myw9a5s
+图片处理	https://www.yuque.com/pengzhiqiang999/xiaokenai/vqdka0g58mfwrn9d
+生育参谋抓客服和客户聊天记录质检	https://www.yuque.com/pengzhiqiang999/xiaokenai/ix2sn41f8xmvfaka
+80%品牌方忽略的GEO盲区，如何让AI生成内容引用你的产品，以及如何监控效果？（附影刀RPA自动化解决方案）	https://www.yuque.com/pengzhiqiang999/xiaokenai/xhx3kobx7eby0dwa
+影刀RPAs实现钉钉消息监听 短信、APP验证码推送	https://www.yuque.com/pengzhiqiang999/xiaokenai/dep9idcngmah5v9k
+影刀RPA实现微商相册转发到群接龙 快团团   微店小红书等平台	https://www.yuque.com/pengzhiqiang999/xiaokenai/ygb3q5izt5qgbofs
+《HR招聘效率低？这款AI智能简历分析工具，让你10秒锁定优质候选人！》	https://www.yuque.com/pengzhiqiang999/xiaokenai/ggbyhh35i4lyy6rk
+RPA+AP：开启亚马逊 Listing 批量生成新时代	https://www.yuque.com/pengzhiqiang999/xiaokenai/hc30el6c7pgluux5
+影刀RPA|用即创批量生成数字人，分分钟搞定	https://www.yuque.com/pengzhiqiang999/xiaokenai/wh1yvhryfg519vho
+影刀RPA闲鱼商品采集系统，输入关键词，即可采集50页产品内容，可分析选品和爆款	https://www.yuque.com/pengzhiqiang999/xiaokenai/ycyy9luupv4io6a9
+软件分享🔥告别重复劳动！这款工具让小红书图片效率翻倍，宝妈博主都在用💥	https://www.yuque.com/pengzhiqiang999/xiaokenai/mgmz0lv449ocenwn
+影刀RPA+AI 实现店小蜜生成商品标题和图片加上架	https://www.yuque.com/pengzhiqiang999/xiaokenai/ocxk37ryo1lxwyww
+影刀RPA实现批量生成箱唛二维码需求源码分享	https://www.yuque.com/pengzhiqiang999/xiaokenai/ralzr2nnpitt8b9e
+影刀RPA实现抓取学信网微信小程序返回的文本信息	https://www.yuque.com/pengzhiqiang999/xiaokenai/uftc1yz3u2uwupon
+告别征信审核“人海战”：AI+影刀RPA的批量化分析实践	https://www.yuque.com/pengzhiqiang999/xiaokenai/mrh4v19ilkne1du1
+影刀RPA实现中国执行信息公开网数据获取	https://www.yuque.com/pengzhiqiang999/xiaokenai/qlbk1gl8l2zsdgvd
+影刀RPA实现获取生意参谋所有品类数据字段	https://www.yuque.com/pengzhiqiang999/xiaokenai/ckbpmgvbun8bnni0
+影刀RPA实现集焕社手机app数据获取	https://www.yuque.com/pengzhiqiang999/xiaokenai/fd2oil30lngekue6
+影刀RPA实现抖音、公众号、小红书、蚁小二数据获取	https://www.yuque.com/pengzhiqiang999/xiaokenai/niolplpupb7eocfz
+影刀RPA实现天猫生意参谋类目抓取需求	https://www.yuque.com/pengzhiqiang999/xiaokenai/gnncab6g6u1kb5lt
+影刀RPA 小红书全店动销品采集	https://www.yuque.com/pengzhiqiang999/xiaokenai/wxg0n2rzlazq6bkw
+影刀RPA实现阿里京东拍卖抓取	https://www.yuque.com/pengzhiqiang999/xiaokenai/bkcqq0kaqn0daagw
+影刀RPA实现七鲜小程序数据抓取	https://www.yuque.com/pengzhiqiang999/xiaokenai/stc9vgaigp8pzy19
+影刀RPA实现猫眼大众点评 电影院数据获取	https://www.yuque.com/pengzhiqiang999/xiaokenai/yzg9o04oq8ohtnm4
+影刀RPA实现日报抽检 实现公司降本增效	https://www.yuque.com/pengzhiqiang999/xiaokenai/mqe1yeik6ai5gtts
+影刀RPA实现飞书消息抽检 让客服摸鱼无所遁形	https://www.yuque.com/pengzhiqiang999/xiaokenai/vvkxzzysq00v959r
+微信&微信群关键词自动回复	https://www.yuque.com/pengzhiqiang999/xiaokenai/rcvzu466n4vwas5h
+影刀RPA实现一个刷网课机器人，学习强国等	https://www.yuque.com/pengzhiqiang999/xiaokenai/pzlbglt2vgwdt7sp
+影刀RPA实现自动化淘宝拼多多国补发票批量上传	https://www.yuque.com/pengzhiqiang999/xiaokenai/xz870m9lfslzotkr
+影刀RPA实现批量解绑账号加修改密码	https://www.yuque.com/pengzhiqiang999/xiaokenai/sdgd9z8fytuy44g6
+影刀RPA实现绿泡泡朋友圈点赞评论对接豆包通义千问大模型场景分享出售	https://www.yuque.com/pengzhiqiang999/xiaokenai/gygw11rutmrg4yva
+影刀RPA实现抖音选品找到最优价格链接	https://www.yuque.com/pengzhiqiang999/xiaokenai/xgirn67caasxgdu7
+影刀PRA|Power BI企业运营分析大屏实现教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/hm39utnk25pvh9uq
+影刀RPA实现获取钉钉邮箱号和钉钉号用于运营	https://www.yuque.com/pengzhiqiang999/xiaokenai/wadoik2e2d35y066
+RPA到底是什么？和爬虫、按键精灵究竟有啥区别？	https://www.yuque.com/pengzhiqiang999/xiaokenai/xxh5thxw4b09ocup
+影刀RPA的批量数据抓取功能的小技巧，你不会不知道吧~	https://www.yuque.com/pengzhiqiang999/xiaokenai/wqeegz35wncypsc4
+影刀RPA实现一分钟搞定提取抖音视频文案，不要钱，不要下载视频！	https://www.yuque.com/pengzhiqiang999/xiaokenai/zs1d13bb840fzne4
+影刀RPA实现微信消息群发	https://www.yuque.com/pengzhiqiang999/xiaokenai/thiyf30izlhrvprz
+影刀RPA实现拼多多退款订单聊天记录AI质检场景	https://www.yuque.com/pengzhiqiang999/xiaokenai/gn4hb12xvomq0tln
+影刀RPA实现绕过Token炸弹，一分钟搞定！	https://www.yuque.com/pengzhiqiang999/xiaokenai/hdwnsfxiu5bd0sr1
+影刀RPA|作为业务如何判断一个场景适合自动化	https://www.yuque.com/pengzhiqiang999/xiaokenai/nlgv4l9g1gln98xl
+影刀RPA实现公众号文章批量删除教程	https://www.yuque.com/pengzhiqiang999/xiaokenai/tt882vcelq9zxtan
+影刀RPA实现批量导出任何微信读书书籍内容，实现读书自由	https://www.yuque.com/pengzhiqiang999/xiaokenai/nkkqgdbm2yzwebep
+影刀RPA实现批量导出飞书文档？无需手工复制粘贴!	https://www.yuque.com/pengzhiqiang999/xiaokenai/tyofb5zbhir3zgug
+影刀AI POWER实现一键生成微信公众号文章排版工作流（DeepSeek、通义千问）RPA一键发布	https://www.yuque.com/pengzhiqiang999/xiaokenai/citw85lpofi7kn6w
+rpa面题库试	https://www.yuque.com/pengzhiqiang999/xiaokenai/my0q5k9dtuiz506l
+高频问题100问？持续更新~	https://www.yuque.com/pengzhiqiang999/xiaokenai/cyx6h5p427pe92y0
+客户使用场景XMind	https://www.yuque.com/pengzhiqiang999/xiaokenai/uhveu3k7ckq78o5f
+BOSS直聘简历获取自动化 RPA+AP 落地方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/lb2gko9gpal8aies
+影刀AIPOWER| 两张图片找不同	https://www.yuque.com/pengzhiqiang999/xiaokenai/otw6t7q8zyi3nrlz
+影刀AIPOWER|AI表格+AI工作流：3分钟自动仿写小红书100+内容	https://www.yuque.com/pengzhiqiang999/xiaokenai/ph2qtqun09qlgsvo
+影刀RPA|客服（销售）企微群人员变更 扩展微信离职继承功能	https://www.yuque.com/pengzhiqiang999/xiaokenai/nskiqxwtqe3rg159
+影刀RPA|基于AI分类结果的文件整理自动化_	https://www.yuque.com/pengzhiqiang999/xiaokenai/gwa89hnvg9tz52qb
+MCN	https://www.yuque.com/pengzhiqiang999/xiaokenai/yhl6og44fmizkzb2
+图书- 回告图书场景	https://www.yuque.com/pengzhiqiang999/xiaokenai/nfxh38mggc0zgcs5
+影刀RPA| 如果利用影刀助力出版社运营？合理扒数据，助力分析！	https://www.yuque.com/pengzhiqiang999/xiaokenai/eiy079gro77p36rn
+影刀RPA实现采集淘宝sku详情	https://www.yuque.com/pengzhiqiang999/xiaokenai/qclah3iq2esvge4r
+影刀RPA|实现高德地图数据抓取！	https://www.yuque.com/pengzhiqiang999/xiaokenai/lemhsefsauleom9i
+影刀RPA实现群控手机“解决方案”	https://www.yuque.com/pengzhiqiang999/xiaokenai/aen09oyv3g3lev69
+业务场景&解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/vk82hcc4866n0rzx
+影刀RPA|高频业务场景商超竞品价格监控	https://www.yuque.com/pengzhiqiang999/xiaokenai/sp73pvtdmwropdyp
+影刀RPA实现拼多多数据抓取“助力运营分析”	https://www.yuque.com/pengzhiqiang999/xiaokenai/nde11nt8pdwcqb2g
+国内电商工作岗位	https://www.yuque.com/pengzhiqiang999/xiaokenai/lnfz8n6rd6thggm1
+国内客服 解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/kkdzpcsovbvl3u0h
+达人邀约	https://www.yuque.com/pengzhiqiang999/xiaokenai/pzfqc8na0krbiteq
+公众号抽奖怎么实现的？	https://www.yuque.com/pengzhiqiang999/xiaokenai/ap7xin5ll5h9xg6h
+运营玩法汇总	https://www.yuque.com/pengzhiqiang999/xiaokenai/fy49414v3vysl236
+如何搭建线上运营 全媒体	https://www.yuque.com/pengzhiqiang999/xiaokenai/qzod22m0tyk0hccg
+国内运营解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/qcg5qrtc1s51gmlw
+影刀RPA助力私域运营 “企业微信欢迎语”	https://www.yuque.com/pengzhiqiang999/xiaokenai/yv5uine1bgivchbo
+影刀RPA助力私域运营 “企业微信对外展示”	https://www.yuque.com/pengzhiqiang999/xiaokenai/smgbwaebdtgeewma
+微信私域 解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/tv11i9ny1le6zyxw
+财务 解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/oz2v3cupwxvxb4id
+boss打招呼 ap+rpa	https://www.yuque.com/pengzhiqiang999/xiaokenai/ggfc0zq7he7cud5g
+影刀RPA | 简单2步！批量生成影刀2024版初级课程的英文字幕	https://www.yuque.com/pengzhiqiang999/xiaokenai/imga0no66awbv2g4
+影刀AIPOWER|实现自动化知乎问答，30天直升v5	https://www.yuque.com/pengzhiqiang999/xiaokenai/iozyulhievaugv2y
+影刀RPA实现批量制作邀请函 批量替换word案例	https://www.yuque.com/pengzhiqiang999/xiaokenai/iuntg53gb3pc8car
+kimi ai自动化写文章	https://www.yuque.com/pengzhiqiang999/xiaokenai/oekhgl4x2d83rwhy
+AP+RPA-连锁美业（医美/生美）线下面诊报告实时生成	https://www.yuque.com/pengzhiqiang999/xiaokenai/eir2zc7mxqhl587q
+菜品变更	https://www.yuque.com/pengzhiqiang999/xiaokenai/gsxql3o915mm8tlo
+亚马逊中差评价分类(AP+RPA)	https://www.yuque.com/pengzhiqiang999/xiaokenai/kxv8qm54xtm82hsf
+运维服务器监控	https://www.yuque.com/pengzhiqiang999/xiaokenai/dv6rr7vux0b6prk5
+旺店通审单	https://www.yuque.com/pengzhiqiang999/xiaokenai/pd7s81hkdopsppt0
+医药客户	https://www.yuque.com/pengzhiqiang999/xiaokenai/fe51doe94q5gz1gy
+影刀RPA|国家药监局数据抓取 利用ai去分析	https://www.yuque.com/pengzhiqiang999/xiaokenai/fif0bzxiadufg758
+影刀RPA实现钉钉消息监听 短信、APP验证码推送	https://www.yuque.com/pengzhiqiang999/xiaokenai/xub2cfyddyo4maad
+影刀RPA实现小红书客服工作台 客户端发消息 刚需场景	https://www.yuque.com/pengzhiqiang999/xiaokenai/op7tpraspv8ueyzi
+影刀RPA实现全自动微信支付宝转账机器人	https://www.yuque.com/pengzhiqiang999/xiaokenai/vmgbo5fgiz0zzs5s
+影刀RPA10行代码实现抖音直播小黄车自动弹出	https://www.yuque.com/pengzhiqiang999/xiaokenai/ha3roodfzvhyzir8
+数据	https://www.yuque.com/pengzhiqiang999/xiaokenai/dsvnkamzt44rqibr
+自媒体	https://www.yuque.com/pengzhiqiang999/xiaokenai/vm84hvsk5deg9wd7
+小红书引流经验	https://www.yuque.com/pengzhiqiang999/xiaokenai/atylgoungdmk28rt
+影刀RPA|微信公众号爆文数据抓取	https://www.yuque.com/pengzhiqiang999/xiaokenai/bnlq08wi0l9unkax
+全自动化养号 自动发动态 自媒体专用	https://www.yuque.com/pengzhiqiang999/xiaokenai/ifh6hyaffug04tng
+爆文产生的秘诀 自媒体必备 价值1888的教学	https://www.yuque.com/pengzhiqiang999/xiaokenai/qp5ry5h1ohiltwu0
+无货源	https://www.yuque.com/pengzhiqiang999/xiaokenai/sqpqtgo6wh8a9dls
+【业务场景】抖音无货源 多多选品	https://www.yuque.com/pengzhiqiang999/xiaokenai/skmu5fm9ht91t3sq
+销售部门	https://www.yuque.com/pengzhiqiang999/xiaokenai/zh6gnyd6zsi280qg
+影刀RPA|惠懂你app批量获取客户资源，销售人员必备	https://www.yuque.com/pengzhiqiang999/xiaokenai/gsasuenr3vod0l9q
+审记部门	https://www.yuque.com/pengzhiqiang999/xiaokenai/ezpd9wpqw2opvl4m
+电力公司	https://www.yuque.com/pengzhiqiang999/xiaokenai/edyp56i3h8rqd7pg
+chatGPT	https://www.yuque.com/pengzhiqiang999/xiaokenai/dz4krs1bfd2qgs1l
+go	https://www.yuque.com/pengzhiqiang999/xiaokenai/cygk6bowulmpn9bu
+证劵公司人员	https://www.yuque.com/pengzhiqiang999/xiaokenai/sit2ggpps1srkpcv
+【业务场景】用户地址修正  大件物流相关	https://www.yuque.com/pengzhiqiang999/xiaokenai/van5c6vxgd8r3wq3
+【业务场景】无人值守后台打印标签	https://www.yuque.com/pengzhiqiang999/xiaokenai/ex1zb903iq4103zs
+美工	https://www.yuque.com/pengzhiqiang999/xiaokenai/qfg78lg2iln4klqt
+图片翻译	https://www.yuque.com/pengzhiqiang999/xiaokenai/zxx8fhz0c0tcg9dl
+【业务场景】阿里旺铺图片空间批量上传图片，自动命名	https://www.yuque.com/pengzhiqiang999/xiaokenai/aco57m8yu56n9hdl
+影刀RPA|如何实现免费快速抠图，节省美工时间？	https://www.yuque.com/pengzhiqiang999/xiaokenai/bg74texvuin4nlwg
+手机自动化 场景	https://www.yuque.com/pengzhiqiang999/xiaokenai/vdwkmrd7zbg2szpl
+竞店商品价格监控方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/dqoqg2150tfrm60v
+多平台手机自动巡店	https://www.yuque.com/pengzhiqiang999/xiaokenai/suotibgwnv4qsp8v
+美团竞店SKU抓取，价格监控解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/lbu9n99k0vp24wvd
+美团风险	https://www.yuque.com/pengzhiqiang999/xiaokenai/fgp2376pxg1d9du8
+【实战 地址解析】	https://www.yuque.com/pengzhiqiang999/xiaokenai/xnlorw7uk7ykf3qs
+跨境电商	https://www.yuque.com/pengzhiqiang999/xiaokenai/bbdiznrmggr23yxk
+跨境场景	https://www.yuque.com/pengzhiqiang999/xiaokenai/di4prtcv716hogya
+直播	https://www.yuque.com/pengzhiqiang999/xiaokenai/hwnr6gwgwpvz55s1
+无人值守直播带货	https://www.yuque.com/pengzhiqiang999/xiaokenai/qvi8ny1ylb44tozn
+抖音小黄车自动上架	https://www.yuque.com/pengzhiqiang999/xiaokenai/rasafdrrmgm41g3n
+数据部场景	https://www.yuque.com/pengzhiqiang999/xiaokenai/nnua8ein8ctvk3gi
+财务场景	https://www.yuque.com/pengzhiqiang999/xiaokenai/gbm9b63g3kgmgbp6
+钉钉改造方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/fz41880z0gtiuknk
+【业务场景】pdf重命名 助力报销等	https://www.yuque.com/pengzhiqiang999/xiaokenai/adhh3osm8vksovsv
+财务解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/amfyuu320in8pmhs
+金税盘开票与诺诺回传	https://www.yuque.com/pengzhiqiang999/xiaokenai/yie6r00o5q0lg5kh
+旺店通支付宝流水下载	https://www.yuque.com/pengzhiqiang999/xiaokenai/az0rgw4iomznm5ea
+SAP数据对冲	https://www.yuque.com/pengzhiqiang999/xiaokenai/yh4pensrrqulv3cn
+【业务场景】用户批量邮件催款	https://www.yuque.com/pengzhiqiang999/xiaokenai/hnc9uuvuqz1k7b0h
+海外场景	https://www.yuque.com/pengzhiqiang999/xiaokenai/em11qky5q08xraho
+客服场景	https://www.yuque.com/pengzhiqiang999/xiaokenai/uiu6qzo30tbyrqta
+法务部--化妆品合规备案	https://www.yuque.com/pengzhiqiang999/xiaokenai/mfgtefkcnh059rqy
+【业务场景】RPA+智能问答实现微信端智能客服	https://www.yuque.com/pengzhiqiang999/xiaokenai/oygscgfbcy69f6ms
+【业务场景】手机端抓取top20评论&问大家	https://www.yuque.com/pengzhiqiang999/xiaokenai/ngeugafzhuo3l4m4
+千牛发消息 逾期	https://www.yuque.com/pengzhiqiang999/xiaokenai/ewzpig4fdplzei3r
+客服 企业微信群发场景	https://www.yuque.com/pengzhiqiang999/xiaokenai/pg6u96srwzgybhyg
+自动补发单	https://www.yuque.com/pengzhiqiang999/xiaokenai/seqe1zzzydo7kglu
+全店发票	https://www.yuque.com/pengzhiqiang999/xiaokenai/efdgsf5v0la6dpys
+【业务场景】评价回复 差异化回复	https://www.yuque.com/pengzhiqiang999/xiaokenai/nkv39h0fbd45ikuy
+评价分类	https://www.yuque.com/pengzhiqiang999/xiaokenai/yocx6g0fza2tbl4o
+退款时效抓取	https://www.yuque.com/pengzhiqiang999/xiaokenai/es9hq6bhmm7xlb3i
+赤兔名品_客服绩效_服务满意度分析	https://www.yuque.com/pengzhiqiang999/xiaokenai/vk44fkgsf30r8fqk
+物流投诉 逆向理赔	https://www.yuque.com/pengzhiqiang999/xiaokenai/co98ssugmlavnubk
+拆单 合并	https://www.yuque.com/pengzhiqiang999/xiaokenai/fxi87t6vdgo1h3oy
+批量发消息 获取会员名	https://www.yuque.com/pengzhiqiang999/xiaokenai/eglrfshszvqsi3wx
+京东售后服务单自动审核	https://www.yuque.com/pengzhiqiang999/xiaokenai/thm4qxghmm6ztydw
+批量打标签	https://www.yuque.com/pengzhiqiang999/xiaokenai/ylofni6n0th4i16y
+私域场景	https://www.yuque.com/pengzhiqiang999/xiaokenai/uyvlcw261zrt9ou4
+影刀RPA|微信群消息转发，助力活动运营	https://www.yuque.com/pengzhiqiang999/xiaokenai/ke8ibzaftfva512v
+运营场景	https://www.yuque.com/pengzhiqiang999/xiaokenai/suig6fpeq96ygg0h
+自动打款	https://www.yuque.com/pengzhiqiang999/xiaokenai/qpzyigtgwpevgdau
+飞书机器人 消息截图 班牛自动化	https://www.yuque.com/pengzhiqiang999/xiaokenai/plct9lzrahf5w0cm
+影刀RPA|利用剪映批量混剪生成视频，日产1000+	https://www.yuque.com/pengzhiqiang999/xiaokenai/aipc0pvm93wngz1g
+爆文产生的秘诀 自媒体必备 价值1888的教学	https://www.yuque.com/pengzhiqiang999/xiaokenai/sdq7x9cwz8x7luvu
+影刀RPA利用攻克实现微信文章阅读数获取，助力数据分析	https://www.yuque.com/pengzhiqiang999/xiaokenai/re6bws1gk3kpz2wf
+影刀RPA|淘宝光合视频批量上传，一小时上传1000+	https://www.yuque.com/pengzhiqiang999/xiaokenai/ynkukbu2uc9tx1ko
+市场调研 商品促销分析	https://www.yuque.com/pengzhiqiang999/xiaokenai/kpym7crylf3dglio
+拼多多数据抓取 已经落地 规律已经总结	https://www.yuque.com/pengzhiqiang999/xiaokenai/fyvf35g28qi3thap
+天猫到手价	https://www.yuque.com/pengzhiqiang999/xiaokenai/hcmgt8qkqmgq2xzx
+天猫 美团等懒加载页面 数据抓取不漏数据	https://www.yuque.com/pengzhiqiang999/xiaokenai/orlvvm0qp698zgwv
+影刀RPA微信公众号文章爬取方法整理	https://www.yuque.com/pengzhiqiang999/xiaokenai/pi9qmvt63h3ymfdh
+影刀RPA实现微信公众号优秀文章导出“带图片”	https://www.yuque.com/pengzhiqiang999/xiaokenai/odhbwgboch3rqpbs
+如何获取微信公众号历史文章	https://www.yuque.com/pengzhiqiang999/xiaokenai/cs9vga097ucdf27z
+影刀RPA|利用攻克实现微信小程序微信指数	https://www.yuque.com/pengzhiqiang999/xiaokenai/bs4ammgl1zigshcb
+抓取各地天气—助力制定有效推广投放策略	https://www.yuque.com/pengzhiqiang999/xiaokenai/betgfnby6kwq9l1l
+低配版店小蜜 自动回复	https://www.yuque.com/pengzhiqiang999/xiaokenai/ofy1rc8gavd1nk10
+影刀RPA|抖音罗盘经营合作达人带货数据分析	https://www.yuque.com/pengzhiqiang999/xiaokenai/hcgekk3aedag07sk
+全自动快手店群刷分	https://www.yuque.com/pengzhiqiang999/xiaokenai/oi6x5bpyr4ow4rg3
+全自动小额打款	https://www.yuque.com/pengzhiqiang999/xiaokenai/ng0hrryzyz3qkze0
+问题记录	https://www.yuque.com/pengzhiqiang999/xiaokenai/hrl8xgimf8ggc95k
+影刀RPA|采集小红书博主下所有笔记高频业务场景	https://www.yuque.com/pengzhiqiang999/xiaokenai/xfkdi94be0nn8ty0
+京东自营用户数据抓取	https://www.yuque.com/pengzhiqiang999/xiaokenai/gobir47ggqb79qig
+chatgpd自动写文案	https://www.yuque.com/pengzhiqiang999/xiaokenai/gk6snk45b7y04xx6
+蝉妈妈抓商品达人带货视频	https://www.yuque.com/pengzhiqiang999/xiaokenai/zaay0adgraepb4xh
+抖音类数据获取	https://www.yuque.com/pengzhiqiang999/xiaokenai/kf6ewmzh7iautqx6
+手机端美团-店铺评价抓取	https://www.yuque.com/pengzhiqiang999/xiaokenai/uyxvrwuxh4mqvgsu
+手机端淘宝-店铺动态 直播截图	https://www.yuque.com/pengzhiqiang999/xiaokenai/rgzgoh1322qev424
+影刀RPA|自制简单数据可视化bi看板和飞书excel结合	https://www.yuque.com/pengzhiqiang999/xiaokenai/bmcmshi5x68gnia0
+投放部门 验证用户实力垫资	https://www.yuque.com/pengzhiqiang999/xiaokenai/kr9ffgk4xr95haup
+影刀RPA|搜索引擎关键字排名截取	https://www.yuque.com/pengzhiqiang999/xiaokenai/vqrdsnig59gpc98z
+影刀RPA|运营人员业务场景，直通车数据分析，批量上下架	https://www.yuque.com/pengzhiqiang999/xiaokenai/ona719oiu7wqu9az
+影刀RPA|活动报名和价格复核	https://www.yuque.com/pengzhiqiang999/xiaokenai/shqa59cya47fns4s
+手机app美团外卖数据获取	https://www.yuque.com/pengzhiqiang999/xiaokenai/tmbgqg1b29r2grc9
+小程序叮咚买菜获取	https://www.yuque.com/pengzhiqiang999/xiaokenai/ng0rolg7mzvhgma5
+其他解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/bninv9w0dws9adcg
+群聊的精细化运营	https://www.yuque.com/pengzhiqiang999/xiaokenai/nvqrb7kf8xhsxs6e
+利用影刀RPA实现文案批量获取 ai洗稿 日产1000篇文章	https://www.yuque.com/pengzhiqiang999/xiaokenai/rc7m0z52pdpgu5e4
+影刀RPA|如何写好一个需求文档	https://www.yuque.com/pengzhiqiang999/xiaokenai/at8cwibq5y6gf5wo
+如何用影刀开发一个稳定的RPA流程	https://www.yuque.com/pengzhiqiang999/xiaokenai/op8meecviygdp3mb
+钉钉对话机器人	https://www.yuque.com/pengzhiqiang999/xiaokenai/gfgtn6z1yqgdqb2c
+影刀RPA消费行业数据解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/dtwhrc0fskk216p4
+保险行业解决方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/gpsogwg7syvggkl9
+影刀自动化测试方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/pi6cvyrxiit10upz
+影刀高效物流拦截Redis方案	https://www.yuque.com/pengzhiqiang999/xiaokenai/tuphyrwx9qg2xgsg
+2026	https://www.yuque.com/pengzhiqiang999/xiaokenai/mfg5pi1ao1cu7sba
+告别后台来回切换！我用AI智能体，把繁琐工作一键打通	https://www.yuque.com/pengzhiqiang999/xiaokenai/datgihvo85s0138m
+我是谁	https://www.yuque.com/pengzhiqiang999/xiaokenai/umvf57ch2vbacqqf
